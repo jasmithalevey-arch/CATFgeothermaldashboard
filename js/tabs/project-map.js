@@ -31,7 +31,7 @@ Dashboard.registerTab({
             <section class="project-map-layer-section" aria-label="State concentration map layer">
               <label class="project-map-layer-row">
                 <span>
-                  <strong><i class="project-map-layer-dot"></i>State Concentration</strong>
+                  <strong><i class="project-map-layer-dot"></i>State Concentration <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: This layer visualizes which states have a higher concentration of EGS projecta across time, identifying patterns in the most attractive geographical areas for new projects" data-tooltip="This layer visualizes which states have a higher concentration of EGS projecta across time, identifying patterns in the most attractive geographical areas for new projects">i</span></strong>
                   <small>Projects per state</small>
                 </span>
                 <input id="state-concentration-toggle" type="checkbox" checked>
@@ -45,11 +45,11 @@ Dashboard.registerTab({
                 <div><i style="background:#4d687e"></i><span>7+</span></div>
               </div>
             </section>
-            <section class="project-map-layer-section" aria-label="State spending map layer">
+            <section class="project-map-layer-section" aria-label="Federal funding per state map layer">
               <label class="project-map-layer-row">
                 <span>
-                  <strong><i class="project-map-layer-dot" style="background:#0090c1"></i>State Spending</strong>
-                  <small>Amount of money obligated to geothermal energy spending per state (Millions of USD)</small>
+                  <strong><i class="project-map-layer-dot" style="background:#0090c1"></i>Federal Funding <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: The DOE allocates a specific amount of money to research, development, and operation of geothermal plants across the country This layer visualizes which states have recieved the most funding from 2017 to the present, illustrating which projects or areas are prioritized most by the federal government" data-tooltip="The DOE allocates a specific amount of money to research, development, and operation of geothermal plants across the country This layer visualizes which states have recieved the most funding from 2017 to the present, illustrating which projects or areas are prioritized most by the federal government">i</span></strong>
+                  <small>Amount of money obligated to geothermal energy spending per state (millions of USD)</small>
                 </span>
                 <input id="state-spending-toggle" type="checkbox" checked>
                 <span class="project-map-switch" aria-hidden="true"></span>
@@ -69,13 +69,13 @@ Dashboard.registerTab({
             <section class="project-map-layer-section" aria-label="Data Center Distribution map layer">
               <label class="project-map-layer-row">
                 <span>
-                  <strong><i class="project-map-layer-dot" style="background:#54278f"></i>Data Center Distribution</strong>
+                  <strong><i class="project-map-layer-dot" style="background:#54278f"></i>Data Center Distribution <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: Large data centers require significant amounts of energy around the clock for cooling and to sustain high computing hardware This makes geothermal, a firm energy source, a great clean energy candidate for powering these centers This layer visualizes where large data centers with capacities above 2000 MW are in development, and allows a side-by-side comparison to locations of EGS projects and different resource temperatures" data-tooltip="Large data centers require significant amounts of energy around the clock for cooling and to sustain high computing hardware This makes geothermal, a firm energy source, a great clean energy candidate for powering these centers This layer visualizes where large data centers with capacities above 2000 MW are in development, and allows a side-by-side comparison to locations of EGS projects and different resource temperatures">i</span></strong>
                   <small>Distribution of large 2000+ MW capacity data centers currently under development</small>
                 </span>
                 <input id="data-center-distribution-toggle" type="checkbox" checked>
                 <span class="project-map-switch" aria-hidden="true"></span>
               </label>
-              <a class="project-map-layer-source" href="https://maps.nlr.gov/geothermal-energy-atlas/data-viewer/data-library/layers" target="_blank" rel="noopener noreferrer">
+              <a class="project-map-layer-source" href="https://maps.nlr.gov/geothermal-energy-atlas/data-viewer/data-library/layers?vL=6949e0d434aceb7f7d7a5d3b" target="_blank" rel="noopener noreferrer">
                 <span class="project-map-source-info" aria-hidden="true">i</span>
                 <span>NLR, Geothermal Energy Atlas, 2025</span>
               </a>
@@ -83,7 +83,7 @@ Dashboard.registerTab({
             <section class="project-map-layer-section" aria-label="Resource temperature map layer">
               <label class="project-map-layer-row">
                 <span>
-                  <strong><i class="project-map-layer-dot" style="background:#d85a30"></i>Resource Temperature</strong>
+                  <strong><i class="project-map-layer-dot" style="background:#d85a30"></i>Resource Temperature <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: This layer visualizes where the best geothermal resources lie in the United States through temperature at a depth of 3000 meters, which is usually the depth at which EGS wells are drilled Higher temperatures (shown in deep red) convey better resources and will likely result in higher well capacity" data-tooltip="This layer visualizes where the best geothermal resources lie in the United States through temperature at a depth of 3000 meters, which is usually the depth at which EGS wells are drilled Higher temperatures (shown in deep red) convey better resources and will likely result in higher well capacity">i</span></strong>
                   <small>Temperature (°C) at 3000 m depth</small>
                 </span>
                 <input id="resource-temperature-toggle" type="checkbox" checked>
@@ -105,35 +105,36 @@ Dashboard.registerTab({
               </a>
             </section>
             <section class="project-map-filter-section">
-              <button class="project-map-filter-heading" type="button" aria-expanded="true" aria-controls="project-status-filter">
-                <span>Project Status</span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
+              <button class="project-map-filter-heading" type="button" aria-label="Project Status" aria-expanded="true" aria-controls="project-status-filter">
+                <span>Project Status <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: This function allows filtering of projects based on their current status To see the reasoning behind a project's cancellation (if available), click on the specific project on the map" data-tooltip="This function allows filtering of projects based on their current status To see the reasoning behind a project's cancellation (if available), click on the specific project on the map">i</span></span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
               </button>
               <small class="project-map-filter-subtitle">Current stage in lifecycle</small>
               <div id="project-status-filter" class="project-map-filter-content"></div>
             </section>
             <section class="project-map-filter-section">
-              <button class="project-map-filter-heading" type="button" aria-expanded="true" aria-controls="primary-purpose-filter">
-                <span>Primary Purpose</span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
+              <button class="project-map-filter-heading" type="button" aria-label="Primary Purpose" aria-expanded="true" aria-controls="primary-purpose-filter">
+                <span>Primary Purpose <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: EGS projects can be made for specific uses, including research, demonstrations, and commercialization Use this filter to see the distribution of projects in each category" data-tooltip="EGS projects can be made for specific uses, including research, demonstrations, and commercialization Use this filter to see the distribution of projects in each category">i</span></span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
               </button>
               <small class="project-map-filter-subtitle">Core project objective</small>
               <div id="primary-purpose-filter" class="project-map-filter-content"></div>
             </section>
             <section class="project-map-filter-section">
-              <button class="project-map-filter-heading" type="button" aria-expanded="true" aria-controls="temperature-histogram-filter">
-                <span>Resource Temperature</span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
+              <button class="project-map-filter-heading" type="button" aria-label="Resource Temperature" aria-expanded="true" aria-controls="temperature-histogram-filter">
+                <span>Resource Temperature <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: Each project was made at a specific site This data shows what the temperature of the site was at the specified depth each individual project was drilled to Click on different ranges in the histogram below to filter by ranges of temperatures" data-tooltip="Each project was made at a specific site This data shows what the temperature of the site was at the specified depth each individual project was drilled to Click on different ranges in the histogram below to filter by ranges of temperatures">i</span></span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
               </button>
-              <small class="project-map-filter-subtitle">Temperature of project resource (degrees Celcius)</small>
+              <small class="project-map-filter-unit">°C</small>
+              <small class="project-map-filter-subtitle">Temperature of project resource</small>
               <div id="temperature-histogram-filter" class="project-map-filter-content"></div>
             </section>
             <section class="project-map-filter-section">
-              <button class="project-map-filter-heading" type="button" aria-expanded="true" aria-controls="depth-histogram-filter">
-                <span>Maximum Measured Depth</span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
+              <button class="project-map-filter-heading" type="button" aria-label="Maximum Measured Depth" aria-expanded="true" aria-controls="depth-histogram-filter">
+                <span>Maximum Measured Depth <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: This metric represents the entire length of the wellbore (or the well itself), which differs from vertical depth, as the well may not be perfectly vertical This roughly correlates to the resource temperature the project will reach, impacting its capacity Higher depths indicate higher temperatures Click on different ranges in the histogram below to filter by ranges of distances" data-tooltip="This metric represents the entire length of the wellbore (or the well itself), which differs from vertical depth, as the well may not be perfectly vertical This roughly correlates to the resource temperature the project will reach, impacting its capacity Higher depths indicate higher temperatures Click on different ranges in the histogram below to filter by ranges of distances">i</span></span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
               </button>
               <div id="depth-histogram-filter" class="project-map-filter-content"></div>
             </section>
             <section class="project-map-filter-section">
-              <button class="project-map-filter-heading" type="button" aria-expanded="true" aria-controls="capacity-histogram-filter">
-                <span>Capacity</span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
+              <button class="project-map-filter-heading" type="button" aria-label="Capacity" aria-expanded="true" aria-controls="capacity-histogram-filter">
+                <span>Capacity <span class="project-map-layer-info project-map-source-info" role="img" tabindex="0" aria-label="Layer information: Capacity indicates the size of the plant by quantifying the amount of energy it is able to produce This is influenced by many factors, including resource temperature, well depth, and number of wells Higher plant capacities can also influence costs This metric is also visualized by the radii of the project circles on the map Click on different ranges in the histogram below to filter by ranges of capacities" data-tooltip="Capacity indicates the size of the plant by quantifying the amount of energy it is able to produce This is influenced by many factors, including resource temperature, well depth, and number of wells Higher plant capacities can also influence costs This metric is also visualized by the radii of the project circles on the map Click on different ranges in the histogram below to filter by ranges of capacities">i</span></span><span class="project-map-filter-chevron" aria-hidden="true">&#8963;</span>
               </button>
               <div id="capacity-histogram-filter" class="project-map-filter-content"></div>
             </section>
@@ -150,10 +151,10 @@ Dashboard.registerTab({
         border-bottom: 0;
       }
       .project-map-description {
-        max-width: 1100px;
+        width: 100%;
         margin: 0 0 1.25rem;
         color: var(--muted);
-        font-size: .9rem;
+        font-size: 1rem;
         line-height: 1.6;
       }
       .project-map-temperature-gradient {
@@ -184,6 +185,14 @@ Dashboard.registerTab({
         color: rgba(255,255,255,.48);
         font-size: .68rem;
         line-height: 1.4;
+      }
+      .project-map-filter-unit {
+        display: block;
+        margin-top: .3rem;
+        color: rgba(255,255,255,.48);
+        font-size: .65rem;
+        line-height: 1;
+        text-align: left;
       }
       .project-map-filter-section {
         margin: 0 -1rem;
@@ -224,10 +233,72 @@ Dashboard.registerTab({
         border-radius: 50%;
         font: italic 600 9px/1 Georgia, serif;
       }
+      .project-map-layer-info {
+        margin-left: .3rem;
+        cursor: help;
+      }
+      .project-map-layer-tooltip {
+        position: fixed;
+        z-index: 1000;
+        width: 250px;
+        max-width: calc(100vw - 24px);
+        max-height: calc(100vh - 24px);
+        padding: .55rem .65rem;
+        border: 1px solid rgba(255,255,255,.2);
+        border-radius: 6px;
+        background: var(--chathams);
+        box-shadow: 0 4px 14px rgba(0,0,0,.35);
+        color: #fff;
+        font: 400 .68rem/1.45 var(--font-body);
+        white-space: normal;
+        overflow-y: auto;
+        visibility: hidden;
+        pointer-events: none;
+      }
       #resource-temperature-toggle:checked + .project-map-switch { background: #d85a30; }
       #data-center-distribution-toggle:checked + .project-map-switch { background: #54278f; }
       #state-spending-toggle:checked + .project-map-switch { background: #0090c1; }`;
     container.appendChild(temperatureStyles);
+
+    container.querySelectorAll('.project-map-layer-info').forEach(info => {
+      let tooltip;
+      const showTooltip = () => {
+        if (tooltip) return;
+        tooltip = document.createElement('div');
+        tooltip.className = 'project-map-layer-tooltip';
+        tooltip.setAttribute('role', 'tooltip');
+        tooltip.textContent = info.dataset.tooltip;
+        document.body.appendChild(tooltip);
+
+        const iconBounds = info.getBoundingClientRect();
+        const tooltipBounds = tooltip.getBoundingClientRect();
+        const left = Math.max(12, Math.min(
+          iconBounds.right - tooltipBounds.width,
+          window.innerWidth - tooltipBounds.width - 12
+        ));
+        let top = iconBounds.bottom + 8;
+        if (top + tooltipBounds.height > window.innerHeight - 12) {
+          top = iconBounds.top - tooltipBounds.height - 8;
+        }
+        top = Math.max(12, Math.min(top, window.innerHeight - tooltipBounds.height - 12));
+        tooltip.style.left = `${left}px`;
+        tooltip.style.top = `${top}px`;
+        tooltip.style.visibility = 'visible';
+      };
+      const hideTooltip = () => {
+        tooltip?.remove();
+        tooltip = null;
+      };
+
+      info.addEventListener('mouseenter', showTooltip);
+      info.addEventListener('mouseleave', hideTooltip);
+      info.addEventListener('focus', showTooltip);
+      info.addEventListener('blur', hideTooltip);
+      info.addEventListener('click', event => {
+        event.preventDefault();
+        event.stopPropagation();
+      });
+    });
 
     const projects = [
       { name: 'Baca', lat: 35.90, lon: -106.50, purpose: 'Demo', wells: '2', capacity: 50, capex: '$38', drilling: 'Not Publicly Disclosed', temp: '232-282', investors: 'US DOE, Union', depth: '1776', status: 'Abandoned', dates: '1981-1981', reason: 'Unproductive hydrothermal' },
@@ -394,7 +465,7 @@ Dashboard.registerTab({
       const maxCount = Math.max(1, ...counts);
       const panel = container.querySelector(`#${panelId}`);
       panel.innerHTML = `
-        <div class="project-map-histogram-unit">${unit}</div>
+        ${unit ? `<div class="project-map-histogram-unit">${unit}</div>` : ''}
         ${description ? `<p class="project-map-histogram-description">${description}</p>` : ''}
         <div class="project-map-histogram" data-bin-count="${bins.length}" role="group" aria-label="${panelId.replace(/-/g, ' ')}">
           ${bins.map((bin, index) => `
@@ -404,7 +475,7 @@ Dashboard.registerTab({
               <span class="project-map-histogram-label">${bin.label}</span>
             </button>`).join('')}
         </div>
-        <p class="project-map-histogram-hint">Select one or more bars to highlight matching projects.</p>`;
+        <p class="project-map-histogram-hint">Select one or more bars to highlight matching projects</p>`;
       panel.querySelectorAll('.project-map-histogram-bin').forEach(button => {
         button.addEventListener('click', () => {
           const index = Number(button.dataset.binIndex);
@@ -421,7 +492,7 @@ Dashboard.registerTab({
       button.addEventListener('click', () => {
         const expanded = button.getAttribute('aria-expanded') === 'true';
         button.setAttribute('aria-expanded', String(!expanded));
-        button.parentElement.querySelectorAll('.project-map-filter-subtitle, .project-map-filter-content').forEach(sectionPart => {
+        button.parentElement.querySelectorAll('.project-map-filter-subtitle, .project-map-filter-unit, .project-map-filter-content').forEach(sectionPart => {
           sectionPart.hidden = expanded;
         });
         button.querySelector('.project-map-filter-chevron').innerHTML = expanded ? '&#8964;' : '&#8963;';
@@ -430,9 +501,9 @@ Dashboard.registerTab({
 
     buildCheckboxFilter('project-status-filter', statusNames, selectedStatuses);
     buildCheckboxFilter('primary-purpose-filter', purposeNames, selectedPurposes);
-    buildHistogram('temperature', 'temperature-histogram-filter', '°C', '');
-    buildHistogram('depth', 'depth-histogram-filter', 'METERS', 'Maximum total length of wellbore across wells in the project (meters).');
-    buildHistogram('capacity', 'capacity-histogram-filter', 'MW', 'Maximum possible electricity generation a plant can produce at a given moment (MW).');
+    buildHistogram('temperature', 'temperature-histogram-filter', '', '');
+    buildHistogram('depth', 'depth-histogram-filter', 'METERS', 'Maximum total length of wellbore across wells in the project');
+    buildHistogram('capacity', 'capacity-histogram-filter', 'MW', 'Maximum possible electricity generation a plant can produce at a given moment');
 
     function updateProjectMarkers() {
       const activeHistogramKeys = Object.keys(selectedHistogramBins)
