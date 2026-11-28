@@ -614,6 +614,7 @@ Dashboard.registerTab({
       hoverinfo: 'none',
       marker: { line: { color: '#eeeeee', width: 0 } },
     }], {
+      dragmode: false,
       margin: { t: 0, r: 0, b: 0, l: 0 },
       paper_bgcolor: '#153171',
       plot_bgcolor: '#153171',
