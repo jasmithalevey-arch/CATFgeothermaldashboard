@@ -70,8 +70,8 @@
                                 },
                                 {
                                     "id":  "plant",
-                                    "x":  40,
-                                    "y":  26
+                                    "x":  36,
+                                    "y":  25
                                 },
                                 {
                                     "id":  "grid",
@@ -194,11 +194,6 @@
                               "resource":  {
                                                "title":  "Resource characterization \u0026 modeling",
                                                "blurb":  "Geological surveys, geophysical data and exploration wells are used to map subsurface temperature, rock properties and permeability. This information guides well placement and helps estimate the resource’s potential flow rate and heat output.",
-                                               "kpis":  [
-                                                            "Exploration / temperature-gradient well results",
-                                                            "Predicted vs measured temperature",
-                                                            "Model validation against field data"
-                                                        ],
                                                "differenceFrom":  {
                                                                       "heading":  "Difference from CLGS and Superhot",
                                                                       "text":  "EGS needs hot rock where wells can be connected through permeable or stimulated pathways. CLGS relies on heat transfer into sealed pipes. Superhot targets much higher temperatures and pressures."
@@ -209,16 +204,38 @@
                                                           },
                                                "sources":  [
                                                                "https://www.energy.gov/hgeo/geothermal/exploration-and-characterization"
-                                                           ]
+                                                           ],
+                                               "kpis":  [
+                                                            {
+                                                                "label":  "Exploration / temperature-gradient well results",
+                                                                "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                            },
+                                                            {
+                                                                "label":  "Predicted vs measured temperature",
+                                                                "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                            },
+                                                            {
+                                                                "label":  "Model validation against field data",
+                                                                "detail":  "Measured against exploration wells, gradient, conductivity, and model-vs-field error. Important because bad resource calls create stranded CAPEX."
+                                                            }
+                                                        ],
+                                               "invest":  {
+                                                              "heading":  "How investors can get exposure",
+                                                              "examples":  [
+                                                                               {
+                                                                                   "name":  "SLB (NYSE: SLB)",
+                                                                                   "note":  "Reservoir characterization and subsurface services transferable to geothermal exploration."
+                                                                               },
+                                                                               {
+                                                                                   "name":  "Baker Hughes (NASDAQ: BKR)",
+                                                                                   "note":  "Subsurface equipment and geothermal collaboration with Helmerich \u0026 Payne."
+                                                                               }
+                                                                           ]
+                                                          }
                                            },
                               "drilling":  {
                                                "title":  "Drilling \u0026 well design",
                                                "blurb":  "Drilling creates the injection and production wells that access the geothermal resource. Well depth, trajectory and completion design determine how effectively the wells connect to the reservoir. Drilling and completion are major project costs, accounting for 57% of modeled deep-EGS capital cost in NLR\u0027s 2025 market report.",
-                                               "kpis":  [
-                                                            "Drilling cost per meter / days to drill",
-                                                            "Lateral length and ROP",
-                                                            "Casing / completion integrity"
-                                                        ],
                                                "differenceFrom":  {
                                                                       "heading":  "Difference from CLGS and Superhot",
                                                                       "text":  "EGS generally requires connected injection and production wells. CLGS requires sealed, often multilateral well loops. Superhot wells must withstand extreme temperatures and pressures."
@@ -230,16 +247,42 @@
                                                "sources":  [
                                                                "https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2025/Akindipe.pdf",
                                                                "https://atb.nrel.gov/electricity/2025/geothermal"
-                                                           ]
+                                                           ],
+                                               "kpis":  [
+                                                            {
+                                                                "label":  "Drilling cost per meter / days to drill",
+                                                                "detail":  "Measured as reported or estimated drilling cost divided by measured depth, and/or calendar days to reach target depth. Important because drilling dominates EGS overnight capital in NREL/CATF cost structures."
+                                                            },
+                                                            {
+                                                                "label":  "Lateral length and ROP",
+                                                                "detail":  "Measured as lateral length (m) and rate of penetration (m/hr). Important because longer laterals can raise reservoir contact while ROP drives rig-time cost."
+                                                            },
+                                                            {
+                                                                "label":  "Casing / completion integrity",
+                                                                "detail":  "Measured via successful casing/cement jobs and absence of integrity failures. Important because a drilled well only creates value if it stays sealed and usable."
+                                                            }
+                                                        ],
+                                               "invest":  {
+                                                              "heading":  "How investors can get exposure",
+                                                              "examples":  [
+                                                                               {
+                                                                                   "name":  "Helmerich \u0026 Payne (NYSE: HP)",
+                                                                                   "note":  "Drilling rigs/services; collaboration targeting U.S. geothermal development."
+                                                                               },
+                                                                               {
+                                                                                   "name":  "NOV (NYSE: NOV)",
+                                                                                   "note":  "Drilling tools and well-construction products used in geothermal wells."
+                                                                               },
+                                                                               {
+                                                                                   "name":  "Baker Hughes (NASDAQ: BKR)",
+                                                                                   "note":  "Drilling technology and well equipment."
+                                                                               }
+                                                                           ]
+                                                          }
                                            },
                               "reservoir":  {
                                                 "title":  "Reservoir creation \u0026 management",
                                                 "blurb":  "Water is injected under pressure to create or expand fractures in hot rock, establishing pathways for circulation between injection and production wells. Operators manage flow and pressure to sustain heat extraction while limiting water loss and induced seismicity.",
-                                                "kpis":  [
-                                                             "Post-stimulation flow rate (kg/s)",
-                                                             "Sustained circulation / production temperature",
-                                                             "Water loss and thermal breakthrough"
-                                                         ],
                                                 "differenceFrom":  {
                                                                        "heading":  "Difference from CLGS and Superhot",
                                                                        "text":  "EGS relies on fluid flow through fractures in the rock. CLGS transfers heat through sealed pipe walls without circulating fluid through the formation. Superhot designs may use natural permeability or engineered pathways."
@@ -250,16 +293,34 @@
                                                            },
                                                 "sources":  [
                                                                 "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/electro-hydraulic-fracturing-enhanced-geothermal-systems"
-                                                            ]
+                                                            ],
+                                                "kpis":  [
+                                                             {
+                                                                 "label":  "Post-stimulation flow rate (kg/s)",
+                                                                 "detail":  "Measured as kg/s or L/s of circulating fluid after stimulation/testing. Important because insufficient flow leaves an expensive well uneconomic."
+                                                             },
+                                                             {
+                                                                 "label":  "Sustained circulation / production temperature",
+                                                                 "detail":  "Measured as kg/s or L/s of circulating fluid after stimulation/testing. Important because insufficient flow leaves an expensive well uneconomic."
+                                                             },
+                                                             {
+                                                                 "label":  "Water loss and thermal breakthrough",
+                                                                 "detail":  "Measured as lost fluid fraction, temperature decline, or breakthrough timing. Important because short-lived heat or high makeup water destroys project economics."
+                                                             }
+                                                         ],
+                                                "invest":  {
+                                                               "heading":  "How investors can get exposure",
+                                                               "examples":  [
+                                                                                {
+                                                                                    "name":  "Fervo Energy",
+                                                                                    "note":  "EGS developer (stimulation, wellfield, power). Also project-level financing precedent at Cape Station."
+                                                                                }
+                                                                            ]
+                                                           }
                                             },
                               "monitoring":  {
                                                  "title":  "Monitoring \u0026 instrumentation",
                                                  "blurb":  "Downhole sensors, fiber-optic cables and seismic networks measure temperature, pressure, fluid flow and subsurface activity. These data help operators evaluate reservoir performance, monitor well conditions and adjust injection and production.",
-                                                 "kpis":  [
-                                                              "Sensor / fiber coverage and uptime",
-                                                              "Seismic event count and maximum magnitude",
-                                                              "Protocol-related shutdowns"
-                                                          ],
                                                  "differenceFrom":  {
                                                                         "heading":  "Difference from CLGS and Superhot",
                                                                         "text":  "EGS monitoring emphasizes fracture flow, reservoir pressure, water loss and induced seismicity. CLGS focuses on loop temperature, pressure, flow and integrity. Superhot requires sensors that can survive extreme conditions."
@@ -270,16 +331,34 @@
                                                             },
                                                  "sources":  [
                                                                  "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024RG000849"
-                                                             ]
+                                                             ],
+                                                 "kpis":  [
+                                                              {
+                                                                  "label":  "Sensor / fiber coverage and uptime",
+                                                                  "detail":  "Measured as sensor coverage, uptime, and usable data availability. Important because operators cannot manage what they cannot observe."
+                                                              },
+                                                              {
+                                                                  "label":  "Seismic event count and maximum magnitude",
+                                                                  "detail":  "Measured as event counts, max magnitude, and protocol-triggered pauses. Important because seismicity creates safety, permitting, and financing risk."
+                                                              },
+                                                              {
+                                                                  "label":  "Protocol-related shutdowns",
+                                                                  "detail":  "Measured as event counts, max magnitude, and protocol-triggered pauses. Important because seismicity creates safety, permitting, and financing risk."
+                                                              }
+                                                          ],
+                                                 "invest":  {
+                                                                "heading":  "How investors can get exposure",
+                                                                "examples":  [
+                                                                                 {
+                                                                                     "name":  "SLB (NYSE: SLB)",
+                                                                                     "note":  "Downhole sensing / subsurface monitoring technologies transferable to EGS."
+                                                                                 }
+                                                                             ]
+                                                            }
                                              },
                               "pumps":  {
                                             "title":  "Production \u0026 injection pumps",
                                             "blurb":  "Pumps circulate water between the surface and underground reservoir, maintaining the pressure and flow needed to extract heat. Their capacity and energy consumption affect both operating costs and net electricity generation.",
-                                            "kpis":  [
-                                                         "Parasitic power (% of gross generation)",
-                                                         "Injection pressure required",
-                                                         "Pump maintenance cost"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from CLGS and Superhot",
                                                                    "text":  "EGS pumps move water into and out of a fractured reservoir. CLGS circulates fluid through a sealed loop. Superhot systems may require specialized fluid-handling equipment."
@@ -290,16 +369,34 @@
                                                        },
                                             "sources":  [
                                                             "https://atb.nlr.gov/electricity/2025/geothermal"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Parasitic power (% of gross generation)",
+                                                             "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                         },
+                                                         {
+                                                             "label":  "Injection pressure required",
+                                                             "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                         },
+                                                         {
+                                                             "label":  "Pump maintenance cost",
+                                                             "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Baker Hughes (NASDAQ: BKR)",
+                                                                                "note":  "Pumps and fluid-handling equipment used across energy projects including geothermal."
+                                                                            }
+                                                                        ]
+                                                       }
                                         },
                               "plant":  {
                                             "title":  "Heat exchangers \u0026 ORC generation",
                                             "blurb":  "Heat exchangers transfer energy from geothermal fluid to a secondary working fluid, which vaporizes and drives a turbine in an Organic Rankine Cycle (ORC). ORC systems are commercially established and allow electricity generation from moderate-temperature resources.",
-                                            "kpis":  [
-                                                         "Net and gross electrical output (MW)",
-                                                         "Capacity factor / plant availability",
-                                                         "Parasitic power from plant auxiliaries"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from CLGS and Superhot",
                                                                    "text":  "EGS commonly uses binary ORC at moderate temperatures, though other cycles may suit hotter resources. CLGS generally uses ORC. Superhot systems may use direct steam where fluid conditions allow."
@@ -310,16 +407,34 @@
                                                        },
                                             "sources":  [
                                                             "https://publications.mygeoenergynow.org/grc/1035029.pdf"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Net and gross electrical output (MW)",
+                                                             "detail":  "Measured as MWe gross/net, capacity factor, and availability. Important because revenue tracks delivered electricity, not nameplate alone."
+                                                         },
+                                                         {
+                                                             "label":  "Capacity factor / plant availability",
+                                                             "detail":  "Measured as MWe gross/net, capacity factor, and availability. Important because revenue tracks delivered electricity, not nameplate alone."
+                                                         },
+                                                         {
+                                                             "label":  "Parasitic power from plant auxiliaries",
+                                                             "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Ormat Technologies (NYSE: ORA)",
+                                                                                "note":  "Geothermal power plants and ORC equipment - more direct geothermal equity exposure."
+                                                                            }
+                                                                        ]
+                                                       }
                                         },
                               "water":  {
                                             "title":  "Cooling \u0026 water management",
                                             "blurb":  "Cooling systems reject heat from the power cycle so the working fluid can be reused. Wet cooling uses water to improve heat rejection, while air cooling reduces water demand but can lower plant efficiency in hot conditions. Operators also track reservoir fluid losses and replacement-water needs.",
-                                            "kpis":  [
-                                                         "Makeup-water requirement",
-                                                         "Wet vs dry cooling trade-off",
-                                                         "Operational water intensity"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from CLGS and Superhot",
                                                                    "text":  "EGS manages both plant cooling demand and reservoir fluid losses. CLGS has a sealed underground loop, so reservoir water loss is not a comparable operating issue. Superhot systems face additional fluid-handling considerations."
@@ -330,16 +445,34 @@
                                                        },
                                             "sources":  [
                                                             "https://publications.mygeoenergynow.org/grc/1035029.pdf"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Makeup-water requirement",
+                                                             "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                         },
+                                                         {
+                                                             "label":  "Wet vs dry cooling trade-off",
+                                                             "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                         },
+                                                         {
+                                                             "label":  "Operational water intensity",
+                                                             "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Ormat Technologies (NYSE: ORA)",
+                                                                                "note":  "Plant OEMs often scope cooling with the binary plant package."
+                                                                            }
+                                                                        ]
+                                                       }
                                         },
                               "grid":  {
                                            "title":  "Grid connection",
                                            "blurb":  "Substations, transformers and transmission lines connect the plant to the electricity grid. Interconnection requirements and available transmission capacity influence project development timelines and costs.",
-                                           "kpis":  [
-                                                        "Interconnection cost ($/kW)",
-                                                        "Time from application to interconnection",
-                                                        "Transmission / upgrade constraints"
-                                                    ],
                                            "differenceFrom":  {
                                                                   "heading":  "Difference from CLGS and Superhot",
                                                                   "text":  "Grid equipment is similar across all three technologies. The main differences are expected plant output and location, not the interconnection technology."
@@ -350,18 +483,36 @@
                                                       },
                                            "sources":  [
                                                            "https://atb.nlr.gov/electricity/2025/geothermal"
-                                                       ]
+                                                       ],
+                                           "kpis":  [
+                                                        {
+                                                            "label":  "Interconnection cost ($/kW)",
+                                                            "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                        },
+                                                        {
+                                                            "label":  "Time from application to interconnection",
+                                                            "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                        },
+                                                        {
+                                                            "label":  "Transmission / upgrade constraints",
+                                                            "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                        }
+                                                    ],
+                                           "invest":  {
+                                                          "heading":  "How investors can get exposure",
+                                                          "examples":  [
+                                                                           {
+                                                                               "name":  "Project-level debt / equity vehicles",
+                                                                               "note":  "Interconnection is usually financed inside the project company (e.g. Fervo Cape Station project financing), not as a standalone listed grid ticker."
+                                                                           }
+                                                                       ]
+                                                      }
                                        }
                           },
                   "shr":  {
                               "resource":  {
                                                "title":  "Resource exploration \u0026 modeling",
                                                "blurb":  "Exploration identifies deep rock formations with sufficiently high temperatures and pressures for superhot geothermal production. Geological and geophysical data help estimate resource depth, fluid conditions and potential well productivity, guiding where and how to drill.",
-                                               "kpis":  [
-                                                            "Depth and temperature/pressure of the target",
-                                                            "Exploration well and testing cost",
-                                                            "High-temperature reservoir model inputs"
-                                                        ],
                                                "differenceFrom":  {
                                                                       "heading":  "Difference from EGS and CLGS",
                                                                       "text":  "Superhot targets much higher temperatures and pressures than conventional EGS or most CLGS projects. The challenge is confirming that the resource can be accessed and produce fluid at useful rates."
@@ -372,16 +523,34 @@
                                                           },
                                                "sources":  [
                                                                "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/superhot"
-                                                           ]
+                                                           ],
+                                               "kpis":  [
+                                                            {
+                                                                "label":  "Depth and temperature/pressure of the target",
+                                                                "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                            },
+                                                            {
+                                                                "label":  "Exploration well and testing cost",
+                                                                "detail":  "Measured against exploration wells, gradient, conductivity, and model-vs-field error. Important because bad resource calls create stranded CAPEX."
+                                                            },
+                                                            {
+                                                                "label":  "High-temperature reservoir model inputs",
+                                                                "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                            }
+                                                        ],
+                                               "invest":  {
+                                                              "heading":  "How investors can get exposure",
+                                                              "examples":  [
+                                                                               {
+                                                                                   "name":  "Technology developers / ARPA-E SUPERHOT ecosystem",
+                                                                                   "note":  "Superhot exploration is earlier-stage; public pure-plays are limited."
+                                                                               }
+                                                                           ]
+                                                          }
                                            },
                               "drilling":  {
                                                "title":  "High-temperature drilling \u0026 well design",
                                                "blurb":  "Specialized drilling tools, casing, cement and completion equipment are used to access and maintain wells at extreme temperatures and pressures. Material selection and well design are critical to reliability and can add significant cost compared with conventional geothermal wells.",
-                                               "kpis":  [
-                                                            "Tool / bit life at temperature",
-                                                            "Days and cost to target depth",
-                                                            "High-temperature casing and completion integrity"
-                                                        ],
                                                "differenceFrom":  {
                                                                       "heading":  "Difference from EGS and CLGS",
                                                                       "text":  "Superhot wells impose more severe temperature and materials requirements than typical EGS or CLGS wells. Specialized tools and well materials must maintain performance beyond conventional geothermal operating limits."
@@ -392,16 +561,38 @@
                                                           },
                                                "sources":  [
                                                                "https://cascadeinstitute.org/technical-paper/drillingreport/"
-                                                           ]
+                                                           ],
+                                               "kpis":  [
+                                                            {
+                                                                "label":  "Tool / bit life at temperature",
+                                                                "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                            },
+                                                            {
+                                                                "label":  "Days and cost to target depth",
+                                                                "detail":  "Measured as tool life at temperature, days/cost to depth, and completion survival. Important because extreme heat can destroy conventional downhole kit."
+                                                            },
+                                                            {
+                                                                "label":  "High-temperature casing and completion integrity",
+                                                                "detail":  "Measured via successful casing/cement jobs and absence of integrity failures. Important because a drilled well only creates value if it stays sealed and usable."
+                                                            }
+                                                        ],
+                                               "invest":  {
+                                                              "heading":  "How investors can get exposure",
+                                                              "examples":  [
+                                                                               {
+                                                                                   "name":  "NOV (NYSE: NOV)",
+                                                                                   "note":  "High-spec drilling tools; extreme-temperature geothermal still needs specialized materials."
+                                                                               },
+                                                                               {
+                                                                                   "name":  "Baker Hughes (NASDAQ: BKR)",
+                                                                                   "note":  "Drilling and well equipment platform that can extend into high-temperature applications."
+                                                                               }
+                                                                           ]
+                                                          }
                                            },
                               "reservoir":  {
                                                 "title":  "Reservoir access \u0026 fluid management",
                                                 "blurb":  "Reservoir design and management establish pathways for fluid to reach hot rock and return to the surface. Depending on the geology, projects may use natural permeability or engineered stimulation. High-temperature fluids carry substantial thermal energy but may require specialized handling due to their chemistry and phase behavior.",
-                                                "kpis":  [
-                                                             "Circulation rate and sustainability",
-                                                             "Fluid chemistry / scaling / corrosion indicators",
-                                                             "Temperature and pressure decline over time"
-                                                         ],
                                                 "differenceFrom":  {
                                                                        "heading":  "Difference from EGS and CLGS",
                                                                        "text":  "Superhot designs may use natural or engineered permeability, depending on geology and project design. EGS typically creates or improves fracture connectivity. CLGS avoids formation-fluid circulation and transfers heat through sealed pipes."
@@ -413,16 +604,34 @@
                                                 "sources":  [
                                                                 "https://cdn.catf.us/wp-content/uploads/2024/05/07160524/shr-bridging-gaps-power-production.pdf",
                                                                 "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Rogers.pdf"
-                                                            ]
+                                                            ],
+                                                "kpis":  [
+                                                             {
+                                                                 "label":  "Circulation rate and sustainability",
+                                                                 "detail":  "Measured as kg/s or L/s of circulating fluid after stimulation/testing. Important because insufficient flow leaves an expensive well uneconomic."
+                                                             },
+                                                             {
+                                                                 "label":  "Fluid chemistry / scaling / corrosion indicators",
+                                                                 "detail":  "Measured via chemistry samples, scaling/corrosion indicators, and treatment requirements. Important because chemistry can force specialized materials and downtime."
+                                                             },
+                                                             {
+                                                                 "label":  "Temperature and pressure decline over time",
+                                                                 "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                             }
+                                                         ],
+                                                "invest":  {
+                                                               "heading":  "How investors can get exposure",
+                                                               "examples":  [
+                                                                                {
+                                                                                    "name":  "EGS / SHR project developers",
+                                                                                    "note":  "Invest via companies developing high-temperature geothermal projects rather than a commodity reservoir ticker."
+                                                                                }
+                                                                            ]
+                                                           }
                                             },
                               "monitoring":  {
                                                  "title":  "High-temperature monitoring",
                                                  "blurb":  "High-temperature sensors measure downhole temperature, pressure, flow and well conditions. These measurements help operators assess resource performance, monitor well integrity and manage production under extreme operating conditions.",
-                                                 "kpis":  [
-                                                              "High-temperature sensor uptime",
-                                                              "Well-integrity monitoring indicators",
-                                                              "Seismic monitoring coverage"
-                                                          ],
                                                  "differenceFrom":  {
                                                                         "heading":  "Difference from EGS and CLGS",
                                                                         "text":  "Superhot requires sensors and materials rated for much higher temperatures and pressures. EGS monitoring emphasizes fracture flow and seismicity; CLGS monitoring focuses on sealed-loop conditions and leak detection."
@@ -433,16 +642,34 @@
                                                             },
                                                  "sources":  [
                                                                  "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Rogers.pdf"
-                                                             ]
+                                                             ],
+                                                 "kpis":  [
+                                                              {
+                                                                  "label":  "High-temperature sensor uptime",
+                                                                  "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                              },
+                                                              {
+                                                                  "label":  "Well-integrity monitoring indicators",
+                                                                  "detail":  "Measured via successful casing/cement jobs and absence of integrity failures. Important because a drilled well only creates value if it stays sealed and usable."
+                                                              },
+                                                              {
+                                                                  "label":  "Seismic monitoring coverage",
+                                                                  "detail":  "Measured as sensor coverage, uptime, and usable data availability. Important because operators cannot manage what they cannot observe."
+                                                              }
+                                                          ],
+                                                 "invest":  {
+                                                                "heading":  "How investors can get exposure",
+                                                                "examples":  [
+                                                                                 {
+                                                                                     "name":  "SLB (NYSE: SLB)",
+                                                                                     "note":  "High-temperature sensing and well-integrity monitoring capabilities."
+                                                                                 }
+                                                                             ]
+                                                            }
                                              },
                               "pumps":  {
                                             "title":  "Produced-fluid handling",
                                             "blurb":  "Surface equipment separates steam from liquid, controls pressure and removes gases or dissolved minerals from produced geothermal fluid. Equipment materials and treatment processes are selected to handle high temperatures and potentially corrosive or mineral-rich fluids.",
-                                            "kpis":  [
-                                                         "Separator / steam-wash requirements",
-                                                         "Corrosion-resistant materials needs",
-                                                         "Parasitic load from fluid handling"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from EGS and CLGS",
                                                                    "text":  "Superhot systems may require high-temperature separation, steam washing and corrosion-resistant equipment. EGS systems generally handle lower-temperature produced water; CLGS circulates a contained working fluid rather than producing reservoir fluid."
@@ -454,16 +681,34 @@
                                             "sources":  [
                                                             "https://cdn.catf.us/wp-content/uploads/2024/05/07160524/shr-bridging-gaps-power-production.pdf",
                                                             "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Rogers.pdf"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Separator / steam-wash requirements",
+                                                             "detail":  "Measured via chemistry samples, scaling/corrosion indicators, and treatment requirements. Important because chemistry can force specialized materials and downtime."
+                                                         },
+                                                         {
+                                                             "label":  "Corrosion-resistant materials needs",
+                                                             "detail":  "Measured via chemistry samples, scaling/corrosion indicators, and treatment requirements. Important because chemistry can force specialized materials and downtime."
+                                                         },
+                                                         {
+                                                             "label":  "Parasitic load from fluid handling",
+                                                             "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Specialized OEMs / EPC packages",
+                                                                                "note":  "Separators and corrosion-resistant fluid handling are often bought through EPC or specialty suppliers."
+                                                                            }
+                                                                        ]
+                                                       }
                                         },
                               "plant":  {
                                             "title":  "Turbines \u0026 power conversion",
                                             "blurb":  "Depending on fluid temperature, pressure and composition, superhot resources may support direct-steam power generation or a binary cycle. Direct-steam systems send produced steam through a turbine, while binary systems transfer heat to a separate working fluid. Turbine design must match the resource conditions.",
-                                            "kpis":  [
-                                                         "Direct-steam vs ORC selection",
-                                                         "Surface plant ≈ $1,989/kW (CATF 2024 study; excludes wellfield)",
-                                                         "Turbine materials / maturity notes"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from EGS and CLGS",
                                                                    "text":  "EGS and CLGS commonly use binary ORC systems. Superhot may use direct steam if resource conditions are suitable; the choice depends on fluid properties and plant design."
@@ -475,16 +720,34 @@
                                             "sources":  [
                                                             "https://cdn.catf.us/wp-content/uploads/2024/05/07160524/shr-bridging-gaps-power-production.pdf",
                                                             "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Rogers.pdf"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Direct-steam vs ORC selection",
+                                                             "detail":  "Measured by cycle selection, surface $/kW estimates, and technology readiness. Important because turbine maturity can gate bankability even when other surface kit is commercial."
+                                                         },
+                                                         {
+                                                             "label":  "Surface plant ≈ $1,989/kW (CATF 2024 study; excludes wellfield)",
+                                                             "detail":  "Measured by cycle selection, surface $/kW estimates, and technology readiness. Important because turbine maturity can gate bankability even when other surface kit is commercial."
+                                                         },
+                                                         {
+                                                             "label":  "Turbine materials / maturity notes",
+                                                             "detail":  "Measured by cycle selection, surface $/kW estimates, and technology readiness. Important because turbine maturity can gate bankability even when other surface kit is commercial."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Ormat Technologies (NYSE: ORA)",
+                                                                                "note":  "Mature geothermal generation OEM; specialized superhot steam turbines remain less mature (CATF TRL notes)."
+                                                                            }
+                                                                        ]
+                                                       }
                                         },
                               "water":  {
                                             "title":  "Cooling \u0026 reinjection",
                                             "blurb":  "Cooling systems lower the temperature of working fluids after power generation so they can be reused or reinjected. Wet cooling generally improves heat rejection but requires water, while dry cooling reduces water use and can increase auxiliary power demand. Reinjection also helps maintain reservoir pressure and fluid circulation.",
-                                            "kpis":  [
-                                                         "Cooling water demand",
-                                                         "Dry-cooling parasitic power",
-                                                         "Reinjection requirements"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from EGS and CLGS",
                                                                    "text":  "The cooling trade-off is similar across geothermal technologies. Superhot projects must also account for the chemistry and condition of produced fluid before reinjection. EGS additionally manages reservoir water losses; CLGS uses a sealed underground loop."
@@ -495,16 +758,34 @@
                                                        },
                                             "sources":  [
                                                             "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Rogers.pdf"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Cooling water demand",
+                                                             "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                         },
+                                                         {
+                                                             "label":  "Dry-cooling parasitic power",
+                                                             "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                         },
+                                                         {
+                                                             "label":  "Reinjection requirements",
+                                                             "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Plant / EPC suppliers",
+                                                                                "note":  "Cooling and reinjection are typically packaged with surface facilities."
+                                                                            }
+                                                                        ]
+                                                       }
                                         },
                               "grid":  {
                                            "title":  "Grid connection",
                                            "blurb":  "Substations, transformers and transmission lines deliver electricity from the plant to the grid. Interconnection requirements, transmission availability and network upgrades affect project costs and the time needed to begin selling power.",
-                                           "kpis":  [
-                                                        "Expected MW per well (design-dependent)",
-                                                        "Interconnection timeline",
-                                                        "Network upgrade cost"
-                                                    ],
                                            "differenceFrom":  {
                                                                   "heading":  "Difference from EGS and CLGS",
                                                                   "text":  "Grid equipment is similar across all three technologies. Higher expected output per superhot well does not remove the need for an available grid connection."
@@ -515,18 +796,36 @@
                                                       },
                                            "sources":  [
                                                            "https://atb.nlr.gov/electricity/2025/geothermal"
-                                                       ]
+                                                       ],
+                                           "kpis":  [
+                                                        {
+                                                            "label":  "Expected MW per well (design-dependent)",
+                                                            "detail":  "Measured as MWe gross/net, capacity factor, and availability. Important because revenue tracks delivered electricity, not nameplate alone."
+                                                        },
+                                                        {
+                                                            "label":  "Interconnection timeline",
+                                                            "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                        },
+                                                        {
+                                                            "label":  "Network upgrade cost",
+                                                            "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                        }
+                                                    ],
+                                           "invest":  {
+                                                          "heading":  "How investors can get exposure",
+                                                          "examples":  [
+                                                                           {
+                                                                               "name":  "Project-level financing",
+                                                                               "note":  "Grid interconnection is financed at the project level once capacity and offtake are defined."
+                                                                           }
+                                                                       ]
+                                                      }
                                        }
                           },
                   "clgs":  {
                                "resource":  {
                                                 "title":  "Temperature mapping \u0026 thermal modeling",
                                                 "blurb":  "Exploration measures the geothermal gradient, rock temperature and thermal properties used to estimate how much heat a closed-loop system can extract. Thermal models help guide well placement and loop geometry and predict output over the system\u0027s operating life.",
-                                                "kpis":  [
-                                                             "Geothermal gradient",
-                                                             "Rock thermal conductivity",
-                                                             "Modeled long-term heat output"
-                                                         ],
                                                 "differenceFrom":  {
                                                                        "heading":  "Difference from EGS and Superhot",
                                                                        "text":  "CLGS depends on temperature, rock thermal conductivity and heat transfer to the loop. EGS depends on connected fluid pathways through the reservoir. Superhot targets much higher temperatures and pressures."
@@ -537,16 +836,38 @@
                                                            },
                                                 "sources":  [
                                                                 "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                            ]
+                                                            ],
+                                                "kpis":  [
+                                                             {
+                                                                 "label":  "Geothermal gradient",
+                                                                 "detail":  "Measured against exploration wells, gradient, conductivity, and model-vs-field error. Important because bad resource calls create stranded CAPEX."
+                                                             },
+                                                             {
+                                                                 "label":  "Rock thermal conductivity",
+                                                                 "detail":  "Measured against exploration wells, gradient, conductivity, and model-vs-field error. Important because bad resource calls create stranded CAPEX."
+                                                             },
+                                                             {
+                                                                 "label":  "Modeled long-term heat output",
+                                                                 "detail":  "Tracked from project disclosures and the CATF EGS Projects Data fields where available. Important because it connects this plant part to bankability, safety, or cost."
+                                                             }
+                                                         ],
+                                                "invest":  {
+                                                               "heading":  "How investors can get exposure",
+                                                               "examples":  [
+                                                                                {
+                                                                                    "name":  "Eavor",
+                                                                                    "note":  "Closed-loop technology developer (private / project financing)."
+                                                                                },
+                                                                                {
+                                                                                    "name":  "XGS Energy",
+                                                                                    "note":  "Closed-loop geothermal developer (private funding)."
+                                                                                }
+                                                                            ]
+                                                           }
                                             },
                                "drilling":  {
                                                 "title":  "Drilling, geometry \u0026 closed-loop piping",
                                                 "blurb":  "Drilling creates a sealed underground pipe network that circulates working fluid through hot rock. Horizontal and multilateral sections increase the pipe\u0027s contact area with the surrounding formation, improving heat exchange. Longer and more complex loops can increase drilling costs and construction time.",
-                                                "kpis":  [
-                                                             "Lateral meters drilled",
-                                                             "Modeled drilling $/m (study assumption)",
-                                                             "Pipe / connection integrity"
-                                                         ],
                                                 "differenceFrom":  {
                                                                        "heading":  "Difference from EGS and Superhot",
                                                                        "text":  "CLGS uses connected, sealed pipe loops rather than separate injection and production wells circulating fluid through the formation. Some designs require extensive multilateral drilling."
@@ -557,16 +878,38 @@
                                                            },
                                                 "sources":  [
                                                                 "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                            ]
+                                                            ],
+                                                "kpis":  [
+                                                             {
+                                                                 "label":  "Lateral meters drilled",
+                                                                 "detail":  "Measured as lateral length (m) and rate of penetration (m/hr). Important because longer laterals can raise reservoir contact while ROP drives rig-time cost."
+                                                             },
+                                                             {
+                                                                 "label":  "Modeled drilling $/m (study assumption)",
+                                                                 "detail":  "Measured as lateral meters and integrity of sealed connections. Important because CLGS CAPEX is dominated by drilling the loop."
+                                                             },
+                                                             {
+                                                                 "label":  "Pipe / connection integrity",
+                                                                 "detail":  "Measured via successful casing/cement jobs and absence of integrity failures. Important because a drilled well only creates value if it stays sealed and usable."
+                                                             }
+                                                         ],
+                                                "invest":  {
+                                                               "heading":  "How investors can get exposure",
+                                                               "examples":  [
+                                                                                {
+                                                                                    "name":  "Helmerich \u0026 Payne (NYSE: HP)",
+                                                                                    "note":  "Directional drilling capability relevant to long sealed laterals."
+                                                                                },
+                                                                                {
+                                                                                    "name":  "Eavor",
+                                                                                    "note":  "Developer of multilateral closed-loop designs where drilling dominates cost."
+                                                                                }
+                                                                            ]
+                                                           }
                                             },
                                "reservoir":  {
                                                  "title":  "Underground heat exchange",
                                                  "blurb":  "Heat conducts from the surrounding rock through the pipe wall into the circulating fluid. The amount of heat collected depends on rock temperature and conductivity, pipe surface area, loop geometry and fluid flow. Increasing loop length can improve heat extraction but also increases drilling cost.",
-                                                 "kpis":  [
-                                                              "Heat-transfer surface area",
-                                                              "Outlet / return fluid temperature",
-                                                              "Thermal drawdown over time"
-                                                          ],
                                                  "differenceFrom":  {
                                                                         "heading":  "Difference from EGS and Superhot",
                                                                         "text":  "CLGS transfers heat through sealed pipes. EGS brings fluid into direct contact with fractured rock; superhot systems produce fluid from extremely hot formations."
@@ -577,16 +920,38 @@
                                                             },
                                                  "sources":  [
                                                                  "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                             ]
+                                                             ],
+                                                 "kpis":  [
+                                                              {
+                                                                  "label":  "Heat-transfer surface area",
+                                                                  "detail":  "Measured as exchange area, return temperature, drawdown over time, and pressure drop. Important because CLGS output is limited by conduction into the pipe."
+                                                              },
+                                                              {
+                                                                  "label":  "Outlet / return fluid temperature",
+                                                                  "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                              },
+                                                              {
+                                                                  "label":  "Thermal drawdown over time",
+                                                                  "detail":  "Measured as lost fluid fraction, temperature decline, or breakthrough timing. Important because short-lived heat or high makeup water destroys project economics."
+                                                              }
+                                                          ],
+                                                 "invest":  {
+                                                                "heading":  "How investors can get exposure",
+                                                                "examples":  [
+                                                                                 {
+                                                                                     "name":  "Eavor",
+                                                                                     "note":  "Closed-loop heat-exchange performance is central to the developer technology thesis."
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "XGS Energy",
+                                                                                     "note":  "Closed-loop heat extraction technology developer."
+                                                                                 }
+                                                                             ]
+                                                            }
                                              },
                                "monitoring":  {
                                                   "title":  "Sensors \u0026 leak monitoring",
                                                   "blurb":  "Temperature, pressure and flow sensors track circulation and heat transfer throughout the closed loop. Pressure and flow measurements can also help identify leaks or changes in system performance, supporting maintenance and long-term operation.",
-                                                  "kpis":  [
-                                                               "Downhole temperature and pressure trends",
-                                                               "Flow / leak-detection alarms",
-                                                               "Seismic monitoring requirements"
-                                                           ],
                                                   "differenceFrom":  {
                                                                          "heading":  "Difference from EGS and Superhot",
                                                                          "text":  "CLGS monitoring focuses on the sealed loop’s temperature, pressure, flow and integrity. EGS adds reservoir flow distribution, water loss and induced seismicity. Superhot requires instrumentation that can withstand extreme temperatures."
@@ -597,16 +962,34 @@
                                                              },
                                                   "sources":  [
                                                                   "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                              ]
+                                                              ],
+                                                  "kpis":  [
+                                                               {
+                                                                   "label":  "Downhole temperature and pressure trends",
+                                                                   "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                               },
+                                                               {
+                                                                   "label":  "Flow / leak-detection alarms",
+                                                                   "detail":  "Tracked from project disclosures and the CATF EGS Projects Data fields where available. Important because it connects this plant part to bankability, safety, or cost."
+                                                               },
+                                                               {
+                                                                   "label":  "Seismic monitoring requirements",
+                                                                   "detail":  "Measured as sensor coverage, uptime, and usable data availability. Important because operators cannot manage what they cannot observe."
+                                                               }
+                                                           ],
+                                                  "invest":  {
+                                                                 "heading":  "How investors can get exposure",
+                                                                 "examples":  [
+                                                                                  {
+                                                                                      "name":  "SLB (NYSE: SLB)",
+                                                                                      "note":  "Temperature, pressure and integrity monitoring applicable to sealed loops."
+                                                                                  }
+                                                                              ]
+                                                             }
                                               },
                                "pumps":  {
                                              "title":  "Circulation pumps",
                                              "blurb":  "Pumps circulate working fluid through the underground loop and surface power plant. Pump capacity and pipe dimensions determine the flow rate and pressure required; friction losses in long loops affect pumping energy and net electricity output.",
-                                             "kpis":  [
-                                                          "Pumping parasitic load",
-                                                          "Flow rate vs return temperature",
-                                                          "Loop pressure drop"
-                                                      ],
                                              "differenceFrom":  {
                                                                     "heading":  "Difference from EGS and Superhot",
                                                                     "text":  "CLGS circulates fluid within a sealed loop. EGS pumps inject and produce water through a fractured reservoir. Superhot systems may require specialized equipment to handle produced fluids."
@@ -617,16 +1000,34 @@
                                                         },
                                              "sources":  [
                                                              "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                         ]
+                                                         ],
+                                             "kpis":  [
+                                                          {
+                                                              "label":  "Pumping parasitic load",
+                                                              "detail":  "Measured as kW or % of gross generation consumed by pumps/auxiliaries, and required injection pressure. Important because parasitic load reduces sellable MWh."
+                                                          },
+                                                          {
+                                                              "label":  "Flow rate vs return temperature",
+                                                              "detail":  "Measured as kg/s or L/s of circulating fluid after stimulation/testing. Important because insufficient flow leaves an expensive well uneconomic."
+                                                          },
+                                                          {
+                                                              "label":  "Loop pressure drop",
+                                                              "detail":  "Measured as lateral length (m) and rate of penetration (m/hr). Important because longer laterals can raise reservoir contact while ROP drives rig-time cost."
+                                                          }
+                                                      ],
+                                             "invest":  {
+                                                            "heading":  "How investors can get exposure",
+                                                            "examples":  [
+                                                                             {
+                                                                                 "name":  "Industrial pump OEMs / project EPC",
+                                                                                 "note":  "Circulation pumps are mature equipment; exposure is usually via suppliers or the project company."
+                                                                             }
+                                                                         ]
+                                                        }
                                          },
                                "plant":  {
                                              "title":  "Heat exchangers \u0026 ORC generation",
                                              "blurb":  "Heat exchangers transfer energy from the hot closed-loop fluid to a secondary working fluid, which drives a turbine in an Organic Rankine Cycle (ORC). The ORC converts the collected geothermal heat into electricity, with performance largely determined by the temperature and flow rate delivered from underground.",
-                                             "kpis":  [
-                                                          "Delivered fluid temperature",
-                                                          "Net ORC output",
-                                                          "Drilling share of project cost / LCOE"
-                                                      ],
                                              "differenceFrom":  {
                                                                     "heading":  "Difference from EGS and Superhot",
                                                                     "text":  "CLGS generally uses a binary cycle because its underground fluid remains inside a sealed loop. EGS commonly uses binary ORC at moderate temperatures. Superhot resources may support direct steam where fluid conditions allow."
@@ -637,16 +1038,34 @@
                                                         },
                                              "sources":  [
                                                              "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                         ]
+                                                         ],
+                                             "kpis":  [
+                                                          {
+                                                              "label":  "Delivered fluid temperature",
+                                                              "detail":  "Measured as C at bottom-hole, resource, or surface depending on the cited field. Important because temperature sets convertible energy and plant cycle choice."
+                                                          },
+                                                          {
+                                                              "label":  "Net ORC output",
+                                                              "detail":  "Measured as MWe gross/net, capacity factor, and availability. Important because revenue tracks delivered electricity, not nameplate alone."
+                                                          },
+                                                          {
+                                                              "label":  "Drilling share of project cost / LCOE",
+                                                              "detail":  "Tracked from project disclosures and the CATF EGS Projects Data fields where available. Important because it connects this plant part to bankability, safety, or cost."
+                                                          }
+                                                      ],
+                                             "invest":  {
+                                                            "heading":  "How investors can get exposure",
+                                                            "examples":  [
+                                                                             {
+                                                                                 "name":  "Ormat Technologies (NYSE: ORA)",
+                                                                                 "note":  "ORC plant technology commonly paired with closed-loop heat delivery."
+                                                                             }
+                                                                         ]
+                                                        }
                                          },
                                "water":  {
                                              "title":  "Cooling \u0026 fluid management",
                                              "blurb":  "Cooling systems condense the ORC working fluid after it passes through the turbine so it can be circulated again. Air-cooled condensers reduce water use, while wet cooling can improve heat rejection. Cooling design affects plant efficiency, water demand and operating costs.",
-                                             "kpis":  [
-                                                          "Air vs wet cooling choice",
-                                                          "Hot-weather output derate",
-                                                          "Working-fluid inventory / makeup"
-                                                      ],
                                              "differenceFrom":  {
                                                                     "heading":  "Difference from EGS and Superhot",
                                                                     "text":  "CLGS has a sealed underground loop, so reservoir water loss is not a major operating issue. EGS must manage water losses from the reservoir. Superhot systems may also need to cool and reinject produced fluids."
@@ -657,16 +1076,34 @@
                                                         },
                                              "sources":  [
                                                              "https://www.sciencedirect.com/science/article/pii/S1364032125008500"
-                                                         ]
+                                                         ],
+                                             "kpis":  [
+                                                          {
+                                                              "label":  "Air vs wet cooling choice",
+                                                              "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                          },
+                                                          {
+                                                              "label":  "Hot-weather output derate",
+                                                              "detail":  "Tracked from project disclosures and the CATF EGS Projects Data fields where available. Important because it connects this plant part to bankability, safety, or cost."
+                                                          },
+                                                          {
+                                                              "label":  "Working-fluid inventory / makeup",
+                                                              "detail":  "Measured as water use, wet vs dry selection, and output derate. Important because cooling trades water use against net power."
+                                                          }
+                                                      ],
+                                             "invest":  {
+                                                            "heading":  "How investors can get exposure",
+                                                            "examples":  [
+                                                                             {
+                                                                                 "name":  "Ormat Technologies (NYSE: ORA)",
+                                                                                 "note":  "Cooling packaged with binary plant supply."
+                                                                             }
+                                                                         ]
+                                                        }
                                          },
                                "grid":  {
                                             "title":  "Grid connection",
                                             "blurb":  "Substations, transformers and transmission lines connect the power plant to the electricity grid. Interconnection costs and transmission access are important project considerations, particularly because the economics of closed-loop systems depend on maximizing net electricity output relative to drilling costs.",
-                                            "kpis":  [
-                                                         "Interconnection cost ($/kW)",
-                                                         "Time to interconnect",
-                                                         "Net MW delivered"
-                                                     ],
                                             "differenceFrom":  {
                                                                    "heading":  "Difference from EGS and Superhot",
                                                                    "text":  "Grid equipment is the same as for EGS and superhot. For CLGS, the key project question is whether net output justifies drilling and interconnection costs."
@@ -677,7 +1114,30 @@
                                                        },
                                             "sources":  [
                                                             "https://atb.nlr.gov/electricity/2025/geothermal"
-                                                        ]
+                                                        ],
+                                            "kpis":  [
+                                                         {
+                                                             "label":  "Interconnection cost ($/kW)",
+                                                             "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                         },
+                                                         {
+                                                             "label":  "Time to interconnect",
+                                                             "detail":  "Measured as $/kW interconnection cost, months in queue, and upgrade requirements. Important because delayed grid access can strand an otherwise ready plant."
+                                                         },
+                                                         {
+                                                             "label":  "Net MW delivered",
+                                                             "detail":  "Measured as MWe gross/net, capacity factor, and availability. Important because revenue tracks delivered electricity, not nameplate alone."
+                                                         }
+                                                     ],
+                                            "invest":  {
+                                                           "heading":  "How investors can get exposure",
+                                                           "examples":  [
+                                                                            {
+                                                                                "name":  "Project-level financing",
+                                                                                "note":  "Interconnection cost is part of whether net CLGS output clears the hurdle rate."
+                                                                            }
+                                                                        ]
+                                                       }
                                         }
                            }
               }

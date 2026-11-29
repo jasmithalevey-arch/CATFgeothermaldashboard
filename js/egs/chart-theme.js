@@ -4,28 +4,27 @@
  */
 (function (global) {
   const COLORS = {
-    brandA: "#0047BB",
-    brandB: "#012169",
-    brandC: "#00C2F3",
-    brandF: "#C45B9B",
-    accentEgs: "#2F6F5E",
-    accentShr: "#9B2D6B",
-    accentClgs: "#1F3F8A",
-    muted: "#3D4F6F",
-    faint: "#6B7A90",
-    grid: "#E6EAF0",
+    brandA: "#3B6FB6",
+    brandB: "#012149",
+    brandC: "#5BC2E7",
+    brandF: "#89D4F0",
+    accentEgs: "#3B6FB6",
+    accentShr: "#012149",
+    accentClgs: "#5BC2E7",
+    muted: "#5A6B7D",
+    faint: "#A8B5C4",
+    grid: "#E8EEF4",
     paper: "#FFFFFF",
     plot: "#FFFFFF",
   };
 
   const SEQUENCE = [
+    COLORS.brandB,
     COLORS.brandA,
-    COLORS.brandF,
     COLORS.brandC,
-    COLORS.accentEgs,
-    COLORS.accentShr,
-    COLORS.accentClgs,
-    "#5B6C8F",
+    COLORS.brandF,
+    "#4A7FC4",
+    "#A8B5C4",
   ];
 
   const baseLayout = {

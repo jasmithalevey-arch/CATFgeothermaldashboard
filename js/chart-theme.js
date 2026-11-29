@@ -10,16 +10,18 @@
  */
 const ChartTheme = (() => {
   const colors = {
-    cobalt: '#0047BB',   // primary: geothermal / the series we are highlighting
-    chathams: '#153171', // text, second series
-    cadet: '#ABB8C3',    // comparison series (solar, hydro, gas) and gridlines
-    accent: '#FFDE8D',   // highlights and annotations
-    sky: '#56BFEE',      // optional extra series (approximate CATF button blue)
-    gridline: '#E6EBEF',
+    cobalt: '#3B6FB6',   // CATF medium blue
+    chathams: '#012149', // CATF deep navy (text / dark series)
+    cadet: '#A8B5C4',    // muted series / grid companions
+    accent: '#5BC2E7',   // CATF sky / Donate blue
+    sky: '#5BC2E7',
+    mid: '#4A7FC4',
+    navy: '#012149',
+    gridline: '#E8EEF4',
   };
 
-  // Default order when a chart has several series. Geothermal should always be the first (cobalt).
-  const palette = [colors.cobalt, colors.chathams, colors.cadet, colors.sky, colors.accent];
+  // CATF site blues first; keep a clear navy → mid → sky progression.
+  const palette = [colors.navy, colors.cobalt, colors.accent, colors.mid, colors.cadet];
 
   const fonts = {
     body: 'Montserrat, system-ui, sans-serif',

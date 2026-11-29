@@ -1,6 +1,5 @@
 /**
- * Plant map (from egs-dash) — EGS / Superhot rock / Closed-loop schematics.
- * Hover updates sticky popup. KPI detail navigation is stubbed for now.
+ * Plant map — EGS / Superhot rock / Closed-loop schematics with investor popups.
  */
 (function (global) {
   const STACK = ["egs", "shr", "clgs"];
@@ -75,17 +74,63 @@
       </span>`;
   }
 
+  function kpiItems(card) {
+    return (card.kpis || []).map((k) => {
+      if (typeof k === "string") {
+        return { label: k, detail: "Hover for context once this KPI is expanded in the data file." };
+      }
+      return { label: k.label || "", detail: k.detail || "" };
+    });
+  }
+
+  function kpisHtml(card) {
+    const items = kpiItems(card);
+    if (!items.length) return "";
+    const lis = items
+      .map(
+        (k) => `
+        <li class="map-popup-kpi" tabindex="0">
+          <span class="map-popup-kpi-label">${escapeHtml(k.label)}</span>
+          <span class="map-popup-kpi-tip" role="tooltip">${escapeHtml(k.detail)}</span>
+        </li>`
+      )
+      .join("");
+    return `
+      <section class="map-popup-kpis-block">
+        <h4 class="map-popup-subhead">Applicable KPIs</h4>
+        <ul class="map-popup-kpis">${lis}</ul>
+        <p class="map-popup-kpi-hint">Hover a KPI for how it is measured and why it matters.</p>
+      </section>`;
+  }
+
+  function investHtml(card) {
+    if (!card.invest || !card.invest.examples || !card.invest.examples.length) return "";
+    const items = card.invest.examples
+      .map(
+        (ex) => `
+        <li>
+          <strong>${escapeHtml(ex.name)}</strong>
+          <span>${escapeHtml(ex.note)}</span>
+        </li>`
+      )
+      .join("");
+    return `
+      <section class="map-popup-block map-popup-invest">
+        <h4 class="map-popup-subhead">${escapeHtml(card.invest.heading || "How investors can get exposure")}</h4>
+        <ul class="map-popup-invest-list">${items}</ul>
+      </section>`;
+  }
+
   function popupHtml(data, kind, sectionId) {
     if (!kind || !sectionId) {
       return `
         <p class="map-popup-plant">Interactive map</p>
         <h3 class="map-popup-title">Hover a numbered part</h3>
-        <p class="map-popup-empty">Hover a numbered bubble for the sticky summary. Hover the (i) next to a title for sources.</p>`;
+        <p class="map-popup-empty">Hover a numbered bubble for the sticky summary. Hover the (i) next to a title for sources, and hover each Applicable KPI for measurement detail.</p>`;
     }
     const meta = data.plants[kind];
     const card = data.hover[kind][sectionId];
     const sec = sectionById(data, sectionId);
-    const kpis = (card.kpis || []).map((k) => `<li>${escapeHtml(k)}</li>`).join("");
     const diff = card.differenceFrom
       ? `<section class="map-popup-block">
           <h4 class="map-popup-subhead">${escapeHtml(card.differenceFrom.heading)}</h4>
@@ -107,8 +152,8 @@
       <p class="map-popup-blurb">${escapeHtml(card.blurb)}</p>
       ${diff}
       ${proven}
-      <ul class="map-popup-kpis">${kpis}</ul>
-      <p class="map-popup-cta"><span class="map-popup-soon">KPI detail coming soon</span></p>`;
+      ${investHtml(card)}
+      ${kpisHtml(card)}`;
   }
 
   function setActiveBubbles(root, kind, sectionId) {
@@ -122,9 +167,9 @@
 
   async function mount(container) {
     container.innerHTML = `
-      <div class="panel-intro">
+      <div class="panel-intro panel-intro-wide">
         <h2>Plant map · EGS, Superhot rock, Closed-loop</h2>
-        <p>Scroll the stacked schematics. Hover a numbered bubble for the sticky summary. Hover the <strong>(i)</strong> next to a part title for sources.</p>
+        <p>Scroll the stacked schematics. Hover a numbered bubble for the sticky summary. Hover the <strong>(i)</strong> next to a part title for sources, and hover each <strong>Applicable KPI</strong> for how it is measured and why investors care.</p>
       </div>
       <div class="status-banner" data-tone="loading">Loading map data…</div>
       <div class="map-layout" hidden>

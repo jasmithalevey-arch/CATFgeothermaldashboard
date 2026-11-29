@@ -4,10 +4,10 @@
  */
 (function (global) {
   const STATUS = {
-    operating: '#03CDA7',
-    planned: '#0047BB',
-    inactive: '#ABB8C3',
-    trend: '#153171',
+    operating: '#5BC2E7',
+    planned: '#3B6FB6',
+    inactive: '#A8B5C4',
+    trend: '#012149',
   };
 
   function statusColor(sc) {
@@ -92,8 +92,8 @@
           <div class="cost-chart-block" data-mode="year">
             <div class="cost-focus-header">
               <div class="cost-focus-heading">
-                <h2 class="cost-focus-title">Cost per meter over the past 20 years</h2>
-                <p class="cost-focus-lede">Normalized drilling cost per meter for wells completed from 2006 onward. The line is directional, not a forecast. Hover a point — the panel on the right shows that well’s reported values.</p>
+                <h2 class="cost-focus-title">Drilling Cost Trends</h2>
+                <p class="cost-focus-lede">Shows reported geothermal drilling costs per meter of measured depth (MD), which includes both vertical and horizontal drilled sections, for wells completed since 2006, adjusted to 2024 USD. Each point represents an individual well; the dashed line shows the overall trend in the dataset, not a forecast. Hover over a point to view its reported cost and well details.</p>
               </div>
             </div>
             <div class="cost-legend">${statusLegendHtml('Linear direction')}</div>
@@ -111,8 +111,8 @@
           <div class="cost-chart-block" data-mode="depth">
             <div class="cost-focus-header">
               <div class="cost-focus-heading">
-                <h2 class="cost-focus-title">Cost per well by measured depth</h2>
-                <p class="cost-focus-lede">Estimated drilling cost per well versus measured depth. The dashed line is the average cost for a well at that depth — points below it are cheaper than average; points above it are more expensive than average. Hover a point for that well’s reported values.</p>
+                <h2 class="cost-focus-title">Drilling Cost by Measured Depth</h2>
+                <p class="cost-focus-lede">Shows estimated drilling cost for individual geothermal wells against measured depth (MD). The dashed line represents the average cost at each depth, providing a benchmark to compare wells of similar lengths. Points below the line are less expensive than average; points above it are more expensive. Hover over a point to view the well’s reported cost and details.</p>
               </div>
             </div>
             <div class="cost-legend">${statusLegendHtml('Avg cost at that depth')}</div>
@@ -218,7 +218,7 @@
         title: { text: '' },
         xaxis: {
           title: {
-            text: modeName === 'year' ? 'Year drilled' : 'Measured depth (m)',
+            text: modeName === 'year' ? 'Year drilled' : 'Measured depth (m MD)',
             font: { family: fonts.body, size: 12, color: colors.chathams },
           },
           range: modeName === 'year' ? [2005.5, 2026.5] : undefined,
@@ -227,7 +227,7 @@
         },
         yaxis: {
           title: {
-            text: modeName === 'year' ? 'Cost ($2024 / m)' : 'Cost / well ($M)',
+            text: modeName === 'year' ? 'Drilling cost ($2024 / m MD)' : 'Drilling cost / well ($M, $2024)',
             font: { family: fonts.body, size: 12, color: colors.chathams },
           },
           rangemode: 'tozero',
