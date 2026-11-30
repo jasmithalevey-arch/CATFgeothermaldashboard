@@ -22,10 +22,15 @@ Dashboard.registerTab({
       source: 'Aman, M.M, Solangi, K.H, Hossain, M.S, A., B., Jasmon, G.B, H., M., Bakar, A.H.A, & Kazi, S.N. (2015). A review of Safety, Health and Environmental (SHE) issues of solar energy system. Renewable and Sustainable Energy Reviews, 41, 1190–1204.',
       url: 'https://doi.org/10.1016/j.rser.2014.08.086',
     };
+    const waterConsumptionSourceCitation = {
+      source: 'Macknick, J., Newmark, R., Heath, G., & Hallett, K. C. (2012). Operational water consumption and withdrawal factors for electricity generating technologies: A review of existing literature. Environmental Research Letters, 7(4), 045802.',
+      url: 'https://doi.org/10.1088/1748-9326/7/4/045802',
+    };
     const createKpi = config => ({
       chartType: 'bar',
       chartMode: '',
       sourceIndependent: false,
+      egsSpecific: true,
       dataBySource: {},
       rangeData: [],
       learningCurveData: [],
@@ -39,11 +44,20 @@ Dashboard.registerTab({
         chartLabel: 'Source utilization',
         chartType: 'capacity',
         explanation: '<strong>Why this matters:</strong> Capacity factor measures how much electricity a plant generates as a share of the maximum output it could provide.<br><strong>What the chart shows:</strong> Hydroelectricity, utility-scale solar PV, and natural gas have lower capacity factors than EGS. EIA reports a 65.9% capacity factor for geothermal overall, not EGS specifically. The National Laboratory of the Rockies sets an 80%–90% capacity-factor range benchmark for its EGS projections.',
+        capacityProject: {
+          name: 'Fervo Cape Station; Utah',
+          value: 90,
+          valueLabel: '90%',
+          sourceCitation: {
+            source: 'Fervo Cape Station; Utah (90%)',
+            url: 'https://desertcommunityenergy.org/wp-content/uploads/2023/02/DCE_FervoEnergy_Cape_Generating_Engineering_Assessment-c1.pdf',
+          },
+        },
         dataBySource: {
           Geothermal: {
             benchmark: { value: '85% (range: 80%–90%)' },
             points: [{
-              label: 'EGS',
+              label: 'Geothermal (EGS)',
               value: 85,
               valueLabel: '85%',
               error: 5,
@@ -90,7 +104,7 @@ Dashboard.registerTab({
         explanation: '<strong>Why this matters:</strong> Levelized cost of electricity measures the average cost of generating a unit of energy over a plant’s lifetime.<br><strong>What the chart shows:</strong> LCOEs vary with initial and operating expenses. Conventional geothermal has an LCOE of $67–$111 (Lazard) and a U.S. near-field baseline LCOE of $55–$80. Top-performing EGS projects can achieve very low LCOEs, outperforming other renewables.',
         benchmarkSource: 'Selected technology',
         dataBySource: {
-          Geothermal: { benchmark: { value: 'EGS · $35–$250/MWh' } },
+          Geothermal: { benchmark: { value: 'Geothermal (EGS) · $35–$250/MWh' } },
           Hydroelectric: { benchmark: { value: 'Hydropower · $20–$190/MWh' } },
           'Natural gas': { benchmark: { value: 'Natural Gas · $51–$129/MWh' } },
           Solar: { benchmark: { value: 'Solar PV · $40–$98/MWh' } },
@@ -100,13 +114,26 @@ Dashboard.registerTab({
         rangeUnit: '/MWh',
         rangeData: [
           {
-            technology: 'EGS',
+            technology: 'Geothermal (EGS)',
             source: 'Geothermal',
             lower: 35,
             upper: 250,
             sourceCitation: {
               source: 'Zayed Bin, S., & Sheng, J. J. (2026). A critical review of the techno-economic feasibility and sustainability of enhanced geothermal systems (EGS): Global insights and strategic pathways. Renewable and Sustainable Energy Reviews, 230, 116689.',
               url: 'https://doi.org/10.1016/j.rser.2025.116689',
+            },
+            lowerEndpoint: {
+              description: 'Gonghe Basin, northwestern China',
+              sourceCitation: {
+                source: 'Gonghe Basin, northwestern China',
+                url: 'https://www.sciencedirect.com/science/article/pii/S0959652622007417',
+              },
+            },
+            upperEndpoint: {
+              description: 'Upper bound reported by Sultan & Sheng (2026)',
+              sourceCitation: {
+                source: 'Upper bound reported by Sultan & Sheng (2026)',
+              },
             },
           },
           {
@@ -157,7 +184,7 @@ Dashboard.registerTab({
         rangeData: [
           {
             technology: 'Enhanced geothermal systems (EGS)',
-            label: 'EGS',
+            label: 'Geothermal (EGS)',
             source: 'Geothermal',
             lower: 8560,
             upper: 13544,
@@ -197,6 +224,7 @@ Dashboard.registerTab({
         name: 'Energy Payback Time',
         chartLabel: 'Energy payback time ranges',
         chartType: 'range',
+        egsSpecific: false,
         explanation: '<strong>Why this matters:</strong> Financial payback is project-dependent and not clearly outlined for EGS. The chart instead uses energy payback time (EPT), the years a project takes to make up the energy spent on its development.<br><strong>What the chart shows:</strong> General energy payback-time ranges by power source; EGS is not specified separately from geothermal. The cited review was published in 2015, with the underlying data believed to be from 2014. Newer technologies—especially fast-growing fields such as EGS—may have lower energy payback times.',
         sourceIndependent: true,
         benchmarkSource: '2015 peer-reviewed study',
@@ -238,10 +266,81 @@ Dashboard.registerTab({
         featured: true,
       }),
       createKpi({
+        key: 'water-consumption',
+        name: 'Water Consumption',
+        chartLabel: 'Water consumption ranges',
+        chartType: 'range',
+        explanation: '<strong>Why this matters:</strong> Operational water consumption affects the resource and environmental footprint of electricity generation.<br><strong>What the chart shows:</strong> Water consumption varies by technology. EGS has a median consumption of 505 gal/MWh, conventional geothermal 270 gal/MWh, solar PV 1 gal/MWh, and natural gas combined-cycle towers 205 gal/MWh. Hydroelectric has a median of 4,491 gal/MWh; its wide range is included in the data table but omitted from the figure, consistent with the source.',
+        sourceIndependent: true,
+        benchmarkSource: '2012 peer-reviewed review',
+        benchmark: { value: 'Overall range: 0–18,000 gal/MWh' },
+        rangeAxisTitle: 'Water consumption (gal/MWh)',
+        rangeAxisMax: 800,
+        rangeUnit: ' gal/MWh',
+        chartNote: 'Hydropower’s full reported range is included in the table but omitted from the figure. The plotted range is scaled to 0–800 gal/MWh for readability.',
+        rangeData: [
+          {
+            technology: 'EGS (dry, EGS)',
+            label: 'Geothermal (EGS)',
+            source: 'Geothermal',
+            method: 'Dry cooling; hydraulic stimulation',
+            lower: 290,
+            median: 505,
+            upper: 720,
+            sourceCitation: waterConsumptionSourceCitation,
+          },
+          {
+            technology: 'Conventional geothermal (dry, binary)',
+            label: 'Conventional geothermal',
+            source: 'Geothermal',
+            method: 'Dry cooling; outside water sources used for cooling',
+            lower: 270,
+            median: 270,
+            upper: 270,
+            sourceCitation: waterConsumptionSourceCitation,
+          },
+          {
+            technology: 'PV Solar',
+            label: 'Solar PV',
+            source: 'Solar',
+            method: 'No cooling; occasional panel washing',
+            lower: 0,
+            median: 1,
+            upper: 5,
+            sourceCitation: waterConsumptionSourceCitation,
+          },
+          {
+            technology: 'Natural gas (tower, combined cycle)',
+            label: 'Natural gas',
+            source: 'Natural gas',
+            method: 'Recirculating cooling',
+            lower: 130,
+            median: 205,
+            upper: 300,
+            sourceCitation: waterConsumptionSourceCitation,
+          },
+          {
+            technology: 'Hydroelectric (in-stream & reservoir)',
+            label: 'Hydroelectric',
+            source: 'Hydroelectric',
+            method: 'Wet; published estimates allocate all reservoir evaporation to power production. The full range is provided in tables but excluded from figures, which span approximately 0–1,200 gal/MWh.',
+            lower: 1425,
+            median: 4491,
+            upper: 18000,
+            sourceCitation: waterConsumptionSourceCitation,
+            showInChart: false,
+          },
+        ],
+        purpose: 'Environmental resource use',
+        availability: 'Reported as median, minimum and maximum estimates',
+        featured: true,
+      }),
+      createKpi({
         key: 'lifetime',
         name: 'Operating Lifetime',
         chartLabel: 'Lifetime by technology',
         chartType: 'bar',
+        egsSpecific: false,
         explanation: '<strong>Why this matters:</strong> Lifetime represents how long a plant can operate. This matters because operating costs are generally much lower than capital expenditures.<br><strong>What the chart shows:</strong> The chart presents lifetime estimates for various power sources. EGS is not specified separately from geothermal.',
         unit: 'years',
         yAxisTitle: 'Lifetime (years)',
@@ -277,6 +376,7 @@ Dashboard.registerTab({
         name: 'Resource & Funding Allocation',
         chartLabel: '2024 EIA federal support ($M)',
         chartType: 'stacked',
+        egsSpecific: false,
         explanation: '<strong>Why this matters:</strong> Government spending is one of many possible funding measures and offers a comparable, evaluable basis across energy sources.<br><strong>What the chart shows:</strong> Geothermal federal support is lower than natural gas and petroleum, but higher than hydropower. EGS is not reported separately.<br><strong>2026 DOE announcement:</strong> More than <strong>$99 million</strong> was announced for 21 geothermal projects selected for award negotiations, five of which focused on EGS field tests.',
         dataBySource: {
           Geothermal: { benchmark: { value: 'Total: $353M · R&D: $45M' } },
@@ -328,13 +428,13 @@ Dashboard.registerTab({
         name: 'Policy Support',
         chartLabel: 'State Energy Legislation',
         chartType: 'stacked',
-        explanation: '<strong>Why this matters:</strong> Policy influences permitting speeds, tax rebates, funding, and other conditions for energy development.<br><strong>What the chart shows:</strong> Counts 2026 state-level policies by power source. Five enacted bills can relate to EGS. Geothermal has more proposed and enacted bills than hydropower, but remains behind solar and natural gas.',
+        explanation: '<strong>Why this matters:</strong> Policy influences permitting speeds, tax rebates, funding, and other conditions for energy development.<br><strong>What the chart shows:</strong> Counts 2026 state-level policies by power source. Five enacted bills can relate to EGS. Geothermal (EGS) has more proposed and enacted bills than hydropower, but remains behind solar and natural gas.',
         unit: 'bills',
         benchmarkSource: 'Selected technology',
         dataBySource: {
           Geothermal: {
-            sourceLabel: 'EGS',
-            benchmark: { value: 'EGS · Proposed: 32 · Enacted: 5' },
+            sourceLabel: 'Geothermal (EGS)',
+            benchmark: { value: 'Geothermal (EGS) · Proposed: 32 · Enacted: 5' },
             points: [
               { label: 'Proposed', value: 32 },
               { label: 'Enacted', value: 5 },
@@ -368,7 +468,7 @@ Dashboard.registerTab({
         stackedData: [
           {
             source: 'Geothermal',
-            label: 'EGS',
+            label: 'Geothermal (EGS)',
             total: 32,
             subset: 5,
             sourceCitation: policySourceCitation,
@@ -405,12 +505,12 @@ Dashboard.registerTab({
       }),
       createKpi({
         key: 'learning-curve',
-        name: 'PV Energy Learning Curve',
-        chartLabel: 'Historical global PV · 2010–2023',
+        name: 'EGS and PV Energy Learning Curves',
+        chartLabel: 'Global PV history & U.S. EGS projections · 2010–2050',
         chartType: 'learningCurve',
         sourceIndependent: true,
-        benchmarkSource: 'Global PV',
-        benchmark: { value: '2023: 1,417,124 MW · $44/MWh' },
+        benchmarkSource: 'PV + Geothermal (EGS)',
+        benchmark: { value: 'PV 2023: 1,417,124 MW · $44/MWh | Geothermal (EGS) 2050: 90,520 MW · $45.9/MWh' },
         learningCurveData: [
           { year: 2010, capacity: 40222, lcoe: 460 },
           { year: 2011, capacity: 70954, lcoe: 343 },
@@ -427,15 +527,25 @@ Dashboard.registerTab({
           { year: 2022, capacity: 1051304, lcoe: 50 },
           { year: 2023, capacity: 1417124, lcoe: 44 },
         ],
-        chartNote: 'The supplied data covers the historical PV curve; no EGS comparison values were included.',
-        purpose: 'LCOE decline as cumulative PV capacity grows',
-        availability: 'Historical data supplied for 2010–2023',
+        egsLearningCurveData: [
+          { year: 2021, capacity: 0, lcoe: 480 },
+          { year: 2022, capacity: 116, lcoe: 450 },
+          { year: 2023, capacity: 116, lcoe: 340 },
+          { year: 2024, capacity: 701, lcoe: 150 },
+          { year: 2030, capacity: 1000, lcoe: 65 },
+          { year: 2035, capacity: 38300, lcoe: 45.6 },
+          { year: 2050, capacity: 90520, lcoe: 45.9 },
+        ],
+        chartNote: 'EGS points are horizontally rescaled to match the reference layout; hover over a point to see its supplied cumulative capacity.',
+        purpose: 'Compare LCOE as cumulative capacity grows',
+        availability: 'Historical global PV data and U.S. EGS past and projected data supplied through 2050',
         featured: true,
       }),
       createKpi({
         key: 'sentiment',
         name: 'Stakeholder Sentiment',
         chartType: 'sentiment',
+        egsSpecific: false,
         explanation: '<strong>Why this matters:</strong> Public sentiment toward electricity sources helps identify concerns, inform policy initiatives, and guide development and investment, especially at location-dependent sites.<br><strong>What the chart shows:</strong> Geothermal is generally viewed favorably, though less so than solar and hydropower. The 72% figure includes conventional geothermal. A separate American EGS study reported +1.16 on a −3 to +3 scale; it cannot be converted to a comparable percentage, but suggests a generally positive view.<br><strong>EGS-specific study:</strong> Balog-Way, D., McComas, K., Lambert, C., Cousse, J., &amp; Trutnevyte, E. (2026). Public perceptions of enhanced geothermal systems: A cross-national study on affective imagery, familiarity, and support. <em>Energy Policy, 208</em>, 114917. <a href="https://doi.org/10.1016/j.enpol.2025.114917" target="_blank" rel="noopener">https://doi.org/10.1016/j.enpol.2025.114917</a>',
         benchmarkSource: 'Selected technology',
         dataBySource: {
@@ -478,21 +588,11 @@ Dashboard.registerTab({
 
     container.innerHTML = `
       <div class="power-comparison-page">
-        <section class="power-comparison-egs-placeholder" aria-labelledby="power-comparison-egs-title">
-          <h2 id="power-comparison-egs-title">Geothermal vs. EGS</h2>
-          <div class="power-comparison-egs-placeholder-grid">
-            <div class="power-comparison-egs-placeholder-column"><strong>Geothermal</strong></div>
-            <div class="power-comparison-egs-placeholder-column"><strong>EGS</strong></div>
-          </div>
+        <section class="power-comparison-overview" aria-labelledby="power-comparison-overview-title">
+          <p class="power-comparison-eyebrow">Overview</p>
+          <h2 id="power-comparison-overview-title">Geothermal industry comparison</h2>
+          <p class="power-comparison-intro">This tab provides insight into key KPIs for geothermal power, specifically for EGS unless otherwise indicated. Each KPI is explained further using the (i) feature, and by clicking the relevant data point, you can find the source used to collect the data.</p>
         </section>
-
-        <div class="power-comparison-heading">
-          <div>
-            <p class="power-comparison-eyebrow">ENERGY TECHNOLOGY BENCHMARKS</p>
-            <p class="power-comparison-intro">Compare financial, technical and policy indicators across energy technologies.</p>
-          </div>
-          <button class="power-comparison-export" type="button">Export</button>
-        </div>
 
         <section class="power-comparison-snapshot" aria-labelledby="power-snapshot-title">
           <div class="power-comparison-source-filter" role="group" aria-label="Filter by energy source">
@@ -502,7 +602,7 @@ Dashboard.registerTab({
                 type="button"
                 data-source="${source}"
                 aria-pressed="${source === selectedSource}"
-              ><strong>${source}</strong></button>`).join('')}
+              ><strong>${source === 'Geothermal' ? 'Geothermal (EGS)' : source}</strong></button>`).join('')}
           </div>
 
           <div class="power-comparison-section-head">
@@ -549,11 +649,34 @@ Dashboard.registerTab({
                   role="img"
                 ></div>
                 ${kpi.chartNote ? `<p class="power-comparison-chart-note">${kpi.chartNote}</p>` : ''}
+                ${kpi.egsSpecific ? '' : '<p class="power-comparison-egs-caveat"><em>This data also encompasses conventional geothermal and is not specific to EGS.</em></p>'}
+                ${kpi.rangeData.some(range => range.method) ? `
+                  <details class="power-comparison-range-details">
+                    <summary>Methods and full data</summary>
+                    <div class="power-comparison-table-wrap">
+                      <table>
+                        <thead>
+                          <tr><th scope="col">Technology</th><th scope="col">Method</th><th scope="col">Median (gal/MWh)</th><th scope="col">Min (gal/MWh)</th><th scope="col">Max (gal/MWh)</th></tr>
+                        </thead>
+                        <tbody>
+                          ${kpi.rangeData.map(range => `
+                            <tr>
+                              <th scope="row">${range.technology}</th>
+                              <td>${range.method}</td>
+                              <td>${range.median.toLocaleString('en-US')}</td>
+                              <td>${range.lower.toLocaleString('en-US')}</td>
+                              <td>${range.upper.toLocaleString('en-US')}</td>
+                            </tr>`).join('')}
+                        </tbody>
+                      </table>
+                    </div>
+                  </details>` : ''}
                 <div class="power-comparison-kpi-detail"><small>BENCHMARK · <span data-benchmark-source="${kpi.key}"></span></small><strong data-benchmark-value="${kpi.key}"></strong></div>
                 <div class="power-comparison-kpi-detail">${kpi.purpose}</div>
               </article>`).join('')}
           </div>
         </section>
+        <button class="power-comparison-export" type="button">Export</button>
         <dialog class="power-comparison-source-dialog" aria-labelledby="power-source-dialog-title">
           <button class="power-comparison-source-dialog-close" type="button" aria-label="Close source details">×</button>
           <p class="power-comparison-eyebrow">DATA SOURCE</p>
@@ -621,23 +744,42 @@ Dashboard.registerTab({
         : 'No data available.';
     }
 
+    function getChartRangeData(kpi) {
+      return kpi.rangeData.filter(range => range.showInChart !== false);
+    }
+
     function formatClickedDataPoint(kpi, point) {
       if (kpi.chartType === 'range') {
-        const range = kpi.rangeData[point.curveNumber];
+        const range = getChartRangeData(kpi)[point.curveNumber];
         if (!range) return `${point.y}: ${point.x}`;
         const prefix = kpi.rangePrefix || '';
         const lower = `${prefix}${range.lower.toLocaleString('en-US')}`;
         const upper = `${prefix}${range.upper.toLocaleString('en-US')}`;
         const value = range.lower === range.upper ? lower : `${lower}–${upper}`;
+        const upperPointIndex = typeof range.median === 'number' ? 2 : 1;
+        const endpoint = point.pointNumber === 0
+          ? range.lowerEndpoint
+          : point.pointNumber === upperPointIndex
+            ? range.upperEndpoint
+            : null;
+        if (endpoint) {
+          const endpointValue = point.pointNumber === 0 ? range.lower : range.upper;
+          return `${range.label || range.technology} · ${prefix}${endpointValue.toLocaleString('en-US')}${kpi.rangeUnit || ''} · ${endpoint.description}`;
+        }
         return `${range.label || range.technology} · ${value}${kpi.rangeUnit || ''}`;
       }
 
       if (kpi.chartType === 'learningCurve') {
-        const data = kpi.learningCurveData[point.pointNumber];
-        return `${data.year} · ${data.capacity.toLocaleString('en-US')} MW · $${data.lcoe}/MWh`;
+        const data = (point.curveNumber === 1 ? kpi.egsLearningCurveData : kpi.learningCurveData)[point.pointNumber];
+        return data
+          ? `${data.year} · ${data.capacity.toLocaleString('en-US')} MW · $${data.lcoe}/MWh`
+          : `${point.x}: ${point.y}`;
       }
 
       if (kpi.chartType === 'capacity') {
+        if (kpi.capacityProject && point.data.name === kpi.capacityProject.name) {
+          return `${kpi.capacityProject.name} · ${kpi.capacityProject.valueLabel}`;
+        }
         const data = getVisiblePoints(kpi).sort((a, b) => (
           capacitySourceOrder.indexOf(a.source) - capacitySourceOrder.indexOf(b.source)
         ))[point.pointNumber];
@@ -666,9 +808,14 @@ Dashboard.registerTab({
     function showSourceDialog(kpi, point) {
       const citation = Array.isArray(point.customdata)
         ? point.customdata.length > 1
-          ? point.customdata[1]
+          ? kpi.chartType === 'range'
+            ? point.customdata[0]
+            : point.customdata[1]
           : point.customdata[0]
         : point.customdata;
+      const range = kpi.chartType === 'range'
+        ? getChartRangeData(kpi)[point.curveNumber]
+        : null;
       sourceDialogPoint.textContent = formatClickedDataPoint(kpi, point);
       sourceDialogCitation.textContent = typeof citation === 'string'
         ? citation
@@ -676,7 +823,9 @@ Dashboard.registerTab({
           ? citation.source || citation.title
           : 'Source details will be added when provided.';
       sourceDialogNote.textContent = citation && typeof citation === 'object'
-        ? citation.note || ''
+        ? range && range.method
+          ? range.method
+          : citation.note || ''
         : '';
       sourceDialogLink.hidden = true;
       sourceDialogLink.removeAttribute('href');
@@ -706,50 +855,88 @@ Dashboard.registerTab({
     }
 
     function createRangeTraces(kpi, theme) {
-      return kpi.rangeData.map(range => {
+      return getChartRangeData(kpi).map(range => {
         const color = range.source === selectedSource ? theme.colors.cobalt : theme.colors.cadet;
         const prefix = kpi.rangePrefix || '';
         const lower = `${prefix}${range.lower.toLocaleString('en-US')}`;
         const upper = `${prefix}${range.upper.toLocaleString('en-US')}`;
+        const median = typeof range.median === 'number'
+          ? `${prefix}${range.median.toLocaleString('en-US')}`
+          : null;
         const isSingleValue = range.lower === range.upper;
+        const x = typeof range.median === 'number'
+          ? [range.lower, range.median, range.upper]
+          : [range.lower, range.upper];
+        const y = x.map(() => range.label || range.technology);
+        const medianTemplate = median
+          ? `<br>Median: ${median}${kpi.rangeUnit || ''}`
+          : '';
+        const methodTemplate = range.method ? `<br>Method: ${range.method}` : '';
+        const text = kpi.key === 'water-consumption' && range.label === 'Solar PV'
+          ? ['', median || '', '']
+          : median ? [lower, median, upper] : (isSingleValue ? [lower, ''] : [lower, upper]);
+        const hasEndpointDetails = Boolean(range.lowerEndpoint || range.upperEndpoint);
         return {
           type: 'scatter',
           mode: 'lines+markers+text',
           name: range.technology,
-          x: [range.lower, range.upper],
-          y: [range.label || range.technology, range.label || range.technology],
-          text: isSingleValue ? [lower, ''] : [lower, upper],
-          textposition: ['bottom center', 'top center'],
+          x,
+          y,
+          text,
+          textposition: median ? ['bottom center', 'top center', 'bottom center'] : ['bottom center', 'top center'],
           textfont: { size: kpi.key === 'lcoe' ? 9 : 10 },
           line: { color, width: 5 },
           marker: { color, size: 7 },
-          customdata: [range.sourceCitation || null, range.sourceCitation || null],
-          hovertemplate: `<b>${range.technology}</b><br>${isSingleValue ? 'Value' : 'Range'}: ${isSingleValue ? lower : `${lower}–${upper}`}${kpi.rangeUnit || ''}<extra></extra>`,
+          customdata: x.map((_, index) => {
+            const endpoint = index === 0
+              ? range.lowerEndpoint
+              : index === x.length - 1
+                ? range.upperEndpoint
+                : null;
+            const citation = endpoint && endpoint.sourceCitation
+              ? endpoint.sourceCitation
+              : range.sourceCitation || null;
+            return kpi.key === 'lcoe'
+              ? [citation, endpoint ? endpoint.description : '']
+              : citation;
+          }),
+          hovertemplate: kpi.key === 'lcoe' && hasEndpointDetails
+            ? `<b>${range.technology}</b><br>Endpoint: $%{x:,.0f}/MWh<br>Range: ${lower}–${upper}${kpi.rangeUnit || ''}<br>%{customdata[1]}<extra></extra>`
+            : `<b>${range.technology}</b><br>${isSingleValue ? 'Value' : 'Range'}: ${isSingleValue ? lower : `${lower}–${upper}`}${kpi.rangeUnit || ''}${medianTemplate}${methodTemplate}<extra></extra>`,
         };
       });
     }
 
     function createLearningCurveTraces(kpi, theme) {
-      const color = selectedSource === 'Solar' ? theme.colors.cobalt : theme.colors.cadet;
-      return [{
+      const createTrace = (data, name, color, dash = 'solid', rescaleX = false, invertTextPosition = false) => ({
         type: 'scatter',
         mode: 'lines+markers+text',
-        name: 'Historical global PV',
-        x: kpi.learningCurveData.map(point => point.capacity),
-        y: kpi.learningCurveData.map(point => point.lcoe),
-        text: kpi.learningCurveData.map(point => String(point.year)),
-        textposition: kpi.learningCurveData.map((_, index) => (
-          index % 2 ? 'bottom center' : 'top center'
+        name,
+        x: data.map((point, index) => {
+          if (!rescaleX) return point.capacity;
+          const minDisplayCapacity = 35000;
+          const maxDisplayCapacity = 420000;
+          const position = index / (data.length - 1);
+          return minDisplayCapacity * Math.pow(maxDisplayCapacity / minDisplayCapacity, position);
+        }),
+        y: data.map(point => point.lcoe),
+        text: data.map(point => String(point.year)),
+        textposition: data.map((_, index) => (
+          (index % 2 === 0) !== invertTextPosition ? 'top center' : 'bottom center'
         )),
-        customdata: kpi.learningCurveData.map(point => point.sourceCitation || null),
+        customdata: data.map(point => [point.capacity, point.sourceCitation || null]),
         textfont: { size: 9, color },
-        line: { color, width: 2 },
+        line: { color, width: 2, dash },
         marker: { color, size: 6 },
-        hovertemplate: '<b>%{text}</b><br>Cumulative capacity: %{x:,.0f} MW<br>LCOE: $%{y:,.0f}/MWh<extra></extra>',
-      }];
+        hovertemplate: '<b>%{text}</b><br>Cumulative capacity: %{customdata[0]:,.0f} MW<br>LCOE: $%{y:,.1f}/MWh<extra></extra>',
+      });
+      return [
+        createTrace(kpi.learningCurveData, 'Historic Global PV Learning Curve', theme.colors.sky),
+        createTrace(kpi.egsLearningCurveData, 'United States Past and Projected EGS Learning Curve', theme.colors.cobalt, 'dash', true, true),
+      ];
     }
 
-    function createCapacityTraces(points, theme) {
+    function createCapacityTraces(kpi, points, theme) {
       const orderedPoints = points.slice().sort((a, b) => (
         capacitySourceOrder.indexOf(a.source) - capacitySourceOrder.indexOf(b.source)
       ));
@@ -757,7 +944,7 @@ Dashboard.registerTab({
       const colors = orderedPoints.map(point => (
         point.source === selectedSource ? theme.colors.cobalt : theme.colors.cadet
       ));
-      return [{
+      const traces = [{
         type: 'bar',
         name: 'Capacity factor',
         x: orderedPoints.map(point => point.label),
@@ -779,14 +966,32 @@ Dashboard.registerTab({
         },
         hovertemplate: '<b>%{x}</b><br>Capacity factor: %{y:.1f}%<extra></extra>',
       }];
+      if (kpi.capacityProject) {
+        traces.push({
+          type: 'scatter',
+          mode: 'markers',
+          name: kpi.capacityProject.name,
+          x: ['Geothermal (EGS)'],
+          y: [kpi.capacityProject.value],
+          customdata: [[kpi.capacityProject.name, kpi.capacityProject.sourceCitation]],
+          marker: {
+            color: theme.colors.accent,
+            line: { color: theme.colors.cobalt, width: 1.5 },
+            size: 12,
+            symbol: 'diamond',
+          },
+          hovertemplate: '<b>%{customdata[0]}</b><br>Capacity factor: %{y:.0f}%<extra></extra>',
+        });
+      }
+      return traces;
     }
 
     function createSentimentChart(kpi, theme) {
       const domains = [
-        { x: [0.015, 0.235], y: [0.18, 0.82], titleX: 0.125, titleY: 0.95 },
-        { x: [0.265, 0.485], y: [0.18, 0.82], titleX: 0.375, titleY: 0.95 },
-        { x: [0.515, 0.735], y: [0.18, 0.82], titleX: 0.625, titleY: 0.95 },
-        { x: [0.765, 0.985], y: [0.18, 0.82], titleX: 0.875, titleY: 0.95 },
+        { x: [0.05, 0.46], y: [0.56, 0.86], titleX: 0.255, titleY: 0.96 },
+        { x: [0.54, 0.95], y: [0.56, 0.86], titleX: 0.745, titleY: 0.96 },
+        { x: [0.05, 0.46], y: [0.06, 0.36], titleX: 0.255, titleY: 0.46 },
+        { x: [0.54, 0.95], y: [0.06, 0.36], titleX: 0.745, titleY: 0.46 },
       ];
 
       return {
@@ -875,7 +1080,7 @@ Dashboard.registerTab({
       }
 
       if (kpi.chartType === 'capacity') {
-        return createCapacityTraces(points, theme);
+        return createCapacityTraces(kpi, points, theme);
       }
 
       if (kpi.chartType === 'stacked') {
@@ -940,6 +1145,26 @@ Dashboard.registerTab({
 
     function renderKpiCharts() {
       const version = ++renderVersion;
+      const chartGrid = container.querySelector('.power-comparison-charts');
+      const learningCurveCard = chartGrid.querySelector('[data-kpi="learning-curve"]');
+      chartGrid.classList.toggle('power-comparison-charts--solar', selectedSource === 'Solar');
+      chartGrid.classList.toggle('power-comparison-charts--geothermal', selectedSource === 'Geothermal');
+      learningCurveCard.hidden = selectedSource !== 'Solar' && selectedSource !== 'Geothermal';
+      if (selectedSource === 'Solar') {
+        chartGrid.prepend(learningCurveCard);
+      } else {
+        const orderedKpis = kpis.slice();
+        if (selectedSource === 'Geothermal') {
+          const sentimentIndex = orderedKpis.findIndex(kpi => kpi.key === 'sentiment');
+          const [sentimentKpi] = orderedKpis.splice(sentimentIndex, 1);
+          const learningCurveIndex = orderedKpis.findIndex(kpi => kpi.key === 'learning-curve');
+          orderedKpis.splice(learningCurveIndex, 0, sentimentKpi);
+        }
+        orderedKpis.forEach(kpi => {
+          chartGrid.append(chartGrid.querySelector(`[data-kpi="${kpi.key}"]`));
+        });
+      }
+
       const charts = kpis.map(kpi => ({
         kpi,
         element: container.querySelector(`#power-kpi-chart-${kpi.key}`),
@@ -947,7 +1172,8 @@ Dashboard.registerTab({
         hasRangeData: kpi.rangeData.length > 0,
         hasSentimentData: Array.isArray(kpi.sentimentData) && kpi.sentimentData.length > 0,
         hasStackedData: Array.isArray(kpi.stackedData) && kpi.stackedData.length > 0,
-        hasLearningCurveData: kpi.learningCurveData.length > 0,
+        hasLearningCurveData: (selectedSource === 'Solar' || selectedSource === 'Geothermal')
+          && kpi.learningCurveData.length > 0,
       }));
       const chartsWithData = charts.filter(chart => (
         chart.points.length || chart.hasRangeData || chart.hasSentimentData
@@ -958,8 +1184,12 @@ Dashboard.registerTab({
         const sourceLabel = element.parentElement.querySelector(`[data-benchmark-source="${kpi.key}"]`);
         const benchmarkValue = element.parentElement.querySelector(`[data-benchmark-value="${kpi.key}"]`);
         sourceLabel.textContent = hasRangeData
-          ? kpi.benchmarkSource || 'Technology ranges'
-          : kpi.benchmarkSource || (kpi.sourceIndependent ? 'Source-independent' : selectedSource);
+        ? kpi.benchmarkSource || 'Technology ranges'
+        : kpi.benchmarkSource || (kpi.sourceIndependent
+          ? 'Source-independent'
+          : selectedSource === 'Geothermal' && kpi.egsSpecific
+            ? 'Geothermal (EGS)'
+            : selectedSource);
         benchmarkValue.textContent = formatBenchmark(kpi, points);
         element.setAttribute('aria-label', `${kpi.name} chart for ${sourceLabel.textContent}`);
 
@@ -970,6 +1200,10 @@ Dashboard.registerTab({
           element.textContent = kpi.sourceIndependent
             ? 'Awaiting data.'
             : `No data available for ${selectedSource}`;
+        } else if (!element.classList.contains('js-plotly-plot')
+          || element.textContent === 'Awaiting data.'
+          || element.textContent.startsWith('No data available for ')) {
+          element.textContent = '';
         }
       });
 
@@ -993,7 +1227,7 @@ Dashboard.registerTab({
             margin: kpi.chartType === 'capacity'
               ? { t: 24, r: 18, b: 54, l: 60 }
               : kpi.chartType === 'learningCurve'
-                ? { t: 24, r: 24, b: 68, l: 66 }
+                ? { t: 68, r: 24, b: 68, l: 66 }
                 : kpi.chartType === 'sentiment'
                   ? { t: 28, r: 12, b: 12, l: 12 }
               : kpi.chartType === 'range'
@@ -1001,7 +1235,10 @@ Dashboard.registerTab({
                 : kpi.chartType === 'stacked'
                     ? { t: 16, r: 20, b: 72, l: kpi.key === 'policy' ? 80 : 175 }
                 : { t: 18, r: 14, b: 48, l: 58 },
-              showlegend: kpi.chartType === 'stacked',
+              showlegend: kpi.chartType === 'stacked' || kpi.chartType === 'learningCurve',
+                ...(kpi.chartType === 'learningCurve'
+                  ? { legend: { orientation: 'h', x: 0, y: 1.14, xanchor: 'left', yanchor: 'bottom', font: { size: 9 } } }
+                  : {}),
               barmode: kpi.chartType === 'stacked' ? 'stack' : undefined,
             bargap: kpi.chartType === 'capacity' ? 0.6 : undefined,
             annotations: sentimentChart ? sentimentChart.annotations : undefined,
@@ -1018,7 +1255,7 @@ Dashboard.registerTab({
               : kpi.chartType === 'range'
               ? {
                     title: { text: kpi.rangeAxisTitle, font: { size: 11 } },
-                  range: [0, Math.max(...kpi.rangeData.map(range => range.upper)) * 1.1],
+                  range: [0, kpi.rangeAxisMax || Math.max(...getChartRangeData(kpi).map(range => range.upper)) * 1.1],
                   tickprefix: kpi.rangePrefix || '',
                   tickfont: { size: 10 },
                 }

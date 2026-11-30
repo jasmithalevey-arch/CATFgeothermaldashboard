@@ -33,8 +33,20 @@ const ChartTheme = (() => {
     paper_bgcolor: 'rgba(0,0,0,0)',
     plot_bgcolor: 'rgba(0,0,0,0)',
     margin: { t: 60, r: 24, b: 56, l: 64 },
-    xaxis: { gridcolor: colors.gridline, linecolor: colors.cadet, zerolinecolor: colors.cadet },
-    yaxis: { gridcolor: colors.gridline, linecolor: colors.cadet, zerolinecolor: colors.cadet },
+    xaxis: {
+      gridcolor: colors.gridline,
+      linecolor: colors.cadet,
+      zerolinecolor: colors.cadet,
+      automargin: true,
+      title: { standoff: 18 },
+    },
+    yaxis: {
+      gridcolor: colors.gridline,
+      linecolor: colors.cadet,
+      zerolinecolor: colors.cadet,
+      automargin: true,
+      title: { standoff: 18 },
+    },
     legend: { orientation: 'h', y: -0.2 },
     hoverlabel: { font: { family: fonts.body } },
   };
