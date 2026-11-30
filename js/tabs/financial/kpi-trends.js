@@ -17,6 +17,10 @@ FinancialSections.kpiTrends = function (el) {
     return;
   }
   if (el._ktResizeObserver) el._ktResizeObserver.disconnect();
+  if (el._ktSectionObserver) {
+    el._ktSectionObserver.disconnect();
+    el._ktSectionObserver = null;
+  }
   if (el._ktChartReadyHandler) {
     window.removeEventListener('load', el._ktChartReadyHandler);
     document.removeEventListener('visibilitychange', el._ktChartReadyHandler);
@@ -212,6 +216,24 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-jump-nav a{padding:7px 13px;border-radius:var(--radius-pill);color:var(--cobalt);font-size:12px;font-weight:700;text-decoration:none}
       #fin-kpi-trends .kt-jump-nav a:hover,#fin-kpi-trends .kt-jump-nav a:focus-visible{background:var(--cobalt);color:var(--page)}
       #fin-kpi-trends .kt-jump-nav a[aria-current="location"]{background:var(--cobalt);color:var(--page)}
+      #fin-kpi-trends .kt-tools{display:grid;grid-template-columns:minmax(220px,1fr) auto;align-items:end;gap:12px;margin:12px 0 18px;padding:14px;background:var(--card);border:1px solid var(--cadet-light);border-radius:var(--radius)}
+      #fin-kpi-trends .kt-tools-search{display:grid;gap:6px;min-width:0}
+      #fin-kpi-trends .kt-tools-label{color:var(--chathams);font-size:12px;font-weight:700}
+      #fin-kpi-trends .kt-tools input[type="search"]{width:100%;min-height:42px;padding:9px 12px;border:1px solid var(--cadet);border-radius:var(--radius);background:var(--page);color:var(--ink);font:inherit;font-size:14px}
+      #fin-kpi-trends .kt-tools input[type="search"]:focus{outline:3px solid var(--sky);outline-offset:2px;border-color:var(--cobalt)}
+      #fin-kpi-trends .kt-tools input[type="search"]::placeholder{color:var(--muted);opacity:1}
+      #fin-kpi-trends .kt-tools-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+      #fin-kpi-trends .kt-tool-btn{min-height:40px;padding:8px 13px;border:1px solid var(--cadet);border-radius:var(--radius-pill);background:var(--page);color:var(--cobalt);font:inherit;font-size:12px;line-height:1.3;font-weight:700;cursor:pointer}
+      #fin-kpi-trends .kt-tool-btn:hover,#fin-kpi-trends .kt-tool-btn:focus-visible{background:var(--cobalt);border-color:var(--cobalt);color:var(--page)}
+      #fin-kpi-trends .kt-search-status{grid-column:1/-1;margin:0;color:var(--muted);font-size:12px}
+      #fin-kpi-trends .kt-search-empty{margin:0 0 18px;padding:16px;background:var(--card);border:1px dashed var(--cadet);border-radius:var(--radius);color:var(--muted)}
+      #fin-kpi-trends .kt-section[hidden],#fin-kpi-trends .kt-jump-nav a[hidden]{display:none!important}
+      #fin-kpi-trends .kt-card{transition:border-color .18s ease,box-shadow .18s ease}
+      #fin-kpi-trends .kt-card:hover{border-color:var(--cadet);box-shadow:0 5px 16px rgba(21,49,113,.08)}
+      #fin-kpi-trends .kt-card:focus-within{border-color:var(--cobalt)}
+      #fin-kpi-trends summary:hover{text-decoration:underline;text-underline-offset:3px}
+      @media(max-width:720px){#fin-kpi-trends .kt-tools{grid-template-columns:minmax(0,1fr);padding:12px}#fin-kpi-trends .kt-tools-actions{justify-content:flex-start}#fin-kpi-trends .kt-tool-btn{flex:1 1 145px}}
+      @media(prefers-reduced-motion:reduce){#fin-kpi-trends .kt-card{transition:none}}
       #fin-kpi-trends .kt-section:focus{outline:none}
       #fin-kpi-trends .kt-stack-link{display:inline-block;margin:.35rem 0 0;padding:7px 13px;border:1px solid var(--cobalt);border-radius:var(--radius-pill);background:var(--page);color:var(--cobalt);font:700 12px/1.4 "Proxima Nova",var(--font-body);cursor:pointer}
       #fin-kpi-trends .kt-stack-link[hidden]{display:none}
@@ -308,8 +330,8 @@ FinancialSections.kpiTrends = function (el) {
       @media(max-width:720px){#fin-kpi-trends .kt-q3-details,#fin-kpi-trends .kt-capex-status{grid-template-columns:1fr}}
       @media(max-width:900px){#fin-kpi-trends .kt-span-8,#fin-kpi-trends .kt-span-7,#fin-kpi-trends .kt-span-6,#fin-kpi-trends .kt-span-5,#fin-kpi-trends .kt-span-4,#fin-kpi-trends .kt-metric-primary,#fin-kpi-trends .kt-metric-secondary{grid-column:span 12}#fin-kpi-trends .kt-context{grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media(max-width:720px){#fin-kpi-trends #kt-atb-capex,#fin-kpi-trends #kt-lcoe,#fin-kpi-trends #kt-drilling-order{height:490px}#fin-kpi-trends #kt-capital-needed-chart{height:460px}#fin-kpi-trends .kt-model-update{grid-template-columns:1fr}#fin-kpi-trends .kt-shell{margin:-2rem -1rem -2rem;padding:16px}#fin-kpi-trends .kt-shell h1{font-size:29px}#fin-kpi-trends .kt-context,#fin-kpi-trends .kt-stats,#fin-kpi-trends .kt-financials,#fin-kpi-trends .kt-model-update,#fin-kpi-trends #kt-fervo-section aside .kt-financials,#fin-kpi-trends #kt-funding+.kt-stats{grid-template-columns:1fr}#fin-kpi-trends .kt-chart{height:360px}#fin-kpi-trends .kt-chart.kt-chart-tall{height:440px}#fin-kpi-trends .kt-milestone{grid-template-columns:1fr}}
-      /* FINAL ASSIGNMENT UPDATE: rounded rectangular dashboard components.
-         Uses the shared CATF --radius token (8px). Pill controls remain pill-shaped. */
+      /* Assignment update: match Kaitlin's rounded-square / rounded-rectangle boxes.
+         Use the existing CATF radius token (8px); keep pill controls pill-shaped. */
       #fin-kpi-trends .kt-jump-nav,
       #fin-kpi-trends .kt-card,
       #fin-kpi-trends details,
@@ -323,7 +345,8 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-milestone,
       #fin-kpi-trends .kt-lcoe-coverage,
       #fin-kpi-trends .kt-capex-status-item,
-      #fin-kpi-trends .kt-q3-more {
+      #fin-kpi-trends .kt-q3-more,
+      #fin-kpi-trends .kt-context > div {
         border-radius: var(--radius) !important;
       }
 
@@ -350,6 +373,20 @@ FinancialSections.kpiTrends = function (el) {
         <a href="#kt-capital-needed">Capital Needed</a>
         <a href="#kt-sources-section">Sources</a>
       </nav>
+
+      <div class="kt-tools" role="region" aria-label="Financial dashboard tools">
+        <div class="kt-tools-search">
+          <label class="kt-tools-label" for="kt-section-search">Find a KPI or topic</label>
+          <input id="kt-section-search" type="search" placeholder="Try funding, grants, drilling, LCOE, Fervo..." autocomplete="off">
+        </div>
+        <div class="kt-tools-actions">
+          <button type="button" class="kt-tool-btn" data-kt-expand-methodology>Expand methodology</button>
+          <button type="button" class="kt-tool-btn" data-kt-collapse-methodology>Collapse methodology</button>
+          <button type="button" class="kt-tool-btn" data-kt-clear-search>Clear search</button>
+        </div>
+        <p id="kt-search-status" class="kt-search-status" role="status" aria-live="polite">Showing all dashboard sections</p>
+      </div>
+      <p id="kt-search-empty" class="kt-search-empty" role="status" hidden>No dashboard sections match that search. Try another KPI or clear the search.</p>
 
       <section id="kt-investor-snapshot" class="kt-section" aria-labelledby="kt-headlines">
         <div class="kt-section-head">
@@ -720,6 +757,93 @@ FinancialSections.kpiTrends = function (el) {
       target.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
     });
   });
+
+  // Search dashboard sections without changing or recalculating any KPI data.
+  const dashboardSections = Array.from(el.querySelectorAll('.kt-shell > .kt-section'));
+  const sectionSearch = el.querySelector('#kt-section-search');
+  const searchStatus = el.querySelector('#kt-search-status');
+  const searchEmpty = el.querySelector('#kt-search-empty');
+  const clearSearchButton = el.querySelector('[data-kt-clear-search]');
+
+  const applySectionSearch = () => {
+    const query = (sectionSearch?.value || '').trim().toLowerCase();
+    let visibleCount = 0;
+
+    dashboardSections.forEach((section) => {
+      const matches = !query || section.textContent.toLowerCase().includes(query);
+      section.hidden = !matches;
+      if (matches) visibleCount += 1;
+    });
+
+    jumpLinks.forEach((link) => {
+      const target = el.querySelector(link.getAttribute('href'));
+      link.hidden = Boolean(query && target && target.hidden);
+      if (link.hidden) link.removeAttribute('aria-current');
+    });
+
+    if (searchStatus) {
+      searchStatus.textContent = query
+        ? `${visibleCount} of ${dashboardSections.length} sections match "${sectionSearch.value.trim()}"`
+        : `Showing all ${dashboardSections.length} dashboard sections`;
+    }
+    if (searchEmpty) searchEmpty.hidden = visibleCount !== 0;
+
+    if (query && visibleCount > 0 && !jumpLinks.some((link) => link.getAttribute('aria-current') === 'location')) {
+      const firstVisibleLink = jumpLinks.find((link) => !link.hidden);
+      if (firstVisibleLink) firstVisibleLink.setAttribute('aria-current', 'location');
+    }
+  };
+
+  if (sectionSearch) sectionSearch.addEventListener('input', applySectionSearch);
+  if (clearSearchButton) {
+    clearSearchButton.addEventListener('click', () => {
+      if (sectionSearch) {
+        sectionSearch.value = '';
+        applySectionSearch();
+        sectionSearch.focus();
+      }
+    });
+  }
+
+  // Expand/collapse explanatory details while leaving the full source bibliography closed.
+  const methodologyDetails = Array.from(el.querySelectorAll('.kt-shell details'))
+    .filter((detail) => !detail.closest('.kt-source-library'));
+  const expandMethodologyButton = el.querySelector('[data-kt-expand-methodology]');
+  const collapseMethodologyButton = el.querySelector('[data-kt-collapse-methodology]');
+
+  if (expandMethodologyButton) {
+    expandMethodologyButton.addEventListener('click', () => {
+      methodologyDetails.forEach((detail) => { detail.open = true; });
+    });
+  }
+  if (collapseMethodologyButton) {
+    collapseMethodologyButton.addEventListener('click', () => {
+      methodologyDetails.forEach((detail) => { detail.open = false; });
+    });
+  }
+
+  // Keep the active section link in sync as the user scrolls.
+  if ('IntersectionObserver' in window) {
+    el._ktSectionObserver = new IntersectionObserver((entries) => {
+      const visibleEntries = entries
+        .filter((entry) => entry.isIntersecting && !entry.target.hidden)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+      if (!visibleEntries.length) return;
+      const activeId = visibleEntries[0].target.id;
+      jumpLinks.forEach((link) => {
+        const linkMatches = link.getAttribute('href') === `#${activeId}`;
+        if (linkMatches && !link.hidden) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }, { root: null, rootMargin: '-120px 0px -62% 0px', threshold: [0, 0.1, 0.25, 0.5] });
+
+    dashboardSections.forEach((section) => {
+      if (jumpLinks.some((link) => link.getAttribute('href') === `#${section.id}`)) {
+        el._ktSectionObserver.observe(section);
+      }
+    });
+  }
+
   // Link to the existing Capital Stack tab only when the shell exposes a matching control.
   // No guessed route or external navigation is introduced.
   const stackLink = el.querySelector('[data-kt-capital-stack]');
