@@ -186,7 +186,6 @@ FinancialSections.kpiTrends = function (el) {
   const capeDrilling = average(kpiData.drilling.slice(2));
   const drillingReduction = difference(redDrilling, capeDrilling);
   const capitalBillions = (cost) => kpiData.capitalNeeded.targetGWe * cost / 1000;
-  const projectDifference = difference(kpiData.projectCapex.red, kpiData.projectCapex.cape);
   const ieaCitation = apa('International Energy Agency','2026','Investment in next-generation geothermal is surging. Policies are key to further growth',sources.iea,'Investment in next-generation geothermal has risen sharply');
   const doeCitation = apa('Lauren Boyd','2023','Investing in Opportunity: How the Geothermal Technologies Office is Supporting Geothermal Everywhere',sources.doeShot,'Enhanced Geothermal Shot technical pathways, slide 25');
   const liftoffCitation = apa('U.S. Department of Energy',String(liftoff.reportYear),'Pathways to Commercial Liftoff: Next-Generation Geothermal Power',sources.doeLiftoff,'Chapter 3, Fig. 15, pp. 31–35, notes o and q');
@@ -203,7 +202,8 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-eyebrow{color:var(--cobalt);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
       #fin-kpi-trends .kt-subtitle{color:var(--cobalt);font-size:18.667px;font-weight:700}
       #fin-kpi-trends .kt-copy,#fin-kpi-trends .kt-note{max-width:920px;color:var(--muted)}
-      #fin-kpi-trends .kt-note{font-size:14px;line-height:1.5}
+      #fin-kpi-trends .kt-note{font-size:16px;line-height:1.5}
+      #fin-kpi-trends .kt-copy strong,#fin-kpi-trends .kt-note strong{font-weight:700;color:var(--chathams)}
       #fin-kpi-trends .kt-hero{padding:clamp(1.5rem,4vw,2.75rem) 0 1.5rem;border-bottom:1px solid var(--cadet-light)}
       #fin-kpi-trends .kt-hero > .kt-copy{width:100%;max-width:none}
       #fin-kpi-trends .kt-section{padding:clamp(28px,3vw,40px) 0;border-bottom:1px solid var(--cadet-light);scroll-margin-top:140px}
@@ -219,7 +219,7 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-scope-note{border-left:4px solid var(--cadet);padding:.75rem 1rem;background:var(--card);margin:.85rem 0;color:var(--muted);font-size:13px;line-height:1.5}
       #fin-kpi-trends .kt-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem;align-items:stretch}
       #fin-kpi-trends .kt-span-12{grid-column:span 12}#fin-kpi-trends .kt-span-8{grid-column:span 8}#fin-kpi-trends .kt-span-7{grid-column:span 7}#fin-kpi-trends .kt-span-6{grid-column:span 6}#fin-kpi-trends .kt-span-5{grid-column:span 5}#fin-kpi-trends .kt-span-4{grid-column:span 4}
-      #fin-kpi-trends .kt-card{min-width:0;height:100%;padding:clamp(1rem,2vw,1.35rem);border-radius:0!important}
+      #fin-kpi-trends .kt-card{min-width:0;height:100%;padding:clamp(1rem,2vw,1.35rem);border-radius:var(--radius)!important}
       #fin-kpi-trends .kt-card>:last-child{margin-bottom:0}
       #fin-kpi-trends .kt-chart-card{border-top:3px solid var(--cobalt);background:var(--page)}
       #fin-kpi-trends .kt-metric{min-height:190px;display:flex;flex-direction:column;gap:.6rem}
@@ -242,7 +242,7 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-value.kt-pending{color:var(--muted);font-size:clamp(1.45rem,3vw,2.25rem)}
       #fin-kpi-trends .kt-low-value{font-size:2rem}
       #fin-kpi-trends .kt-accent{color:var(--cobalt);font-weight:650}
-      #fin-kpi-trends .kt-chart{width:100%;height:400px;min-width:0}#fin-kpi-trends .kt-chart.kt-chart-tall{height:520px}#fin-kpi-trends .kt-chart.kt-chart-compact{height:300px}#fin-kpi-trends #kt-project-capex{height:440px}#fin-kpi-trends #kt-atb-capex{height:520px}#fin-kpi-trends #kt-lcoe{height:540px}#fin-kpi-trends #kt-capital-needed-chart{height:440px}
+      #fin-kpi-trends .kt-chart{width:100%;height:400px;min-width:0}#fin-kpi-trends .kt-chart.kt-chart-tall{height:520px}#fin-kpi-trends .kt-chart.kt-chart-compact{height:300px}#fin-kpi-trends #kt-atb-capex{height:520px}#fin-kpi-trends #kt-lcoe{height:540px}#fin-kpi-trends #kt-capital-needed-chart{height:440px}
       /* Horizontal y-axis labels sit to the left of each chart, never rotated. */
       #fin-kpi-trends .kt-axis-graph{display:grid;grid-template-columns:minmax(158px,18%) minmax(0,1fr);align-items:center;column-gap:10px;min-width:0}
       #fin-kpi-trends .kt-axis-graph.kt-axis-graph-small{grid-template-columns:minmax(90px,26%) minmax(0,1fr);column-gap:4px}
@@ -281,6 +281,11 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-history-table tbody th{color:var(--ink);font-weight:600;white-space:normal}
       #fin-kpi-trends .kt-history-table tbody td{color:var(--cobalt);font-weight:650}
       #fin-kpi-trends .kt-history-table tbody tr:last-child th,#fin-kpi-trends .kt-history-table tbody tr:last-child td{border-bottom:0}
+      #fin-kpi-trends .kt-project-disclosure-table{min-width:780px}
+      #fin-kpi-trends .kt-project-disclosure-table th,#fin-kpi-trends .kt-project-disclosure-table td{text-align:left;white-space:normal;vertical-align:top}
+      #fin-kpi-trends .kt-project-disclosure-table tbody td:nth-child(2){text-align:right;white-space:nowrap;color:var(--cobalt);font-weight:700}
+      #fin-kpi-trends .kt-project-disclosure-table tbody td:nth-child(3){color:var(--chathams);font-weight:650;min-width:145px}
+      #fin-kpi-trends .kt-project-disclosure-table tbody td:nth-child(4){min-width:260px;color:var(--muted);font-weight:400}
       #fin-kpi-trends .kt-secondary-financials{margin-top:.75rem;grid-template-columns:repeat(2,minmax(0,1fr))}
       #fin-kpi-trends .kt-lcoe-coverage{margin:1rem 0 0;padding:1rem 1.15rem;border-left:4px solid var(--cobalt);background:var(--card)}
       #fin-kpi-trends .kt-lcoe-coverage strong{display:block;margin:.35rem 0;color:var(--chathams);font-size:clamp(1.15rem,2.2vw,1.55rem)}
@@ -302,7 +307,30 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-q3-details dd span{display:block;margin-top:3px;color:var(--muted);font-size:11px;font-weight:400}
       @media(max-width:720px){#fin-kpi-trends .kt-q3-details,#fin-kpi-trends .kt-capex-status{grid-template-columns:1fr}}
       @media(max-width:900px){#fin-kpi-trends .kt-span-8,#fin-kpi-trends .kt-span-7,#fin-kpi-trends .kt-span-6,#fin-kpi-trends .kt-span-5,#fin-kpi-trends .kt-span-4,#fin-kpi-trends .kt-metric-primary,#fin-kpi-trends .kt-metric-secondary{grid-column:span 12}#fin-kpi-trends .kt-context{grid-template-columns:repeat(2,minmax(0,1fr))}}
-      @media(max-width:720px){#fin-kpi-trends #kt-atb-capex,#fin-kpi-trends #kt-lcoe,#fin-kpi-trends #kt-drilling-order{height:490px}#fin-kpi-trends #kt-project-capex,#fin-kpi-trends #kt-capital-needed-chart{height:460px}#fin-kpi-trends .kt-model-update{grid-template-columns:1fr}#fin-kpi-trends .kt-shell{margin:-2rem -1rem -2rem;padding:16px}#fin-kpi-trends .kt-shell h1{font-size:29px}#fin-kpi-trends .kt-context,#fin-kpi-trends .kt-stats,#fin-kpi-trends .kt-financials,#fin-kpi-trends .kt-model-update,#fin-kpi-trends #kt-fervo-section aside .kt-financials,#fin-kpi-trends #kt-funding+.kt-stats{grid-template-columns:1fr}#fin-kpi-trends .kt-chart{height:360px}#fin-kpi-trends .kt-chart.kt-chart-tall{height:440px}#fin-kpi-trends .kt-milestone{grid-template-columns:1fr}}
+      @media(max-width:720px){#fin-kpi-trends #kt-atb-capex,#fin-kpi-trends #kt-lcoe,#fin-kpi-trends #kt-drilling-order{height:490px}#fin-kpi-trends #kt-capital-needed-chart{height:460px}#fin-kpi-trends .kt-model-update{grid-template-columns:1fr}#fin-kpi-trends .kt-shell{margin:-2rem -1rem -2rem;padding:16px}#fin-kpi-trends .kt-shell h1{font-size:29px}#fin-kpi-trends .kt-context,#fin-kpi-trends .kt-stats,#fin-kpi-trends .kt-financials,#fin-kpi-trends .kt-model-update,#fin-kpi-trends #kt-fervo-section aside .kt-financials,#fin-kpi-trends #kt-funding+.kt-stats{grid-template-columns:1fr}#fin-kpi-trends .kt-chart{height:360px}#fin-kpi-trends .kt-chart.kt-chart-tall{height:440px}#fin-kpi-trends .kt-milestone{grid-template-columns:1fr}}
+      /* FINAL ASSIGNMENT UPDATE: rounded rectangular dashboard components.
+         Uses the shared CATF --radius token (8px). Pill controls remain pill-shaped. */
+      #fin-kpi-trends .kt-jump-nav,
+      #fin-kpi-trends .kt-card,
+      #fin-kpi-trends details,
+      #fin-kpi-trends .kt-stat,
+      #fin-kpi-trends .kt-pending-box,
+      #fin-kpi-trends .kt-financials > div,
+      #fin-kpi-trends .kt-highlight-stat,
+      #fin-kpi-trends .kt-scope-note,
+      #fin-kpi-trends .kt-model-update,
+      #fin-kpi-trends .kt-model-update > div,
+      #fin-kpi-trends .kt-milestone,
+      #fin-kpi-trends .kt-lcoe-coverage,
+      #fin-kpi-trends .kt-capex-status-item,
+      #fin-kpi-trends .kt-q3-more {
+        border-radius: var(--radius) !important;
+      }
+
+      /* Assignment formatting retained within KPI Trends:
+         12pt explanatory body copy; 14pt section headings; 14pt key-takeaway emphasis;
+         left-aligned text; linked APA-style source citations; bold semantic emphasis.
+         Existing font-family declarations are intentionally unchanged. */
     </style>
     <div class="kt-shell">
       <header class="kt-hero">
@@ -312,14 +340,33 @@ FinancialSections.kpiTrends = function (el) {
         <article class="card kt-card kt-metric kt-metric-primary"><span class="kt-label">2025 Global Geothermal Funding (All Technologies)</span><strong id="kt-funding-counter" class="kt-value" data-target="18.7" aria-live="off" aria-label="Approximately 18.7 billion U.S. dollars in global geothermal funding in 2025">~$0.0B</strong><p class="kt-note">Approximate annual global funding across geothermal categories, not cumulative EGS investment or a count of transactions</p><p class="kt-source">${ieaCitation}</p><details><summary>Funding methodology</summary><p>The approximately $18.7B total combines rounded estimates of annual geothermal funding worldwide. It includes heating, conventional power, and next-generation geothermal. It is not a cumulative EGS investment figure or a count of individual transactions.</p></details></article>
         <p class="kt-copy">Enhanced geothermal systems (EGS) use engineered underground reservoirs to produce reliable electricity. This dashboard compares project capital costs (USD/kW), drilling costs (USD/ft), and modeled electricity costs (USD/MWh) to assess how EGS economics are evolving. The Fervo Energy case study connects drilling performance with reported spending and contracted capacity. Reported benchmarks, company expectations, targets, modeled estimates, and illustrative forecasts are distinguished throughout. EGS project metrics are separate from broader geothermal financing and company-wide financial context. MWe and kWe denote electrical power capacity. Source-reported MW and $/kW are retained where the precise denominator is not specified; these project capacity figures refer to electricity rather than heat.</p>
       </header>
-      <nav class="kt-jump-nav" aria-label="KPI Trends section explorer"><a href="#kt-capex">CapEx</a><a href="#kt-drilling-section">Drilling</a><a href="#kt-lcoe-section">LCOE</a><a href="#kt-fervo-section">Fervo</a><a href="#kt-capital-needed">Capital Needed</a></nav>
+      <nav class="kt-jump-nav" aria-label="Financial KPI sections">
+        <a href="#kt-investor-snapshot">Overview</a>
+        <a href="#kt-funding-section">Funding</a>
+        <a href="#kt-capex">CapEx</a>
+        <a href="#kt-drilling-section">Drilling</a>
+        <a href="#kt-lcoe-section">LCOE</a>
+        <a href="#kt-fervo-section">Fervo</a>
+        <a href="#kt-capital-needed">Capital Needed</a>
+        <a href="#kt-sources-section">Sources</a>
+      </nav>
 
-      <section class="kt-section" aria-labelledby="kt-headlines"><div class="kt-section-head"><p class="kt-eyebrow">Investor snapshot</p><h2 id="kt-headlines">Capital deployment at a glance</h2></div><div class="kt-grid">
+      <section id="kt-investor-snapshot" class="kt-section" aria-labelledby="kt-headlines">
+        <div class="kt-section-head">
+          <p class="kt-eyebrow">01 | Investor snapshot</p>
+          <h2 id="kt-headlines">Capital deployment at a glance</h2>
+        </div>
+        <div class="kt-grid">
         <article class="card kt-card kt-metric kt-metric-secondary"><span class="kt-label">2025 Next-Generation Geothermal Financing</span><strong class="kt-value">~$2.2B</strong><p class="kt-note">Annual worldwide funding for next-generation geothermal, already included in the ~$18.7B total. Includes EGS and closed-loop geothermal; an EGS-only breakdown is not available.</p><p class="kt-source">${ieaCitation}</p></article>
         <article class="card kt-card kt-metric kt-metric-secondary"><span class="kt-label">Next-Generation Financing Growth (2025)</span><strong class="kt-value">+80%</strong><p class="kt-note">Increase from 2024 for EGS and closed-loop geothermal combined, not EGS alone.</p><p class="kt-source">${ieaCitation}</p></article>
       </div></section>
 
-      <section class="kt-section"><div class="kt-section-head"><p class="kt-eyebrow">Capital intelligence</p><h2>Funding Flows and Capital Stack Context</h2></div><div class="kt-grid"><article class="kt-card kt-span-8"><h3>Global Geothermal Funding in 2025</h3><p class="kt-note">Annual worldwide funding across geothermal technologies, not a cumulative or EGS-only total. The highlighted next-generation slice includes EGS and closed-loop geothermal.</p><div id="kt-funding" class="kt-chart kt-chart-tall" role="img" aria-label="Donut chart showing approximate shares of 2025 global geothermal funding, calculated from rounded IEA category figures"></div><p class="kt-note">Shares are calculated using rounded funding figures reported by the IEA. The ~$18.7B sum and the percentages are approximate rather than exact IEA totals.</p><div class="kt-highlight-stat"><span class="kt-label">Next-Generation Geothermal Financing (2023 to 2025)</span><strong>Nearly 30%</strong><span>came from debt, including concessional loans (EGS and closed-loop combined)</span></div><p class="kt-source">${ieaCitation}</p><details><summary>Sources &amp; methodology</summary><p>The ~$18.7B total combines rounded IEA categories: more than $11.5B for heating, nearly $5B for conventional power and nearly $2.2B for next-generation geothermal. The approximate shares of 61.5%, 26.7% and 11.8% are calculated from these rounded categories. The IEA does not report those percentages or the $18.7B sum as exact values.</p></details></article><article class="kt-card kt-span-4">
+      <section id="kt-funding-section" class="kt-section" aria-labelledby="kt-funding-heading">
+        <div class="kt-section-head">
+          <p class="kt-eyebrow">02 | Funding and grants</p>
+          <h2 id="kt-funding-heading">Funding Flows and Capital Stack Context</h2>
+        </div>
+        <div class="kt-grid"><article class="kt-card kt-span-8"><h3>Global Geothermal Funding in 2025</h3><p class="kt-note">Annual worldwide funding across geothermal technologies, not a cumulative or EGS-only total. The highlighted next-generation slice includes EGS and closed-loop geothermal.</p><div id="kt-funding" class="kt-chart kt-chart-tall" role="img" aria-label="Donut chart showing approximate shares of 2025 global geothermal funding, calculated from rounded IEA category figures"></div><p class="kt-note">Shares are calculated using rounded funding figures reported by the IEA. The ~$18.7B sum and the percentages are approximate rather than exact IEA totals.</p><div class="kt-highlight-stat"><span class="kt-label">Next-Generation Geothermal Financing (2023 to 2025)</span><strong>Nearly 30%</strong><span>came from debt, including concessional loans (EGS and closed-loop combined)</span></div><p class="kt-source">${ieaCitation}</p><details><summary>Sources &amp; methodology</summary><p>The ~$18.7B total combines rounded IEA categories: more than $11.5B for heating, nearly $5B for conventional power and nearly $2.2B for next-generation geothermal. The approximate shares of 61.5%, 26.7% and 11.8% are calculated from these rounded categories. The IEA does not report those percentages or the $18.7B sum as exact values.</p></details></article><article class="kt-card kt-span-4">
           <h3>Public Grants and Capital Stack</h3>
           <p class="kt-note">Broader next-generation geothermal financing, not EGS-only</p>
           <div class="kt-highlight-stat"><span class="kt-label">Global public grant share</span><strong>About 9%</strong><span>of next-generation geothermal funding (EGS and closed-loop combined)</span></div>
@@ -349,10 +396,10 @@ FinancialSections.kpiTrends = function (el) {
           <button type="button" class="kt-stack-link" data-kt-capital-stack hidden>View Capital Stack</button>
         </article></div></section>
 
-      <section id="kt-capex" class="kt-section">
+      <section id="kt-capex" class="kt-section" aria-labelledby="kt-capex-heading">
          <div class="kt-section-head">
-           <p class="kt-eyebrow">Project economics</p>
-           <h2>EGS Project CapEx Benchmarks</h2>
+           <p class="kt-eyebrow">03 | Project economics</p>
+           <h2 id="kt-capex-heading">EGS Project CapEx Benchmarks</h2>
            <p class="kt-copy">A reported EGS project benchmark, an expected Phase I cost, and a future cost target. The modeled ATB capital cost benchmarks below use the same USD/kW scale but are separated because their cost scope, dollar basis and technology assumptions differ. The 2025 resource-table values are specifically overnight capital cost (OCC) averages; the precise historical ATB cost parameter remains unverified.</p>
          </div>
          <div class="kt-card">
@@ -369,13 +416,45 @@ FinancialSections.kpiTrends = function (el) {
                <p>Expected total Phase I cost for approximately 100 MWe (three 33 MWe GeoBlocks, 99 MWe nominal). GeoBlocks 2 and 3 had not yet reached commercial operation when this estimate was reported. The 33 MWe operating block is not the cost denominator. Fervo reports these capacities in MW.</p>
              </div>
            </div>
-           <div id="kt-project-capex" class="kt-chart kt-chart-tall" role="img" aria-label="EGS CapEx comparison: Project Red, operational since 2023, with a 15,000 dollar per kilowatt benchmark reported in 2025; Cape Station Phase I expected total cost 7,000 dollars per kilowatt; Cape Google 400 target 5,500 dollars per kilowatt"></div>
-           <p class="kt-note"><strong>How to read the comparison:</strong> Cape Station Phase I's expected $7,000/kW is 53.3% below the $15,000/kW Project Red benchmark. Cape Google 400's $5,500/kW target is 63.3% below Project Red and 21.4% below Cape Station's expected cost. These comparisons involve different projects and reporting categories, so they should not be read as confirmed reductions in construction cost.</p>
-            <p class="kt-scope-note"><strong>Comparability:</strong> Fervo's figures are reported project-cost benchmarks with unspecified constant-dollar years. ATB OCC excludes construction-period financing and separately accounts for grid connection in all-in CapEx. Fervo has not reconciled the cost components of its public benchmarks to ATB OCC. The high-temperature ATB class represents flash technology and the lower-temperature class represents binary technology; Fervo's projects cannot be assigned to those modeled classes on temperature alone. The chart retains source-reported $/kW for project costs; they concern electricity-generating capacity, but gross versus net capacity is not consistently disclosed.</p>
+           <h3>Published Project Cost Disclosures</h3>
+           <p class="kt-note">The sources report three project cost figures in USD/kW, but they do not establish a common cost boundary, dollar year, or gross-versus-net electrical capacity denominator. The disclosures are therefore presented by evidence status rather than as a like-for-like cost comparison.</p>
+           <div class="kt-history-table-wrap" role="region" aria-label="Published project cost disclosures and evidence status" tabindex="0">
+             <table class="kt-history-table kt-project-disclosure-table">
+               <thead>
+                 <tr>
+                   <th scope="col">Project</th>
+                   <th scope="col">Published figure</th>
+                   <th scope="col">Evidence status</th>
+                   <th scope="col">What the source establishes</th>
+                 </tr>
+               </thead>
+               <tbody>
+                 <tr>
+                   <th scope="row">Project Red</th>
+                   <td>$15,000/kW</td>
+                   <td>Reported benchmark</td>
+                   <td>Columbia University reports a project CapEx figure. The expenditure year and complete cost boundary are not specified in the cited summary.</td>
+                 </tr>
+                 <tr>
+                   <th scope="row">Cape Station Phase I</th>
+                   <td>~$7,000/kW</td>
+                   <td>Expected total cost</td>
+                   <td>Fervo's Q3 2026 disclosure describes expected total Phase I cost for three GeoBlocks (approximately 99 MWe nominal). This is not a final realized cost per kW.</td>
+                 </tr>
+                 <tr>
+                   <th scope="row">Cape Google 400</th>
+                   <td>$5,500/kW</td>
+                   <td>Company target</td>
+                   <td>Future installed-CapEx target stated on Fervo's November 9, 2026 earnings call. It is a target, not an achieved project cost.</td>
+                 </tr>
+               </tbody>
+             </table>
+           </div>
+           <p class="kt-scope-note"><strong>Comparability limitation:</strong> Although all three figures are expressed in USD/kW, the available disclosures do not confirm that they include the same project costs, use the same dollar year, or use the same gross/net electrical-capacity denominator. They should not be ranked as equivalent costs or used to claim project cost reductions. A like-for-like comparison requires source-confirmed figures with consistent scope, dollar basis, and capacity denominator for every project.</p>
            <p class="kt-source">Project Red: ${apa('Kah, M., & Kleinberg, R.','2025','The Potential Contribution of Enhanced Geothermal Systems to Future Power Supply',sources.projectRed,'p. 6')}. Cape Station Phase I: ${apa('Fervo Energy','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results, Construction')} ${apa('Fervo Energy','2026','Fervo Energy Reports Second Quarter 2026 Results',sources.fervoPhaseI,'Aug. 12 Q2 results, Construction')}. Cape Google 400: ${apa('The Motley Fool','2026','Fervo Energy Q3 2026 earnings call transcript',sources.fervoTranscript,'Nov. 9 Q3 call, Timothy Latimer')} ${apa('Fervo Energy','2026','Form 8-K, Google PPA',sources.fervoGoogle,'Item 1.01')}. Cost scope: ${apa('National Laboratory of the Rockies','2025','2025 ATB Definitions',sources.atbDefinitions,'Overnight capital cost and capital expenditures')}.</p>
            <details>
              <summary>Sources &amp; methodology</summary>
-             <p>The April 2025 Columbia University report (p. 6) states that Project Red began electricity production in 2023 and reports CapEx of $15,000/kW. The 2023 date refers only to the start of operation, not the expenditure year. The report does not provide a separate cost year or identify the figure as an audited actual expenditure. Fervo's November 9, 2026 results say <strong>expected total cost</strong> for Cape Station Phase I GeoBlocks 1 to 3 remained approximately $7,000/kW. Phase I is an approximately 100 MW installation of three 33 MW GeoBlocks (99 MW nominal). GeoBlock 1 entered commercial operation on September 30, 2026, while GeoBlocks 2 and 3 remained in testing or commissioning at the Q3 disclosure. MW is the company-reported unit for electrical output; a consistent gross or net basis is not specified. The approximately $514.3 million transferred from construction-in-process into property, plant and equipment is <strong>not</strong> the standalone cost of GeoBlock 1; it includes shared wellfield and infrastructure costs, as well as capitalized interest and financing costs. The asset transfer does not establish the cost boundary of the separate $7,000/kW expectation. The $5,500/kW Cape Google 400 figure is a future installed-cost target stated by Timothy Latimer on November 9, 2026. The Google PPA covers 396 MW of electrical capacity, which is distinct from the approximately 400 MW project designation. Percentage differences are calculated from the displayed rounded figures and do not prove realized cost reductions. ${apa('Fervo Energy Company','2026','Form 10-Q for the quarter ended September 30, 2026',sources.fervo10q,'Part I, Item 1, property, plant and equipment')}</p>
+             <p>The April 2025 Columbia University report (p. 6) states that Project Red began electricity production in 2023 and reports CapEx of $15,000/kW. The 2023 date refers only to the start of operation, not the expenditure year. The report does not provide a separate cost year or identify the figure as an audited actual expenditure. Fervo's November 9, 2026 results say <strong>expected total cost</strong> for Cape Station Phase I GeoBlocks 1 to 3 remained approximately $7,000/kW. Phase I is an approximately 100 MW installation of three 33 MW GeoBlocks (99 MW nominal). GeoBlock 1 entered commercial operation on September 30, 2026, while GeoBlocks 2 and 3 remained in testing or commissioning at the Q3 disclosure. MW is the company-reported unit for electrical output; a consistent gross or net basis is not specified. The approximately $514.3 million transferred from construction-in-process into property, plant and equipment is <strong>not</strong> the standalone cost of GeoBlock 1; it includes shared wellfield and infrastructure costs, as well as capitalized interest and financing costs. The asset transfer does not establish the cost boundary of the separate $7,000/kW expectation. The $5,500/kW Cape Google 400 figure is a future installed-cost target stated by Timothy Latimer on November 9, 2026. The Google PPA covers 396 MW of electrical capacity, which is distinct from the approximately 400 MW project designation. No percentage cost-reduction comparison is presented because the source definitions and cost boundaries are not established as comparable. ${apa('Fervo Energy Company','2026','Form 10-Q for the quarter ended September 30, 2026',sources.fervo10q,'Part I, Item 1, property, plant and equipment')}</p>
            </details>
           </div>
           <div class="kt-card kt-fervo-capex">
@@ -411,15 +490,15 @@ FinancialSections.kpiTrends = function (el) {
 
 
 
-      <section id="kt-drilling-section" class="kt-section">
-        <div class="kt-section-head"><p class="kt-eyebrow">Drilling economics</p><h2>Fervo's Drilling Costs: Project Red vs. Cape Station</h2><p class="kt-copy">EGS well-level costs in drilling order, with project averages for context.</p></div>
+      <section id="kt-drilling-section" class="kt-section" aria-labelledby="kt-drilling-heading">
+        <div class="kt-section-head"><p class="kt-eyebrow">04 | Drilling economics</p><h2 id="kt-drilling-heading">Fervo's Drilling Costs: Project Red vs. Cape Station</h2><p class="kt-copy">EGS well-level costs in drilling order, with project averages for context.</p></div>
         <div class="kt-card"><p class="kt-note">Eight reported wells show how sampled EGS drilling cost per foot changed in drilling order across Project Red and Cape Station. The original market report confirms the well order. This measures drilling costs, not total project CapEx.</p><div id="kt-drilling" class="kt-chart kt-chart-tall" role="img" aria-label="Horizontal bar chart comparing reported drilling cost per foot for two Project Red wells and six Cape Station wells"></div><h3>Drilling Cost per Foot by Well Order</h3><div class="kt-axis-graph"><div class="kt-side-axis-title" aria-hidden="true">Drilling cost per foot<span>(USD/ft)</span></div><div id="kt-drilling-order" class="kt-chart" role="img" aria-label="Chronological chart of drilling cost per foot for Wells 1 to 8, with Project Red wells 1 and 2 followed by Cape Station wells 3 to 8"></div></div><div class="kt-stats"><div class="kt-stat"><strong>${dollars(redDrilling,2)}/ft</strong><span>Project Red, 2-well average</span></div><div class="kt-highlight-stat"><span class="kt-label">Sampled drilling cost per foot</span><strong>${drillingReduction.toFixed(2)}% lower</strong><span>Six Cape Station wells versus two Project Red wells</span></div><div class="kt-stat"><strong>${dollars(capeDrilling,2)}/ft</strong><span>Cape Station, 6-well average</span></div></div><p class="kt-note"><strong>$346.45/ft</strong> is the lowest drilling cost among these eight wells. It does not represent Fervo's all-time low or the total cost of developing a project.</p><p class="kt-note">Lower sampled drilling costs can improve project economics by reducing one component of development spending. They do not establish an equivalent reduction in total plant CapEx.</p><p class="kt-source">${apa('Akindipe, D., & Witter, E.','2025','2025 Geothermal Drilling Cost Curves Update',sources.drillingPaper,'Table 1, p. 3')} ${apa('Akindipe, D., et al.','2026','2025 U.S. Geothermal Market Report',sources.marketReport,'Fig. 21, p. 26, drilling order')}</p><details><summary>Sources &amp; methodology</summary><p>Table 1, p. 3 supplies the costs in USD/ft; a constant-dollar year is not specified. Figure 21 of the market report confirms the sequence is drilling order. The averages are arithmetic averages of two Project Red and six Cape Station wells. The reduction is (Project Red average minus Cape Station average) divided by Project Red average. Individual wells vary, so the chart does not imply that each successive well was cheaper.</p></details><details><summary>Supporting evidence: Utah FORGE drilling time</summary><p><strong>310 reported drilling hours in 2020</strong> compared with <strong>110 reported drilling hours in 2023</strong>. This measures time, not cost per foot. ${apa('Akindipe, D., et al.','2026','2025 U.S. Geothermal Market Report',sources.marketReport,'Fig. 20, p. 25')}</p></details></div>
       </section>
 
-      <section id="kt-lcoe-section" class="kt-section">
+      <section id="kt-lcoe-section" class="kt-section" aria-labelledby="kt-lcoe-heading">
         <div class="kt-section-head">
-          <p class="kt-eyebrow">Electricity economics</p>
-          <h2>Deep EGS LCOE: Model Trends and Price Benchmark</h2>
+          <p class="kt-eyebrow">05 | Electricity economics</p>
+          <h2 id="kt-lcoe-heading">Deep EGS LCOE: Model Trends and Price Benchmark</h2>
           <p class="kt-copy">The historical ATB chart tracks revisions in modeled Deep EGS Binary levelized cost of electricity (LCOE). The separate GEOPHIRES chart provides recent commercial-scale EGS case-study estimates for 2025 and 2026. These are different models, not a continuous cost trend or actual generation costs. Fervo's 2024 PPA is a separate contract-price benchmark, not LCOE.</p>
         </div>
         <div class="kt-grid">
@@ -514,7 +593,7 @@ FinancialSections.kpiTrends = function (el) {
         </div>
       </section>
 
-      <section id="kt-fervo-section" class="kt-section"><div class="kt-section-head"><p class="kt-eyebrow">Company case study</p><h2>Fervo Energy: From Drilling Innovation to Commercial Development</h2><p class="kt-copy">Achieved EGS operations, company-wide consolidated financial results and future electricity contracts are shown separately. Company-wide results are not individual EGS project unit costs.</p></div><div class="kt-card"><div class="kt-milestone"><strong>33 MWe GeoBlock 1</strong><span><b>Achieved milestone:</b> commercial operation began September 30, 2026. Fervo reported <b>36 MWe of total operating capacity</b> at quarter-end. ${apa('Fervo Energy Company','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results')}</span></div><div class="kt-fervo-capex"><h3>Fervo's Annual Capital Expenditures (2024 to 2025)</h3><div class="kt-axis-graph"><div class="kt-side-axis-title" aria-hidden="true">Annual capital<br>expenditures<span>(USD millions)</span></div><div id="kt-fervo-capex" class="kt-chart kt-chart-compact" role="img" aria-label="Bar chart comparing Fervo Energy annual capital expenditures in 2024 and 2025, in USD millions"></div></div><p class="kt-note"><strong>Fervo's annual company-wide capital expenditures increased from $178.7 million in 2024 to $465.7 million in 2025, approximately 2.61 times the previous year's spending.</strong> This reflects greater total capital deployment, not an increase in the construction cost per kilowatt.</p><p class="kt-source">${apa('Fervo Energy Company','2026','Amendment No. 3 to Form S-1',sources.fervoS1,'Form S-1/A, p. F-9')} Audited consolidated statements of cash flows, p. F-9. U.S. Securities and Exchange Commission.</p></div><div class="kt-fervo-growth">
+      <section id="kt-fervo-section" class="kt-section" aria-labelledby="kt-fervo-heading"><div class="kt-section-head"><p class="kt-eyebrow">06 | Company case study</p><h2 id="kt-fervo-heading">Fervo Energy: From Drilling Innovation to Commercial Development</h2><p class="kt-copy">Achieved EGS operations, company-wide consolidated financial results and future electricity contracts are shown separately. Company-wide results are not individual EGS project unit costs.</p></div><div class="kt-card"><div class="kt-milestone"><strong>33 MWe GeoBlock 1</strong><span><b>Achieved milestone:</b> commercial operation began September 30, 2026. Fervo reported <b>36 MWe of total operating capacity</b> at quarter-end. ${apa('Fervo Energy Company','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results')}</span></div><div class="kt-fervo-capex"><h3>Fervo's Annual Capital Expenditures (2024 to 2025)</h3><div class="kt-axis-graph"><div class="kt-side-axis-title" aria-hidden="true">Annual capital<br>expenditures<span>(USD millions)</span></div><div id="kt-fervo-capex" class="kt-chart kt-chart-compact" role="img" aria-label="Bar chart comparing Fervo Energy annual capital expenditures in 2024 and 2025, in USD millions"></div></div><p class="kt-note"><strong>Fervo's annual company-wide capital expenditures increased from $178.7 million in 2024 to $465.7 million in 2025, approximately 2.61 times the previous year's spending.</strong> This reflects greater total capital deployment, not an increase in the construction cost per kilowatt.</p><p class="kt-source">${apa('Fervo Energy Company','2026','Amendment No. 3 to Form S-1',sources.fervoS1,'Form S-1/A, p. F-9')} Audited consolidated statements of cash flows, p. F-9. U.S. Securities and Exchange Commission.</p></div><div class="kt-fervo-growth">
           <h3>Fervo's Contracted Power Capacity Growth</h3>
           <p class="kt-note">Electrical capacity under binding power purchase agreements (PPAs), not operating generation. MWe is used to identify electric power; Fervo reports MW. The chart shows three disclosed reporting dates, not a complete quarterly series.</p>
           <div class="kt-axis-graph"><div class="kt-side-axis-title" aria-hidden="true">Capacity under<br>binding PPAs<span>(MWe)</span></div><div id="kt-fervo-ppa-growth" class="kt-chart kt-chart-compact" role="img" aria-label="Bar chart of Fervo contracted capacity: ${contracted.map(p=>contractMW(p.capacityMWe)+' on '+p.date).join('; ')}"></div></div>
@@ -544,10 +623,10 @@ FinancialSections.kpiTrends = function (el) {
             <p class="kt-note">Quarterly figures should not be directly compared with full-year totals. Backlog represents contracted future revenue rather than earned revenue; cash is not profit. All Q3 financial results are company-wide, unaudited reported actuals, not individual EGS project costs.</p>
           </details>
         </div><div class="kt-highlight-stat kt-takeaway"><strong>Investor takeaway</strong><span>Commercial operation links drilling and construction work to revenue. Long-term contracts show demand, but scaling remains capital intensive</span></div><p class="kt-source">${apa('Fervo Energy Company','2026','Form 10-Q for the quarter ended September 30, 2026',sources.fervo10q,'Part I, Item 1, statements of operations, p. F-4; Note 3, Debt, p. F-13; Item 2')} ${apa('Fervo Energy Company','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results')}</p><details><summary>Sources &amp; methodology</summary><p>Cash and cash equivalents were $1.916477B before display rounding. Note 3 (p. F-13) reports debt principal of ${accountingMillions(q3.debtPrincipalM)} less ${accountingMillions(q3.unamortizedDebtIssuanceCostsM)} in unamortized debt issuance costs, resulting in total debt of ${accountingMillions(q3.debtNetOfIssuanceCostsM)} net of issuance costs, before deducting cash or the current portion. This is not conventional net debt (debt less cash). The unaudited condensed consolidated statements of operations (p. F-4) report the revenue, operating loss, pretax loss, income tax benefit, consolidated net income and income allocation for the three months ended September 30, 2026. Values reported in USD thousands are converted to USD millions where indicated; the parent-company loss is not the separate common-stockholder loss measure in Note 15. Backlog is not recognized revenue. Cash is not profit. For future updates, review the latest quarterly Form 10-Q or annual Form 10-K and preserve the reporting period and accounting captions.</p></details></div></section>
-      <section id="kt-capital-needed" class="kt-section">
+      <section id="kt-capital-needed" class="kt-section" aria-labelledby="kt-capital-needed-heading">
         <div class="kt-section-head">
-          <p class="kt-eyebrow">Capital deployment outlook</p>
-          <h2>Capital Needed for EGS Deployment</h2>
+          <p class="kt-eyebrow">07 | Capital deployment outlook</p>
+          <h2 id="kt-capital-needed-heading">Capital Needed for EGS Deployment</h2>
           <p class="kt-copy">Illustrative gross development-capital requirements for a U.S. EGS electricity deployment pathway by 2035. Capital needed is capacity multiplied by a selected project capital-cost benchmark. It is measured in USD billions and is not a financing shortfall, a forecast of future capital raised, or capital already deployed.</p>
         </div>
         <div class="kt-grid">
@@ -592,7 +671,7 @@ FinancialSections.kpiTrends = function (el) {
           </article>
         </div>
       </section>
-      <section class="kt-section kt-source-library" aria-labelledby="kt-references-heading">
+      <section id="kt-sources-section" class="kt-section kt-source-library" aria-labelledby="kt-references-heading">
         <div class="kt-section-head"><p class="kt-eyebrow">Source documentation</p><h2 id="kt-references-heading">Primary sources and methodology</h2></div>
         <p class="kt-note">Each chart and metric links to its supporting publication, filing or regulatory document. Where percentages are calculated from rounded inputs, the relevant chart explains that methodology.</p>
         <details>
@@ -769,7 +848,7 @@ FinancialSections.kpiTrends = function (el) {
   const merge=(a,b)=>{const out={...a};Object.keys(b).forEach(k=>{out[k]=b[k]&&typeof b[k]==='object'&&!Array.isArray(b[k])&&a[k]&&typeof a[k]==='object'?merge(a[k],b[k]):b[k]});return out};
   const plot=(id,traces,layout={})=>ChartTheme.plot(id,traces,merge(base,layout),{responsive:true});
 
-  const chartIds = ['kt-funding','kt-project-capex','kt-atb-capex','kt-drilling','kt-drilling-order','kt-lcoe','kt-geophires-lcoe','kt-fervo-capex','kt-fervo-ppa-growth','kt-capital-needed-chart'];
+  const chartIds = ['kt-funding','kt-atb-capex','kt-drilling','kt-drilling-order','kt-lcoe','kt-geophires-lcoe','kt-fervo-capex','kt-fervo-ppa-growth','kt-capital-needed-chart'];
   let renderedCompact;
   const renderCharts = () => {
   const compact = el.getBoundingClientRect().width < 720;
@@ -782,60 +861,7 @@ FinancialSections.kpiTrends = function (el) {
   plot('kt-funding',[{type:'pie',labels:['Heating','Conventional power','Next-generation geothermal'],values:[kpiData.funding.heating,kpiData.funding.conventional,kpiData.funding.nextGeneration],hole:.62,sort:false,direction:'clockwise',marker:{colors:[colors.cadet,colors.chathams,colors.accent],line:{color:colors.page,width:3}},textinfo:'percent',texttemplate:'~%{percent:.1%}',textposition:'inside',automargin:true,hovertext:fundingHover,hoverinfo:'text'}],{margin:compact?{t:15,r:10,b:90,l:10}:{t:30,r:45,b:95,l:45},showlegend:true,legend:{orientation:'h',x:.5,xanchor:'center',y:-.13,yanchor:'top',font:{size:11}},annotations:[{text:'<b>2025</b><br>funding mix',x:.5,y:.5,showarrow:false,font:{family:chartFont,size:compact?13:18,color:colors.chathams}}]});
   // Short hover details on narrow screens prevent clipped tooltips.
   // Full supporting detail remains in the paragraphs and source notes below the chart.
-  const capexHover = compact ? {
-    red: '<b>Project Red</b><br>$15,000/kW benchmark<br>Reported April 2025<br>Expenditure year unspecified<br>Kah & Kleinberg (2025)',
-    cape: '<b>Cape Station Phase I</b><br>~$7,000/kW<br>Expected total cost for ~100 MW<br>Q3 2026<br>Fervo Energy (2026)',
-    google: '<b>Cape Google 400</b><br>$5,500/kW<br>Company target, Q3 2026<br>Fervo Energy (2026)'
-  } : {
-    red: '<b>Project Red</b><br>$15,000/kW reported CapEx benchmark<br>Electricity production began in 2023<br>Published by Columbia University in April 2025<br>Expenditure year not specified<br>Kah and Kleinberg (2025), p. 6',
-    cape: '<b>Cape Station Phase I</b><br>~$7,000/kW expected total cost, GeoBlocks 1 to 3<br>Approximately 100 MW (three 33 MW blocks, 99 MW nominal)<br>November 9, 2026 company disclosure<br><b>Operational actual:</b> GeoBlock 1 (33 MW) reached commercial operation September 30, 2026<br><b>Cost classification:</b> expected total Phase I cost, not achieved final CapEx/kW<br>Fervo Energy (2026), Q3 results',
-    google: '<b>Cape Google 400</b><br>$5,500/kW<br>Installed CapEx target (Q3 2026)<br>Company target, not an achieved cost<br>Timothy Latimer, Fervo Q3 2026 earnings call, Nov. 9, 2026'
-  };
-  plot('kt-project-capex', [
-    {
-      x: [0, kpiData.projectCapex.red], y: ['Project Red (reported 2025)', 'Project Red (reported 2025)'],
-      name: 'Reported benchmark', type:'scatter',
-      line: {color: colors.cobalt, width: 5, dash: 'solid'},
-      marker: {color: colors.cobalt, size: [0, 16], symbol: 'circle'},
-      text: ['', dollars(kpiData.projectCapex.red)+'/kW'], mode:'lines+markers+text', textposition:'middle right', hovertext: ['', capexHover.red], hoverinfo: 'text'
-    },
-    {
-      x: [0, kpiData.projectCapex.cape], y: ['Cape Station Phase I', 'Cape Station Phase I'],
-      name: 'Expected total cost', type:'scatter',
-      line: {color: colors.chathams, width: 3, dash: 'dash'},
-      marker: {color: colors.chathams, size: [0, 16], symbol: 'square'},
-      text: ['', '~'+dollars(kpiData.projectCapex.cape)+'/kW'], mode:'lines+markers+text', textposition:'middle right', hovertext: ['', capexHover.cape], hoverinfo: 'text'
-    },
-    {
-      x: [0, kpiData.projectCapex.google], y: ['Cape Google 400', 'Cape Google 400'],
-      name: 'Company target', ...ChartTheme.style('target'), type:'scatter',
-      line: {color: colors.sky, width: 3, dash: 'longdash'},
-      marker: {color: colors.sky, size: [0, 16], symbol: 'diamond'},
-      text: ['', dollars(kpiData.projectCapex.google)+'/kW'], mode:'lines+markers+text', textposition:'middle right', hovertext: ['', capexHover.google], hoverinfo: 'text'
-    }
-  ], {
-    margin: compact ? {t: 104, r: 12, b: 78, l: 110} : {t: 88, r: 45, b: 78, l: 190},
-    xaxis: {
-      title: {text:compact?'CapEx (USD/kW)':'Project CapEx (USD/kW; source dollar years unspecified)',font:{size:compact?10:12}},
-      range: [0, 60000], tickprefix: '$', tickformat: compact?'~s':',.0f', nticks:compact?4:7
-    },
-    yaxis: {
-      categoryorder: 'array',
-      categoryarray: ['Cape Google 400', 'Cape Station Phase I', 'Project Red (reported 2025)'], tickmode:'array',tickvals:['Cape Google 400','Cape Station Phase I','Project Red (reported 2025)'],ticktext:compact?['Cape Google 400','Cape Station<br>Phase I','Project Red<br>(reported 2025)']:['Cape Google 400','Cape Station Phase I','Project Red (reported 2025)'], tickfont:{size:compact?10:12}
-    },
-    hovermode: 'closest',
-    hoverlabel: {font: {family: chartFont, color: colors.ink, size: compact ? 11 : 12}},
-    showlegend:true, legend: {orientation: 'h', x: 0, xanchor: 'left', y: compact?1.28:1.13, font:{size:compact?10:11}},
-    // The same 53.3% comparison is already explained under the chart.
-    // On mobile, removing the bulky annotation prevents it from being clipped.
-    annotations: compact ? [] : [{
-      x: kpiData.projectCapex.cape, y: 'Cape Station Phase I',
-      text: `<b>${projectDifference.toFixed(1)}% indicative difference</b><br>Project Red benchmark to Cape Station expected cost`,
-      showarrow: true, arrowhead: 2, ax: 170, ay: -60,
-      bgcolor: colors.accent, borderpad: 7,
-      font: {size: 11, color: colors.chathams}
-    }]
-  });
+  // Project cost disclosures are presented in the accessible table above.
   const atb = kpiData.atb;
   plot('kt-atb-capex',[
     {type:'scatter',x:atb.historicalYears,y:atb.historicalCapex,name:'Historical binary CapEx (2022 USD)',mode:'lines+markers+text',line:{color:colors.cobalt,width:3,dash:'solid'},marker:{color:colors.page,symbol:'circle',size:13,line:{color:colors.cobalt,width:3}},text:atb.historicalCapex.map(v=>dollars(v)),textposition:'top center',hovertemplate:'<b>%{x} ATB</b><br>%{y:$,.0f}/kW (2022 USD)<br>Modeled Deep EGS binary capital cost<br>Exact ATB cost parameter not verified<br>Akindipe et al. (2026), Fig. 18<extra></extra>'},
