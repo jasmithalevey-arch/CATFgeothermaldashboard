@@ -291,6 +291,38 @@ window.FinancialSections.capitalStack = function (el) {
   ];
 
   let investorProfiles = [];
+  const investorRoundTotalsMillions = new Map([
+    ['Centaurus Capital', 537],
+    ['B Capital', 462],
+    ['Breakthrough Energy Ventures', 462],
+    ['CalSTRS', 462],
+    ['CPP Investments', 462],
+    ['Barclays', 421],
+    ['HSBC', 421],
+    ['MUFG', 421],
+    ['RBC', 421],
+    ['Nabors Industries', 180],
+    ['Capricorn Investment Group', 135],
+    ['Devon Energy', 135],
+    ['Obvious Ventures', 115],
+    ['Union Square Ventures', 115],
+    ['Lowercarbon Capital', 115],
+    ['Munich Re Ventures', 115],
+    ['Susquehanna Sustainable Investments', 115],
+    ['Clearvision Ventures', 115],
+    ['Safar Partners', 115],
+    ['StepStone Group', 115],
+    ['University Growth Fund', 115],
+    ['Cross Creek', 115],
+    ['GVP Climate', 115],
+    ['UP.Partners', 115],
+    ['Spring Lane Capital', 40],
+    ['Just Climate', 40],
+    ['Prelude Ventures', 21],
+    ['Mitsubishi Corporation', 21],
+    ['Standard Investments', 21],
+  ]);
+  let investorRanks = new Map();
 
   const layerEconomics = {
     pensions: {
@@ -636,7 +668,7 @@ window.FinancialSections.capitalStack = function (el) {
       .cs-investor-page-hero { background: linear-gradient(120deg, var(--chathams), var(--cobalt)); border-radius: 16px; color: #fff; padding: clamp(1.25rem, 3vw, 2.25rem); }
       .cs-investor-page-hero .cs-eyebrow { color: var(--cadet-light); }
       .cs-investor-page-hero h2 { color: #fff; font: 700 clamp(1.5rem, 3vw, 2.1rem)/1.2 var(--font-display); margin: .4rem 0 0; }
-      .cs-investor-page-hero p:last-child { color: var(--cadet-light); font-size: .88rem; line-height: 1.6; margin: .55rem 0 0; max-width: 850px; }
+      .cs-investor-page-hero .cs-investor-description { color: var(--cadet-light); font-size: .88rem; line-height: 1.6; margin: .55rem 0 0; max-width: 850px; }
       .cs-investor-page-title { align-items: center; display: flex; flex-wrap: wrap; gap: .55rem; justify-content: space-between; }
       .cs-investor-page-title h2 { margin-top: .4rem; }
       .cs-investor-controls { align-items: end; background: var(--cs-surface); border: 1px solid var(--cs-border); border-radius: 12px; display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; padding: .85rem; }
@@ -647,12 +679,13 @@ window.FinancialSections.capitalStack = function (el) {
       .cs-investor-grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr); margin-top: .9rem; max-height: 34rem; overflow-y: auto; overscroll-behavior: contain; padding-right: .25rem; }
       .cs-investor-profile { background: #fff; border: 1px solid var(--cadet-light); border-radius: 12px; min-width: 0; overflow: hidden; }
       .cs-investor-profile[hidden] { display: none; }
-      .cs-investor-profile summary { align-items: center; cursor: pointer; display: grid; gap: .65rem; grid-template-columns: 40px minmax(0, 1fr) auto; list-style: none; padding: .75rem; }
+      .cs-investor-profile summary { align-items: center; cursor: pointer; display: grid; gap: .65rem; grid-template-columns: 32px 40px minmax(0, 1fr) auto; list-style: none; padding: .75rem; }
       .cs-investor-profile summary::-webkit-details-marker { display: none; }
+      .cs-investor-rank { align-items: center; background: var(--card); border-radius: 50%; color: var(--chathams); display: inline-flex; font-size: .65rem; font-weight: 700; height: 28px; justify-content: center; width: 28px; }
       .cs-investor-monogram { align-items: center; background: var(--chathams); border-radius: 9px; color: #fff; display: flex; font: 700 .65rem var(--font-body); height: 40px; justify-content: center; width: 40px; }
       .cs-investor-name { color: var(--chathams); display: block; font-size: .76rem; font-weight: 700; line-height: 1.25; }
       .cs-investor-category { color: var(--cobalt); display: block; font-size: .55rem; font-weight: 700; margin-top: .15rem; }
-      .cs-investor-layer-tags { display: flex; flex-wrap: wrap; gap: .25rem; grid-column: 2 / -1; }
+      .cs-investor-layer-tags { display: flex; flex-wrap: wrap; gap: .25rem; grid-column: 3 / -1; }
       .cs-investor-layer-tag { background: var(--card); border-radius: 999px; color: var(--chathams); font-size: .5rem; font-weight: 700; padding: .25rem .4rem; }
       .cs-investor-chevron { color: var(--cobalt); font-size: 1rem; transition: transform .16s ease; }
       .cs-investor-profile[open] .cs-investor-chevron { transform: rotate(90deg); }
@@ -667,39 +700,42 @@ window.FinancialSections.capitalStack = function (el) {
       .cs-investor-metrics dt { color: var(--muted); font-size: .52rem; font-weight: 700; text-transform: uppercase; }
       .cs-investor-metrics dd { color: var(--cs-muted); font-size: .59rem; line-height: 1.5; margin: .25rem 0 0; }
       .cs-investor-load-error { background: #fff7e6; border-radius: 8px; color: var(--chathams); font-size: .68rem; grid-column: 1 / -1; line-height: 1.55; margin: 0; padding: .8rem; }
+      .cs-investor-page-hero .cs-investor-ranking-note { color: var(--cadet-light); font-size: .82rem; line-height: 1.55; margin: .55rem 0 0; max-width: 1050px; }
       .cs-transition { background: var(--card); border: 1px solid var(--cadet-light); border-radius: 12px; display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1.25rem 0 0; padding: 1rem; }
       .cs-transition article { border-left: 2px solid var(--accent); padding-left: .65rem; }
       .cs-transition h3 { color: var(--chathams); font-size: .7rem; margin: 0; }
       .cs-transition p { color: var(--muted); font-size: .61rem; line-height: 1.55; margin: .35rem 0 0; }
       .cs-fid { margin-top: 1.25rem; }
-      .cs-fid h3 { color: var(--chathams); font: 600 1.1rem/1.3 var(--font-body); letter-spacing: -.02em; margin: .3rem 0 0; }
-      .cs-fid-intro { color: var(--cs-muted); font-size: .66rem; line-height: 1.55; margin: .45rem 0 0; max-width: 850px; }
+      .cs-fid > header .cs-eyebrow { font-size: 16px; }
+      .cs-fid h3 { color: var(--chathams); font: 600 1.25rem/1.3 var(--font-body); letter-spacing: -.02em; margin: .3rem 0 0; }
+      .cs-fid-intro { color: var(--cs-muted); font-size: 16px; line-height: 1.55; margin: .45rem 0 0; max-width: 850px; }
       .cs-fid-track { display: grid; gap: .4rem; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: .9rem; }
-      .cs-fid-step { background: var(--card); border: 1px solid var(--cs-border); border-radius: 8px; color: var(--chathams); font-size: .62rem; font-weight: 700; line-height: 1.4; padding: .55rem; }
+      .cs-fid-step { background: var(--card); border: 1px solid var(--cs-border); border-radius: 8px; color: var(--chathams); font-size: 16px; font-weight: 700; line-height: 1.4; padding: .8rem; }
       .cs-fid-step[data-gate="true"] { background: var(--accent); border-color: var(--accent); }
-      .cs-fid-step small { color: var(--cs-muted); display: block; font-size: .53rem; font-weight: 500; margin-top: .2rem; }
+      .cs-fid-step small { color: var(--cs-muted); display: block; font-size: 16px; font-weight: 500; margin-top: .35rem; }
       .cs-fid-timeline { border-top: 1px solid var(--cs-border); margin-top: 1rem; padding-top: .85rem; }
       .cs-fid-timeline-head { align-items: flex-end; display: flex; flex-wrap: wrap; gap: .35rem 1rem; justify-content: space-between; }
-      .cs-fid-timeline-head h4 { color: var(--chathams); font-size: .75rem; margin: 0; }
-      .cs-fid-timeline-head p { color: var(--cs-muted); font-size: .56rem; line-height: 1.45; margin: 0; max-width: 540px; }
+      .cs-fid-timeline-head h4 { color: var(--chathams); font-size: 1.1rem; margin: 0; }
+      .cs-fid-timeline-head p { color: var(--cs-muted); font-size: 16px; line-height: 1.45; margin: 0; max-width: 540px; }
       .cs-fid-timeline-events { display: grid; gap: .55rem; grid-auto-columns: minmax(205px, 1fr); grid-auto-flow: column; margin-top: .65rem; overflow-x: auto; padding: .15rem .1rem .5rem; position: relative; scroll-snap-type: x mandatory; }
       .cs-fid-timeline-events::before { border-top: 2px solid var(--cadet-light); content: ""; left: .65rem; position: absolute; right: .65rem; top: .68rem; }
       .cs-fid-milestone { background: var(--card); border: 1px solid var(--cs-border); border-radius: 8px; min-width: 0; padding: .9rem .65rem .65rem; position: relative; scroll-snap-align: start; }
       .cs-fid-milestone::before { background: var(--sky); border: 2px solid var(--card); border-radius: 50%; content: ""; height: .55rem; left: .65rem; position: absolute; top: .39rem; width: .55rem; z-index: 1; }
-      .cs-fid-milestone time { color: var(--cobalt); display: block; font-size: .57rem; font-weight: 700; }
-      .cs-fid-milestone h5 { color: var(--chathams); font-size: .64rem; line-height: 1.35; margin: .3rem 0 0; }
-      .cs-fid-milestone p { color: var(--cs-muted); font-size: .56rem; line-height: 1.45; margin: .3rem 0 0; }
+      .cs-fid-milestone time { color: var(--cobalt); display: block; font-size: 16px; font-weight: 700; }
+      .cs-fid-milestone h5 { color: var(--chathams); font-size: 16px; line-height: 1.35; margin: .3rem 0 0; }
+      .cs-fid-milestone p { color: var(--cs-muted); font-size: 16px; line-height: 1.45; margin: .3rem 0 0; }
       .cs-fid-milestone .cs-fid-elapsed { border-top: 1px solid var(--cs-border); color: var(--chathams); font-weight: 700; margin-top: .55rem; padding-top: .4rem; }
       .cs-fid-undated { background: rgba(255,222,141,.13); border-left: 3px solid var(--accent); border-radius: 0 7px 7px 0; margin-top: .65rem; padding: .6rem .75rem; }
-      .cs-fid-undated strong { color: var(--chathams); display: block; font-size: .65rem; }
-      .cs-fid-undated p { color: var(--cs-muted); font-size: .58rem; line-height: 1.5; margin: .25rem 0 0; }
+      .cs-fid-undated strong { color: var(--chathams); display: block; font-size: 16px; }
+      .cs-fid-undated p { color: var(--cs-muted); font-size: 16px; line-height: 1.5; margin: .25rem 0 0; }
       .cs-fid-details { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr); margin-top: .85rem; }
-      .cs-fid-details h4 { color: var(--chathams); font-size: .67rem; margin: 0; }
+      .cs-fid-details h4 { color: var(--chathams); font-size: 1.1rem; margin: 0; }
       .cs-fid-checklist { display: grid; gap: .35rem; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; margin: .45rem 0 0; padding: 0; }
-      .cs-fid-checklist li { color: var(--cs-muted); font-size: .59rem; line-height: 1.45; padding-left: 1rem; position: relative; }
+      .cs-fid-checklist li { color: var(--cs-muted); font-size: 16px; line-height: 1.45; padding-left: 1rem; position: relative; }
       .cs-fid-checklist li::before { color: var(--cobalt); content: "✓"; font-weight: 700; left: 0; position: absolute; }
       .cs-fid-example { border-left: 2px solid var(--sky); padding-left: .75rem; }
-      .cs-fid-example p { color: var(--cs-muted); font-size: .6rem; line-height: 1.5; margin: .4rem 0 0; }
+      .cs-fid-example p { color: var(--cs-muted); font-size: 16px; line-height: 1.5; margin: .4rem 0 0; }
+      .cs-fid .cs-data-status, .cs-fid .cs-citation { font-size: 16px; }
       .cs-nav { border-top: 1px solid var(--cs-border); margin-top: 1.1rem; padding-top: .85rem; }
       .cs-layer-list { display: grid; gap: .25rem; margin-top: .5rem; }
       .cs-layer-nav {
@@ -962,7 +998,6 @@ window.FinancialSections.capitalStack = function (el) {
       .cs-public p { color: var(--cs-muted); font-size: .62rem; line-height: 1.6; margin: .35rem 0 0; }
       .cs-source-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .5rem; }
       .cs-source-links a { color: var(--cobalt); font-size: .62rem; font-weight: 600; }
-      .cs-disclaimer { align-items: flex-start; background: var(--accent); border-radius: var(--radius); color: var(--chathams); display: flex; font-size: .68rem; gap: .5rem; line-height: 1.55; margin: 1rem 0 0; padding: .7rem .8rem; }
       .cs-export {
         align-items: center;
         background: #fff;
@@ -1095,7 +1130,8 @@ window.FinancialSections.capitalStack = function (el) {
                 <h2 id="cs-investor-title">Investor directory</h2>
                 <span class="cs-investor-count" data-investor-profile-count>Loading...</span>
               </div>
-              <p>Publicly named financing participants across EGS developers and adjacent geothermal technologies. Profiles are representative examples, not a ranking or a complete transaction ledger.</p>
+              <p class="cs-investor-description">Publicly named financing participants across EGS developers and adjacent geothermal technologies are included. Profiles are representative examples, not a ranking or a complete transaction ledger.</p>
+              <p class="cs-investor-ranking-note">Ranked by the disclosed total size of financing rounds and facilities associated with each investor’s listed deals. These are deal totals, not individual investor contributions; broader-geothermal and adjacent-tech deals are included. Profiles without disclosed deal amounts appear last.</p>
             </header>
             <div class="cs-investor-controls" aria-label="Filter investors">
               <label class="cs-investor-filter" for="cs-filter-layer">Filter by capital layer
@@ -1111,7 +1147,7 @@ window.FinancialSections.capitalStack = function (el) {
               </label>
               <p class="cs-investor-result-count" data-investor-result-count role="status" aria-live="polite"></p>
             </div>
-            <p class="cs-caveat cs-investor-caveat">EGS-specific evidence is distinguished from broader geothermal: Zanskar’s cited deals concern geothermal discovery and development but are not identified as EGS; Quaise is developing superhot-rock technology, not an EGS project. Only Fervo/Cape Station and Power Planet/Star Peak are identified in the cited sources as EGS-specific examples. Investor-specific payback, IRR, NPV priorities, and expected return ranges were not disclosed in the cited financing announcements.</p>
+            <p class="cs-caveat cs-investor-caveat">EGS-specific examples in the cited sources are limited to Fervo/Cape Station and Power Planet/Star Peak. Zanskar’s deals concern broader geothermal, while Quaise’s superhot-rock technology is adjacent and not identified as EGS. Investor-specific payback, IRR, NPV priorities, and expected return ranges were not disclosed.</p>
             <div class="cs-investor-grid" data-investor-list aria-label="Investor profiles"></div>
           </div>
         </div>
@@ -1182,8 +1218,6 @@ window.FinancialSections.capitalStack = function (el) {
           ${citationMarkup(sources.bankFinancing)}
         </article>
       </div>
-
-      <p class="cs-disclaimer"><span aria-hidden="true">ⓘ</span><span>Conceptual provider map—not an EGS financing recommendation or a standard waterfall. Each cited amount refers only to the project, company round, or award described in its source; no allocation is inferred.</span></p>
 
       <div class="cs-below" role="region" aria-labelledby="cs-glossary-title">
         <header class="cs-below-head">
@@ -1282,7 +1316,7 @@ window.FinancialSections.capitalStack = function (el) {
     return `<span class="cs-citation">(${escapeHtml(citation.author)}, ${escapeHtml(citation.year)}, <a href="${url}" target="_blank" rel="noopener">${url}</a>)</span>`;
   }
 
-  function investorProfileMarkup(investor) {
+  function investorProfileMarkup(investor, rank) {
     const monogram = investor.name
       .split(/\s+/)
       .slice(0, 2)
@@ -1297,6 +1331,7 @@ window.FinancialSections.capitalStack = function (el) {
     return `
       <details class="cs-investor-profile">
         <summary>
+          <span class="cs-investor-rank" aria-label="Rank ${rank}${investorRoundTotalsMillions.has(investor.name) ? '' : '; deal amount not disclosed, listed last'}">${rank}</span>
           <span class="cs-investor-monogram" aria-hidden="true">${escapeHtml(monogram)}</span>
           <span>
             <span class="cs-investor-name">${escapeHtml(investor.name)}</span>
@@ -1340,12 +1375,20 @@ window.FinancialSections.capitalStack = function (el) {
     const matches = investorProfiles.filter((investor) => (
       (!selectedLayer || investor.layers.includes(selectedLayer))
       && (!selectedType || investor.investorType === selectedType)
-    ));
+    )).sort(compareInvestorRanks);
 
     investorList.innerHTML = matches.length
-      ? matches.map(investorProfileMarkup).join('')
+      ? matches.map((investor) => investorProfileMarkup(investor, investorRanks.get(investor.name))).join('')
       : '<p class="cs-investor-load-error" role="status">No profiles match these filters.</p>';
     investorResultCount.textContent = `Showing ${matches.length} of ${investorProfiles.length} profiles`;
+  }
+
+  function compareInvestorRanks(a, b) {
+    const rankA = investorRanks.get(a.name);
+    const rankB = investorRanks.get(b.name);
+    if (rankA == null) return rankB == null ? 0 : 1;
+    if (rankB == null) return -1;
+    return rankA - rankB;
   }
 
   function validateInvestorProfiles(profiles) {
@@ -1392,6 +1435,20 @@ window.FinancialSections.capitalStack = function (el) {
     const profiles = await response.json();
     validateInvestorProfiles(profiles);
     investorProfiles = profiles;
+    const rankedProfiles = investorProfiles
+      .map((investor, index) => ({
+        investor,
+        index,
+        total: investorRoundTotalsMillions.get(investor.name),
+      }))
+      .sort((a, b) => {
+        if (a.total === undefined) return b.total === undefined ? a.investor.name.localeCompare(b.investor.name) : 1;
+        if (b.total === undefined) return -1;
+        return b.total - a.total || a.investor.name.localeCompare(b.investor.name);
+      });
+    rankedProfiles.forEach(({ investor, total }, index) => {
+      investorRanks.set(investor.name, index + 1);
+    });
     investorTypeFilter.innerHTML = `
       <option value="">All investor types</option>
       ${[...new Set(investorProfiles.map((investor) => investor.investorType))]
@@ -1648,9 +1705,9 @@ window.FinancialSections.capitalStack = function (el) {
     lines.push(
       '',
       'GEOTHERMAL INVESTOR DIRECTORY',
-      `${investorProfiles.length} representative financing participants; not a ranking. Broader-geothermal examples are labeled and are not EGS evidence.`,
-      ...investorProfiles.flatMap((investor) => [
-        `${investor.name} — Investor type: ${investor.investorType}; capital layer(s): ${investor.layers.map((id) => layers.find((layer) => layer.id === id).name).join(', ')}`,
+      `${investorProfiles.length} representative participants. Ranks use disclosed financing-round and facility totals associated with listed deals, not investor-specific contributions. Broader-geothermal and adjacent-tech deals are included; profiles without disclosed deal amounts appear last.`,
+      ...[...investorProfiles].sort(compareInvestorRanks).flatMap((investor) => [
+        `Rank ${investorRanks.get(investor.name)}: ${investor.name} — Investor type: ${investor.investorType}; capital layer(s): ${investor.layers.map((id) => layers.find((layer) => layer.id === id).name).join(', ')}`,
         ...investor.investments.map((example) => `  ${example.company}: ${example.description}; EGS status: ${example.geothermalScope} (${citationText(example.source)})`),
         `  Publicly disclosed priorities: ${investor.priorities} (${citationText(investor.investments[0].source)})`,
         `  Expected return range: ${investor.expectedReturns} (${citationText(investor.investments[0].source)})`,
