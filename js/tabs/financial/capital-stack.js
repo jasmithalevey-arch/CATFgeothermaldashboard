@@ -291,6 +291,7 @@ window.FinancialSections.capitalStack = function (el) {
   ];
 
   let investorProfiles = [];
+  let fidSourceId = 0;
   const investorRoundTotalsMillions = new Map([
     ['Centaurus Capital', 537],
     ['B Capital', 462],
@@ -706,36 +707,42 @@ window.FinancialSections.capitalStack = function (el) {
       .cs-transition h3 { color: var(--chathams); font-size: .7rem; margin: 0; }
       .cs-transition p { color: var(--muted); font-size: .61rem; line-height: 1.55; margin: .35rem 0 0; }
       .cs-fid { margin-top: 1.25rem; }
-      .cs-fid > header .cs-eyebrow { font-size: 16px; }
+      .cs-fid > header .cs-eyebrow { font-size: 12px; }
       .cs-fid h3 { color: var(--chathams); font: 600 1.25rem/1.3 var(--font-body); letter-spacing: -.02em; margin: .3rem 0 0; }
-      .cs-fid-intro { color: var(--cs-muted); font-size: 16px; line-height: 1.55; margin: .45rem 0 0; max-width: 850px; }
+      .cs-fid-intro { color: var(--cs-muted); font-size: 12px; line-height: 1.55; margin: .45rem 0 0; max-width: 850px; }
       .cs-fid-track { display: grid; gap: .4rem; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: .9rem; }
-      .cs-fid-step { background: var(--card); border: 1px solid var(--cs-border); border-radius: 8px; color: var(--chathams); font-size: 16px; font-weight: 700; line-height: 1.4; padding: .8rem; }
+      .cs-fid-step { background: var(--card); border: 1px solid var(--cs-border); border-radius: 8px; color: var(--chathams); font-size: 12px; font-weight: 700; line-height: 1.4; padding: .8rem; }
       .cs-fid-step[data-gate="true"] { background: var(--accent); border-color: var(--accent); }
-      .cs-fid-step small { color: var(--cs-muted); display: block; font-size: 16px; font-weight: 500; margin-top: .35rem; }
+      .cs-fid-step small { color: var(--cs-muted); display: block; font-size: 12px; font-weight: 500; margin-top: .35rem; }
       .cs-fid-timeline { border-top: 1px solid var(--cs-border); margin-top: 1rem; padding-top: .85rem; }
-      .cs-fid-timeline-head { align-items: flex-end; display: flex; flex-wrap: wrap; gap: .35rem 1rem; justify-content: space-between; }
+      .cs-fid-timeline-head { align-items: start; display: grid; gap: .35rem; grid-template-columns: minmax(0, 1fr); }
       .cs-fid-timeline-head h4 { color: var(--chathams); font-size: 1.1rem; margin: 0; }
-      .cs-fid-timeline-head p { color: var(--cs-muted); font-size: 16px; line-height: 1.45; margin: 0; max-width: 540px; }
+      .cs-fid-timeline-head p { color: var(--cs-muted); font-size: 12px; line-height: 1.45; margin: 0; max-width: none; }
       .cs-fid-timeline-events { display: grid; gap: .55rem; grid-auto-columns: minmax(205px, 1fr); grid-auto-flow: column; margin-top: .65rem; overflow-x: auto; padding: .15rem .1rem .5rem; position: relative; scroll-snap-type: x mandatory; }
       .cs-fid-timeline-events::before { border-top: 2px solid var(--cadet-light); content: ""; left: .65rem; position: absolute; right: .65rem; top: .68rem; }
       .cs-fid-milestone { background: var(--card); border: 1px solid var(--cs-border); border-radius: 8px; min-width: 0; padding: .9rem .65rem .65rem; position: relative; scroll-snap-align: start; }
       .cs-fid-milestone::before { background: var(--sky); border: 2px solid var(--card); border-radius: 50%; content: ""; height: .55rem; left: .65rem; position: absolute; top: .39rem; width: .55rem; z-index: 1; }
-      .cs-fid-milestone time { color: var(--cobalt); display: block; font-size: 16px; font-weight: 700; }
-      .cs-fid-milestone h5 { color: var(--chathams); font-size: 16px; line-height: 1.35; margin: .3rem 0 0; }
-      .cs-fid-milestone p { color: var(--cs-muted); font-size: 16px; line-height: 1.45; margin: .3rem 0 0; }
-      .cs-fid-milestone .cs-fid-elapsed { border-top: 1px solid var(--cs-border); color: var(--chathams); font-weight: 700; margin-top: .55rem; padding-top: .4rem; }
+      .cs-fid-milestone time { color: var(--cobalt); display: block; font-size: 12px; font-weight: 700; }
+      .cs-fid-milestone h5 { color: var(--chathams); font-size: 12px; line-height: 1.35; margin: .3rem 0 0; }
+      .cs-fid-milestone p { color: var(--cs-muted); font-size: 12px; line-height: 1.45; margin: .3rem 0 0; }
+      .cs-fid-source { display: inline-block; margin-left: .3rem; position: relative; vertical-align: middle; z-index: 1; }
+      .cs-fid-source:focus-within, .cs-fid-source:hover { z-index: 5; }
+      .cs-fid-source-button { align-items: center; background: var(--card); border: 1px solid var(--cadet-light); border-radius: 50%; color: var(--cobalt); cursor: pointer; display: inline-flex; font: 700 14px/1 var(--font-body); height: 24px; justify-content: center; padding: 0; width: 24px; }
+      .cs-fid-source-button:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 2px; }
+      .cs-fid-source-tooltip { background: #fff; border: 1px solid var(--cs-border); border-radius: 7px; bottom: calc(100% + .4rem); box-shadow: 0 6px 18px rgba(21,49,113,.18); color: var(--chathams); display: grid; font-size: 12px; gap: .35rem; left: 0; opacity: 0; padding: .65rem; pointer-events: none; position: absolute; visibility: hidden; width: min(320px, 75vw); }
+      .cs-fid-source:hover .cs-fid-source-tooltip, .cs-fid-source:focus-within .cs-fid-source-tooltip { opacity: 1; pointer-events: auto; visibility: visible; }
+      .cs-fid-source-tooltip a { color: var(--cobalt); overflow-wrap: anywhere; }
       .cs-fid-undated { background: rgba(255,222,141,.13); border-left: 3px solid var(--accent); border-radius: 0 7px 7px 0; margin-top: .65rem; padding: .6rem .75rem; }
-      .cs-fid-undated strong { color: var(--chathams); display: block; font-size: 16px; }
-      .cs-fid-undated p { color: var(--cs-muted); font-size: 16px; line-height: 1.5; margin: .25rem 0 0; }
+      .cs-fid-undated strong { color: var(--chathams); display: block; font-size: 12px; }
+      .cs-fid-undated p { color: var(--cs-muted); font-size: 12px; line-height: 1.5; margin: .25rem 0 0; }
       .cs-fid-details { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr); margin-top: .85rem; }
       .cs-fid-details h4 { color: var(--chathams); font-size: 1.1rem; margin: 0; }
       .cs-fid-checklist { display: grid; gap: .35rem; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; margin: .45rem 0 0; padding: 0; }
-      .cs-fid-checklist li { color: var(--cs-muted); font-size: 16px; line-height: 1.45; padding-left: 1rem; position: relative; }
+      .cs-fid-checklist li { color: var(--cs-muted); font-size: 12px; line-height: 1.45; padding-left: 1rem; position: relative; }
       .cs-fid-checklist li::before { color: var(--cobalt); content: "✓"; font-weight: 700; left: 0; position: absolute; }
       .cs-fid-example { border-left: 2px solid var(--sky); padding-left: .75rem; }
-      .cs-fid-example p { color: var(--cs-muted); font-size: 16px; line-height: 1.5; margin: .4rem 0 0; }
-      .cs-fid .cs-data-status, .cs-fid .cs-citation { font-size: 16px; }
+      .cs-fid-example p { color: var(--cs-muted); font-size: 12px; line-height: 1.5; margin: .4rem 0 0; }
+      .cs-fid .cs-data-status { font-size: 12px; }
       .cs-nav { border-top: 1px solid var(--cs-border); margin-top: 1.1rem; padding-top: .85rem; }
       .cs-layer-list { display: grid; gap: .25rem; margin-top: .5rem; }
       .cs-layer-nav {
@@ -1169,24 +1176,23 @@ window.FinancialSections.capitalStack = function (el) {
         <div class="cs-fid-timeline" role="region" aria-labelledby="cs-fid-timeline-title">
           <div class="cs-fid-timeline-head">
             <h4 id="cs-fid-timeline-title">Fervo financing milestones</h4>
-            <p>Scroll horizontally to follow all seven events. Day gaps are between full-date announcements; April's grant selection has no reported day, so no duration is guessed.</p>
+            <p>Scroll horizontally to follow all seven financing announcements.</p>
           </div>
           <div class="cs-fid-timeline-events" role="list" aria-label="Chronological financing announcements" tabindex="0">
-            ${fidFinancingMilestones.map((milestone, index) => {
+            ${fidFinancingMilestones.map((milestone) => {
               return `
                 <article class="cs-fid-milestone" role="listitem">
                   <time datetime="${milestone.date}">${escapeHtml(milestone.dateLabel)}</time>
                   <h5>${escapeHtml(milestone.title)}</h5>
                   <p>${escapeHtml(milestone.detail)}</p>
-                  <p class="cs-fid-elapsed">${escapeHtml(milestoneElapsedLabel(index))}</p>
-                  ${milestone.citations.map(citationMarkup).join('')}
+                  ${milestone.citations.map(fidSourceMarkup).join('')}
                 </article>
               `;
             }).join('')}
           </div>
           <div class="cs-fid-undated" role="note">
             <strong>Cape Station FID date: not publicly disclosed</strong>
-            <p>Fervo’s June 2025 release reports Phase I fully funded and construction underway; its March 2026 release reports project financial close. Neither dates the formal FID, so no date or elapsed time is inferred. ${citationMarkup(sources.fervoJune2025)} ${citationMarkup(sources.bankFinancing)}</p>
+            <p>Fervo’s June 2025 release reports Phase I fully funded and construction underway; its March 2026 release reports project financial close. Neither dates the formal FID, so no date or elapsed time is inferred. ${fidSourceMarkup(sources.fervoJune2025)} ${fidSourceMarkup(sources.bankFinancing)}</p>
           </div>
         </div>
         <div class="cs-fid-details">
@@ -1198,7 +1204,7 @@ window.FinancialSections.capitalStack = function (el) {
             <h4>Deal example: Cape Station</h4>
             ${statusMarkup('actual')}
             <p>Fervo reported contracted power-purchase agreements and closed $421 million in non-recourse financing, including a construction-to-term loan, to fund remaining Phase I construction. The announcement illustrates FID readiness factors; it is not presented as a separately reported FID date.</p>
-            ${citationMarkup(sources.bankFinancing)}
+            ${fidSourceMarkup(sources.bankFinancing)}
           </div>
         </div>
       </div>
@@ -1314,6 +1320,15 @@ window.FinancialSections.capitalStack = function (el) {
   function citationMarkup(citation) {
     const url = escapeHtml(citation.url);
     return `<span class="cs-citation">(${escapeHtml(citation.author)}, ${escapeHtml(citation.year)}, <a href="${url}" target="_blank" rel="noopener">${url}</a>)</span>`;
+  }
+
+  function fidSourceMarkup(citation) {
+    const url = escapeHtml(citation.url);
+    const tooltipId = `cs-fid-source-${++fidSourceId}`;
+    return `<span class="cs-fid-source">
+      <button class="cs-fid-source-button" type="button" aria-label="Show source: ${escapeHtml(citation.author)}, ${escapeHtml(citation.year)}" aria-describedby="${tooltipId}">i</button>
+      <span class="cs-fid-source-tooltip" id="${tooltipId}" role="tooltip"><strong>${escapeHtml(citation.author)} (${escapeHtml(citation.year)})</strong><a href="${url}" target="_blank" rel="noopener">View source</a></span>
+    </span>`;
   }
 
   function investorProfileMarkup(investor, rank) {
@@ -1696,8 +1711,8 @@ window.FinancialSections.capitalStack = function (el) {
       'FINAL INVESTMENT DECISION (FID)',
       'Project-stage gate after development and financing commitments and before construction; it is not a capital layer.',
       'Cape Station formal FID date: not publicly disclosed in the cited Fervo financing announcements; no date is inferred.',
-      ...fidFinancingMilestones.map((milestone, index) =>
-        `${milestone.dateLabel}: ${milestone.title}. ${milestone.detail} (${milestoneElapsedLabel(index)}) ${milestone.citations.map(citationText).join(' ')}`,
+      ...fidFinancingMilestones.map((milestone) =>
+        `${milestone.dateLabel}: ${milestone.title}. ${milestone.detail} ${milestone.citations.map(citationText).join(' ')}`,
       ),
       ...fidChecklist.map((item) => `- ${item}`),
       citationText(sources.bankFinancing),
@@ -1727,29 +1742,6 @@ window.FinancialSections.capitalStack = function (el) {
 
   function citationText(citation) {
     return `(${citation.author}, ${citation.year}, ${citation.url})`;
-  }
-
-  function milestoneElapsedLabel(index) {
-    const current = fidFinancingMilestones[index];
-    if (current.datePrecision === 'month') {
-      return 'Source reports month only; elapsed days not calculated';
-    }
-
-    let previousIndex = index - 1;
-    while (previousIndex >= 0 && fidFinancingMilestones[previousIndex].datePrecision === 'month') {
-      previousIndex -= 1;
-    }
-    if (previousIndex < 0) return 'First precisely dated financing milestone shown';
-
-    const previousDate = Date.parse(`${fidFinancingMilestones[previousIndex].date}T00:00:00Z`);
-    const currentDate = Date.parse(`${current.date}T00:00:00Z`);
-    const days = Math.round((currentDate - previousDate) / 86400000);
-    const monthOnlyInBetween = fidFinancingMilestones
-      .slice(previousIndex + 1, index)
-      .some((milestone) => milestone.datePrecision === 'month');
-    return monthOnlyInBetween
-      ? `${days} days between precisely dated announcements; month-only award selection in between`
-      : `${days} days since prior dated announcement`;
   }
 
   renderFocus();
