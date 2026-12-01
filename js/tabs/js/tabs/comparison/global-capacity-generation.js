@@ -8,13 +8,15 @@ Dashboard.registerTab({
 
     const chartRow = document.createElement('div');
     chartRow.style.display = 'flex';
+    chartRow.style.flexDirection = 'column';
     chartRow.style.alignItems = 'flex-start';
+    chartRow.style.gap = '2rem';
     chartRow.style.width = '100%';
 
     const sectionHeadingFontSize = 'clamp(14px, 2.64vw, 24px)';
 
     const chartColumn = document.createElement('div');
-    chartColumn.style.width = '50%';
+    chartColumn.style.width = '100%';
     chartColumn.style.minWidth = '0';
     chartColumn.style.display = 'flex';
     chartColumn.style.flexDirection = 'column';
@@ -49,7 +51,7 @@ Dashboard.registerTab({
     chartColumn.append(chartHeading, chartDescription, chart);
 
     const mapColumn = document.createElement('div');
-    mapColumn.style.width = '50%';
+    mapColumn.style.width = '100%';
     mapColumn.style.minWidth = '0';
     mapColumn.style.display = 'flex';
     mapColumn.style.flexDirection = 'column';
@@ -76,7 +78,7 @@ Dashboard.registerTab({
     const mapFrame = document.createElement('div');
     mapFrame.style.position = 'relative';
     mapFrame.style.width = '100%';
-    mapFrame.style.aspectRatio = '2 / 1';
+    mapFrame.style.aspectRatio = '1472 / 720';
     mapFrame.style.overflow = 'hidden';
     mapFrame.style.borderRadius = '12px';
     mapFrame.style.backgroundColor = 'var(--chathams)';
@@ -92,39 +94,47 @@ Dashboard.registerTab({
     worldMap.style.inset = '0';
     worldMap.style.width = '100%';
     worldMap.style.height = '100%';
-    worldMap.style.objectFit = 'fill';
+    worldMap.style.objectFit = 'contain';
     worldMap.style.pointerEvents = 'none';
-    worldMap.alt = 'Global temperature at 3 km for the selected countries, with the original color distribution';
-    worldMap.src = 'assets/global-temperature-selected-countries.png';
+    worldMap.alt = 'Global temperature at 3 km across the world';
+    worldMap.src = 'assets/global-temperature-at-3km-overlay.jpeg';
     mapFrame.append(worldMapBase, worldMap);
 
     const mapLegend = document.createElement('div');
     mapLegend.setAttribute('role', 'group');
-    mapLegend.setAttribute('aria-label', 'Temperature at 3 km');
+    mapLegend.setAttribute('aria-label', 'Subsurface Temperature at 3000 meters');
+    mapLegend.style.position = 'absolute';
+    mapLegend.style.left = '12px';
+    mapLegend.style.bottom = '12px';
+    mapLegend.style.zIndex = '10';
     mapLegend.style.display = 'flex';
-    mapLegend.style.alignItems = 'center';
-    mapLegend.style.gap = '0.25rem';
-    mapLegend.style.width = '100%';
-    mapLegend.style.fontSize = '0.7rem';
+    mapLegend.style.flexDirection = 'column';
+    mapLegend.style.alignItems = 'flex-start';
+    mapLegend.style.gap = '0.45rem';
+    mapLegend.style.width = '248px';
+    mapLegend.style.maxWidth = 'calc(100% - 24px)';
+    mapLegend.style.fontSize = '1.425rem';
+    mapLegend.style.lineHeight = '1.2';
     mapLegend.style.boxSizing = 'border-box';
-    mapLegend.style.padding = '0.5rem';
-    mapLegend.style.borderRadius = '12px';
-    mapLegend.style.backgroundColor = 'var(--chathams)';
+    mapLegend.style.padding = '0.75rem';
+    mapLegend.style.border = '1px solid rgba(255,255,255,0.55)';
+    mapLegend.style.borderRadius = '15px';
+    mapLegend.style.backgroundColor = '#153171';
     mapLegend.style.color = '#ffffff';
+    mapLegend.style.boxShadow = '0 2px 8px rgba(0,0,0,0.25)';
 
     const mapLegendTitle = document.createElement('strong');
-    mapLegendTitle.textContent = 'Temperature at 3 km';
-    mapLegendTitle.style.whiteSpace = 'nowrap';
+    mapLegendTitle.textContent = 'Subsurface Temperature at 3000 meters';
+    mapLegendTitle.style.width = '100%';
+    mapLegendTitle.style.fontSize = '1.5rem';
     mapLegend.appendChild(mapLegendTitle);
 
     const mapLegendItems = document.createElement('div');
     mapLegendItems.style.display = 'flex';
-    mapLegendItems.style.flexWrap = 'wrap';
-    mapLegendItems.style.alignItems = 'center';
-    mapLegendItems.style.justifyContent = 'space-between';
-    mapLegendItems.style.flex = '1';
-    mapLegendItems.style.gap = '0.05rem';
-    mapLegendItems.style.fontSize = '0.85rem';
+    mapLegendItems.style.flexDirection = 'column';
+    mapLegendItems.style.alignItems = 'flex-start';
+    mapLegendItems.style.gap = '0.25rem';
+    mapLegendItems.style.fontSize = '1.425rem';
 
     [
       { label: '-25 °C', color: '#316fab' },
@@ -138,14 +148,14 @@ Dashboard.registerTab({
       const item = document.createElement('div');
       item.style.display = 'flex';
       item.style.alignItems = 'center';
-      item.style.gap = '0.15rem';
+      item.style.gap = '0.225rem';
       item.style.whiteSpace = 'nowrap';
 
       const swatch = document.createElement('span');
       swatch.setAttribute('aria-hidden', 'true');
       swatch.style.display = 'inline-block';
-      swatch.style.width = '0.65rem';
-      swatch.style.height = '0.55rem';
+      swatch.style.width = '1.2rem';
+      swatch.style.height = '1.2rem';
       swatch.style.backgroundColor = color;
       swatch.style.border = '1px solid currentColor';
 
@@ -155,6 +165,7 @@ Dashboard.registerTab({
       mapLegendItems.appendChild(item);
     });
     mapLegend.appendChild(mapLegendItems);
+    mapFrame.appendChild(mapLegend);
 
     const mapSourceLine = document.createElement('div');
     mapSourceLine.style.display = 'flex';
@@ -201,14 +212,14 @@ Dashboard.registerTab({
     taskForceLabel.style.color = 'var(--muted)';
     taskForceSourceLine.append(taskForceInfo, taskForceLabel);
 
-    mapColumn.append(mapHeading, mapDescription, mapFrame, mapLegend, mapSourceLine, taskForceSourceLine);
+    mapColumn.append(mapHeading, mapDescription, mapFrame, mapSourceLine, taskForceSourceLine);
 
     chartRow.append(chartColumn, mapColumn);
     container.appendChild(chartRow);
 
     const sourceNote = document.createElement('div');
     sourceNote.className = 'source-note';
-    sourceNote.style.width = '50%';
+    sourceNote.style.width = '100%';
     sourceNote.style.boxSizing = 'border-box';
     sourceNote.style.display = 'grid';
     sourceNote.style.gap = '0.2rem';
@@ -261,7 +272,7 @@ Dashboard.registerTab({
     });
 
     sourceNote.appendChild(sourceLinks);
-    container.appendChild(sourceNote);
+    chartColumn.appendChild(sourceNote);
 
     const countries = [
       'U.S.',
@@ -429,10 +440,10 @@ Dashboard.registerTab({
 
     const traces = series.map(({ name, values, labels, color }) => ({
       type: 'bar',
-      orientation: 'h',
+      orientation: 'v',
       name,
-      x: values,
-      y: countries,
+      x: countries,
+      y: values,
       text: labels,
       textposition: 'outside',
       textfont: { color: '#000000', size: 14 },
@@ -586,13 +597,17 @@ Dashboard.registerTab({
       barmode: 'group',
       bargap: 0.2,
       bargroupgap: 0.08,
-      margin: { t: 40, r: 80, b: 170, l: 140 },
+      margin: { t: 40, r: 80, b: 210, l: 100 },
       legend: { orientation: 'h', x: 0, xanchor: 'left', y: -0.1, yanchor: 'top' },
-      xaxis: { title: { text: 'Capacity (GWe)', standoff: 25 }, rangemode: 'tozero' },
-      yaxis: {
+      xaxis: {
         title: { text: 'Country', standoff: 25 },
+        tickangle: -45,
         tickfont: { size: 15 },
-        autorange: 'reversed',
+        automargin: true,
+      },
+      yaxis: {
+        title: { text: 'Capacity (GWe)', standoff: 25 },
+        rangemode: 'tozero',
         automargin: true,
       },
       uniformtext: { mode: 'show', minsize: 14 },
@@ -620,6 +635,7 @@ Dashboard.registerTab({
       plot_bgcolor: '#153171',
       geo: {
         scope: 'world',
+        resolution: 50,
         projection: { type: 'equirectangular' },
         bgcolor: '#153171',
         showland: true,
