@@ -428,6 +428,10 @@
                                                                             {
                                                                                 "name":  "Ormat Technologies (NYSE: ORA)",
                                                                                 "note":  "Geothermal power plants and ORC equipment - more direct geothermal equity exposure."
+                                                                            },
+                                                                            {
+                                                                                "name":  "Toshiba Energy Systems \u0026 Solutions",
+                                                                                "note":  "Geothermal steam turbines and generators - large global installed base for conventional geothermal plants."
                                                                             }
                                                                         ]
                                                        }
@@ -466,6 +470,10 @@
                                                                             {
                                                                                 "name":  "Ormat Technologies (NYSE: ORA)",
                                                                                 "note":  "Plant OEMs often scope cooling with the binary plant package."
+                                                                            },
+                                                                            {
+                                                                                "name":  "Toshiba Energy Systems \u0026 Solutions",
+                                                                                "note":  "Geothermal plant OEM; plant packages can include balance-of-plant scope alongside turbine supply."
                                                                             }
                                                                         ]
                                                        }
@@ -741,6 +749,10 @@
                                                                             {
                                                                                 "name":  "Ormat Technologies (NYSE: ORA)",
                                                                                 "note":  "Mature geothermal generation OEM; specialized superhot steam turbines remain less mature (CATF TRL notes)."
+                                                                            },
+                                                                            {
+                                                                                "name":  "Toshiba Energy Systems \u0026 Solutions",
+                                                                                "note":  "Mature geothermal steam-turbine OEM; specialized superhot steam turbines remain less mature."
                                                                             }
                                                                         ]
                                                        }
@@ -1059,6 +1071,10 @@
                                                                              {
                                                                                  "name":  "Ormat Technologies (NYSE: ORA)",
                                                                                  "note":  "ORC plant technology commonly paired with closed-loop heat delivery."
+                                                                             },
+                                                                             {
+                                                                                 "name":  "Toshiba Energy Systems \u0026 Solutions",
+                                                                                 "note":  "Geothermal turbine and generator OEM - surface-plant exposure alongside binary suppliers."
                                                                              }
                                                                          ]
                                                         }
@@ -1097,6 +1113,10 @@
                                                                              {
                                                                                  "name":  "Ormat Technologies (NYSE: ORA)",
                                                                                  "note":  "Cooling packaged with binary plant supply."
+                                                                             },
+                                                                             {
+                                                                                 "name":  "Toshiba Energy Systems \u0026 Solutions",
+                                                                                 "note":  "Geothermal generation OEM; cooling is often packaged with the surface power plant."
                                                                              }
                                                                          ]
                                                         }

@@ -194,7 +194,7 @@
       <section class="egs-highlights">
         <div class="panel-intro panel-intro-wide">
           <h2>EGS project highlights</h2>
-          <p>Highest reported values from the CATF EGS Projects Data workbook. Temperature, depth, and power capacity use <strong>operating</strong> projects only. Temperature uses <strong>MAX BHT (°C)</strong>. Power uses <strong>MWe only</strong> (never mixed with MWt). Depth is <strong>measured depth (MD)</strong>. ROP uses the highest well-level <strong>ROP (m/hr)</strong> in the Wells sheet.</p>
+          <p>EGS has progressed from experimental reservoir-stimulation research toward increasingly capable field demonstrations and commercial development. The projects highlighted here illustrate how the industry is advancing and where important technical milestones have been achieved.</p>
         </div>
         <div class="status-banner" data-tone="loading">Loading EGS project highlights…</div>
         <div class="egs-highlight-grid" hidden data-role="grid"></div>

@@ -327,6 +327,34 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
   text-transform: none;
   letter-spacing: 0;
 }
+.egs-heading-with-info {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+.egs-heading-with-info .egs-source-info {
+  margin-top: 0;
+  flex: 0 0 auto;
+}
+.egs-kpi-card,
+.egs-definitions,
+.cost-focus-heading,
+.egs-capacity-header .panel-intro {
+  overflow: visible;
+  position: relative;
+  z-index: 1;
+}
+.egs-kpi-card:hover,
+.egs-kpi-card:focus-within,
+.egs-definitions:hover,
+.egs-definitions:focus-within,
+.cost-chart-block:hover,
+.cost-chart-block:focus-within,
+.egs-capacity:hover,
+.egs-capacity:focus-within {
+  z-index: 5;
+}
 .egs-highlight-source-text {
   display: block;
   font-family: var(--font-body);
@@ -335,6 +363,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
   line-height: 1.4;
   color: var(--text);
   word-break: break-word;
+  text-transform: none;
+  letter-spacing: 0;
 }
 .egs-highlight-value {
   margin: 0 0 0.35rem;

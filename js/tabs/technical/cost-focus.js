@@ -38,11 +38,52 @@
     return '$' + Math.round(v).toLocaleString();
   }
 
+  function formatRop(v) {
+    if (v == null || !Number.isFinite(Number(v))) return null;
+    const n = Number(v);
+    return (n >= 10 ? n.toFixed(1) : n.toFixed(2)) + ' m/hr';
+  }
+
+  function normKey(project, well) {
+    return String(project || '')
+      .toLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim()
+      + '||' +
+      String(well || '')
+        .toLowerCase()
+        .replace(/\s+/g, ' ')
+        .replace(/\s*-\s*/g, '-')
+        .trim();
+  }
+
+  /** Attach CATF Wells-sheet ROP (m/hr) onto cost wells when names match. */
+  function enrichWellsWithRop(costWells, egsWells) {
+    const byKey = new Map();
+    (egsWells || []).forEach((w) => {
+      const rop = w.ropMhr != null ? Number(w.ropMhr) : NaN;
+      if (!Number.isFinite(rop) || rop <= 0) return;
+      const key = normKey(w.projectName, w.wellName);
+      byKey.set(key, {
+        ropMhr: rop,
+        ropRaw: w.ropRaw || '',
+        ropRef: w.ropRef || '',
+      });
+    });
+    costWells.forEach((w) => {
+      const hit = byKey.get(normKey(w.project, w.well));
+      if (!hit) return;
+      w.ropMhr = hit.ropMhr;
+      w.ropRaw = hit.ropRaw;
+      w.ropRef = hit.ropRef;
+    });
+  }
+
   function emptySidebarHtml() {
     return `
       <div class="cost-side-kicker">SELECTED WELL</div>
       <h3 class="cost-side-title">Hover a point</h3>
-      <p class="cost-side-empty">Move over a well to see cost per meter, depth, estimated cost per well, temperature, and horizontal length when reported.</p>`;
+      <p class="cost-side-empty">Move over a well to see cost per meter, depth, estimated cost per well, temperature, horizontal length, and ROP when reported.</p>`;
   }
 
   function wellSidebarHtml(well, idx) {
@@ -58,6 +99,10 @@
     }
     if (well.horiz != null) {
       rows.push({ label: 'Horizontal length', value: `${Math.round(well.horiz).toLocaleString()} m` });
+    }
+    const ropLabel = formatRop(well.ropMhr);
+    if (ropLabel) {
+      rows.push({ label: 'ROP', value: ropLabel });
     }
     const nn = String(idx + 1).padStart(2, '0');
     return `
@@ -81,6 +126,27 @@
       <span class="leg"><svg width="22" height="10"><line x1="0" y1="5" x2="22" y2="5" stroke="${STATUS.trend}" stroke-width="1.5" stroke-dasharray="4 3"/></svg>${trendLabel}</span>`;
   }
 
+  function escapeHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function sourceInfoHtml(source) {
+    const text = String(source || '').trim();
+    if (!text) return '';
+    return `
+      <span class="map-popup-info egs-source-info" tabindex="0" aria-label="Source">
+        <span class="map-popup-info-mark" aria-hidden="true">i</span>
+        <span class="map-popup-info-tip" role="tooltip">
+          <span class="map-popup-info-tip-label">Source</span>
+          <span class="egs-highlight-source-text">${escapeHtml(text)}</span>
+        </span>
+      </span>`;
+  }
+
   async function mount(container) {
     const yearChartId = 'tech-cost-year-chart';
     const depthChartId = 'tech-cost-depth-chart';
@@ -92,7 +158,9 @@
           <div class="cost-chart-block" data-mode="year">
             <div class="cost-focus-header">
               <div class="cost-focus-heading">
-                <h2 class="cost-focus-title">Drilling Cost Trends</h2>
+                <h2 class="cost-focus-title egs-heading-with-info"><span>Drilling Cost Trends</span>${sourceInfoHtml(
+                  'Well KPI / CATF drilling-cost estimates ($2024 per m MD) for geothermal wells completed since 2006 (data/cost-focus-wells.json). ROP on hover joined from CATF EGS Projects Data — Wells sheet when available. Data type: actual / reported / estimated.'
+                )}</h2>
                 <p class="cost-focus-lede">Shows reported geothermal drilling costs per meter of measured depth (MD), which includes both vertical and horizontal drilled sections, for wells completed since 2006, adjusted to 2024 USD. Each point represents an individual well; the dashed line shows the overall trend in the dataset, not a forecast. Hover over a point to view its reported cost and well details.</p>
               </div>
             </div>
@@ -111,7 +179,9 @@
           <div class="cost-chart-block" data-mode="depth">
             <div class="cost-focus-header">
               <div class="cost-focus-heading">
-                <h2 class="cost-focus-title">Drilling Cost by Measured Depth</h2>
+                <h2 class="cost-focus-title egs-heading-with-info"><span>Drilling Cost by Measured Depth</span>${sourceInfoHtml(
+                  'Well KPI / CATF drilling-cost estimates ($2024 per well vs m MD) from data/cost-focus-wells.json. ROP on hover joined from CATF EGS Projects Data — Wells sheet when available. Data type: actual / reported / estimated.'
+                )}</h2>
                 <p class="cost-focus-lede">Shows estimated drilling cost for individual geothermal wells against measured depth (MD). The dashed line represents the average cost at each depth, providing a benchmark to compare wells of similar lengths. Points below the line are less expensive than average; points above it are more expensive. Hover over a point to view the well’s reported cost and details.</p>
               </div>
             </div>
@@ -147,6 +217,16 @@
     body.hidden = false;
 
     const wells = payload.wells;
+    // Optional join: CATF Wells sheet ROP via egs-projects.json
+    try {
+      const egsRes = await fetch('data/egs-projects.json', { cache: 'no-store' });
+      if (egsRes.ok) {
+        const egs = await egsRes.json();
+        enrichWellsWithRop(wells, egs.wells || []);
+      }
+    } catch (err) {
+      /* ROP enrichment is best-effort; cost charts still work without it */
+    }
     const theme = global.ChartTheme || ChartTheme;
 
     function buildTraces(modeName) {

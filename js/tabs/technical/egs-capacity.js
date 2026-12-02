@@ -29,6 +29,27 @@
     return s + " " + unit;
   }
 
+  function escapeHtml(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function sourceInfoHtml(source) {
+    const text = String(source || "").trim();
+    if (!text) return "";
+    return `
+      <span class="map-popup-info egs-source-info" tabindex="0" aria-label="Source">
+        <span class="map-popup-info-mark" aria-hidden="true">i</span>
+        <span class="map-popup-info-tip" role="tooltip">
+          <span class="map-popup-info-tip-label">Source</span>
+          <span class="egs-highlight-source-text">${escapeHtml(text)}</span>
+        </span>
+      </span>`;
+  }
+
   function defaultClass(cls, classes) {
     return classes.indexOf(cls) >= 0 ? cls : "Unspecified / other";
   }
@@ -177,7 +198,9 @@
       <section class="egs-capacity">
         <div class="egs-capacity-header">
           <div class="panel-intro panel-intro-wide" style="margin:0;flex:1;">
-            <h2>EGS operating capacity by period</h2>
+            <h2 class="egs-heading-with-info"><span>EGS operating capacity by period</span>${sourceInfoHtml(
+              "CATF EGS Projects Data — EGS sheet (Power Cap MWe, Heat Cap MWt, Operational Year, Status, Reservoir type) and Wells sheet (Drilling/Recompletion Year by project), 2025. Data type: actual / reported. EGS-specific."
+            )}</h2>
             <p>Each bar is <strong>cumulative operating capacity at the end of a 5-year period</strong> (last 25 years). A project counts if its Operational Year is on or before the period end and it has not yet ended. Stacks are reservoir types from the project sheet. On the <strong>most recent period</strong>, hashed stacks add <strong>planned / in-development</strong> capacity; timing uses project planned-year hints plus well drilling years from the Wells sheet. Hover a period to see only projects <strong>commissioned in that window</strong> (not the full cumulative list). Toggle MWe vs MWt — never mixed on one axis.</p>
           </div>
           <div class="egs-capacity-controls">
@@ -192,7 +215,6 @@
           <div class="egs-cap-legend-note"><span class="egs-cap-swatch is-solid"></span> Operating (cumulative)
             <span class="egs-cap-swatch is-hash"></span> Planned / in development (latest period only)</div>
           <div id="egs-capacity-chart" class="egs-capacity-plot"></div>
-          <p class="source-note">Source: CATF EGS Projects Data — EGS sheet (Power Cap MWe, Heat Cap MWt, Operational Year, Status, Reservoir type) and Wells sheet (Drilling/Recompletion Year by project), 2025. Data type: actual / reported. EGS-specific.</p>
           <aside class="egs-capacity-detail" data-role="detail" aria-live="polite"></aside>
         </div>
       </section>`;

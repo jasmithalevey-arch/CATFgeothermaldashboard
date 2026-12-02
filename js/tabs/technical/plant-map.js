@@ -169,7 +169,7 @@
     container.innerHTML = `
       <div class="panel-intro panel-intro-wide">
         <h2>Plant map · EGS, Superhot rock, Closed-loop</h2>
-        <p>Scroll the stacked schematics. Hover a numbered bubble for the sticky summary. Hover the <strong>(i)</strong> next to a part title for sources, and hover each <strong>Applicable KPI</strong> for how it is measured and why investors care.</p>
+        <p>Geothermal power plants rely on a range of interconnected components to bring heat from underground to the surface and convert it into usable energy. Explore the key components of each system below to understand how they work, what drives their costs and performance, and where opportunities for technological improvement and investment exist.</p>
       </div>
       <div class="status-banner" data-tone="loading">Loading map data…</div>
       <div class="map-layout" hidden>

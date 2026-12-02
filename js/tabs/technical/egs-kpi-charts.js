@@ -47,7 +47,35 @@
     return t.length > 28 ? t.slice(0, 26) + "…" : t;
   }
 
+  function escapeHtml(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function sourceInfoHtml(source) {
+    const text = String(source || "").trim();
+    if (!text) return "";
+    return `
+      <span class="map-popup-info egs-source-info" tabindex="0" aria-label="Source">
+        <span class="map-popup-info-mark" aria-hidden="true">i</span>
+        <span class="map-popup-info-tip" role="tooltip">
+          <span class="map-popup-info-tip-label">Source</span>
+          <span class="egs-highlight-source-text">${escapeHtml(text)}</span>
+        </span>
+      </span>`;
+  }
+
   async function mount(container) {
+    const defSource =
+      "CATF EGS Projects Data (project sheet + Data Field Descriptions), 2025. Data type: actual / reported database fields.";
+    const bhtSource =
+      "CATF EGS Projects Data — MAX BHT (°C), Status, TEMP REF fields, 2025. Data type: actual / reported. EGS-specific.";
+    const mweSource =
+      "CATF EGS Projects Data — Power Cap (MWe), Power Plant Type, 2025. Data type: actual / reported. EGS-specific.";
+
     container.innerHTML = `
       <section class="egs-kpi-section">
         <div class="panel-intro panel-intro-wide">
@@ -56,11 +84,11 @@
         </div>
 
         <section class="egs-definitions">
-          <h3>How we define the numbers</h3>
+          <h3 class="egs-heading-with-info"><span>How we define the numbers</span>${sourceInfoHtml(defSource)}</h3>
           <div class="egs-def-grid">
             <article>
               <h4>Temperature</h4>
-              <p>We report <strong>MAX BHT (°C)</strong> — maximum bottom-hole temperature — as the primary temperature metric for highlights and BHT charts. Resource Temp and Production (wellhead/surface) Temp exist in the workbook as separate fields and are not mixed into the same graphic without an explicit label. Where a project’s source does not say which temperature it reports, that uncertainty stays with the underlying citation in the database.</p>
+              <p>We report maximum bottom-hole temperature (BHT) as the primary temperature metric for highlights and comparison charts, as that data is more consistently available across projects compared to other metrics such as average resource or production temperature.</p>
             </article>
             <article>
               <h4>Capacity</h4>
@@ -71,24 +99,21 @@
               <p><strong>Max Measured Depth (m)</strong> is measured depth (MD) along the wellbore. Horizontals are included in MD when reported. This is not true vertical depth (TVD).</p>
             </article>
           </div>
-          <p class="source-note">Source: CATF EGS Projects Data (project sheet + Data Field Descriptions), 2025. Data type: actual / reported database fields.</p>
         </section>
 
         <div class="status-banner" data-tone="loading">Loading EGS KPI charts…</div>
         <div class="egs-kpi-charts" hidden data-role="charts">
           <div class="egs-kpi-row">
             <article class="egs-kpi-card">
-              <h3>Highest reported bottom-hole temperatures</h3>
+              <h3 class="egs-heading-with-info"><span>Highest reported bottom-hole temperatures</span>${sourceInfoHtml(bhtSource)}</h3>
               <p class="egs-kpi-lede">Ranked MAX BHT (°C) for EGS projects with a reported bottom-hole temperature. Bars are color-coded by project status: operating, planned / in development, or abandoned. Useful for comparing resource heat intensity across projects — not the same as sustained production temperature.</p>
               <div id="egs-kpi-bht-bar" class="egs-kpi-plot egs-kpi-plot-compact"></div>
-              <p class="source-note">Source: CATF EGS Projects Data — MAX BHT (°C), Status, TEMP REF fields, 2025. Data type: actual / reported. EGS-specific.</p>
             </article>
 
             <article class="egs-kpi-card">
-              <h3>Reported electric capacity by power-plant type</h3>
+              <h3 class="egs-heading-with-info"><span>Reported electric capacity by power-plant type</span>${sourceInfoHtml(mweSource)}</h3>
               <p class="egs-kpi-lede">Share of total Power Cap <strong>(MWe only)</strong> by reported power-plant type. Thermal capacity (MWt) is excluded so MWe and MWt are never mixed. Unspecified plant types are labelled rather than dropped.</p>
               <div id="egs-kpi-mwe-pie" class="egs-kpi-plot egs-kpi-plot-compact"></div>
-              <p class="source-note">Source: CATF EGS Projects Data — Power Cap (MWe), Power Plant Type, 2025. Data type: actual / reported. EGS-specific.</p>
             </article>
           </div>
         </div>
@@ -125,6 +150,9 @@
       .sort((a, b) => b.v - a.v)
       .slice(0, 12);
     const bhtOrder = bhtRows.map((r) => r.name).reverse();
+    const bhtMax = bhtRows.reduce((m, r) => Math.max(m, r.v), 0);
+    // Leave headroom so outside value labels (e.g. "500 °C") are not clipped
+    const bhtXMax = Math.ceil((bhtMax * 1.22) / 50) * 50;
     const statusBuckets = ["Operating", "Planned / in development", "Abandoned", "Other / unspecified"];
     const bhtTraces = statusBuckets
       .map((bucket) => {
@@ -138,24 +166,35 @@
           x: rows.map((r) => r.v),
           text: rows.map((r) => r.v + " °C"),
           textposition: "outside",
+          cliponaxis: false,
+          constraintext: "none",
+          textfont: { size: 12 },
           marker: { color: statusBucketColor(bucket, theme), line: { width: 0 } },
           hovertemplate:
             "%{y}<br>%{x:.0f} °C MAX BHT<br>" + bucket + "<extra></extra>",
         };
       })
       .filter(Boolean);
+    const bhtHeight = Math.max(520, bhtRows.length * 48 + 110);
     await theme.plot("egs-kpi-bht-bar", bhtTraces, {
-      margin: { l: 120, r: 36, t: 12, b: 56 },
-      xaxis: { title: { text: "MAX BHT (°C)" }, rangemode: "tozero" },
+      margin: { l: 140, r: 72, t: 16, b: 72 },
+      xaxis: {
+        title: { text: "MAX BHT (°C)" },
+        rangemode: "tozero",
+        range: [0, bhtXMax],
+        automargin: true,
+      },
       yaxis: {
         title: { text: "" },
         automargin: true,
         categoryorder: "array",
         categoryarray: bhtOrder,
+        tickfont: { size: 12 },
       },
-      legend: { orientation: "h", y: -0.2 },
+      legend: { orientation: "h", y: -0.16 },
       barmode: "overlay",
-      height: 400,
+      bargap: 0.42,
+      height: bhtHeight,
     });
 
     // --- Pie: MWe by plant type ---
