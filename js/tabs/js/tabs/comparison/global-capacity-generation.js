@@ -21,6 +21,7 @@ Dashboard.registerTab({
     chartColumn.style.display = 'flex';
     chartColumn.style.flexDirection = 'column';
     chartColumn.style.gap = '0.5rem';
+    chartColumn.style.overflowX = 'auto';
 
     const chartHeading = document.createElement('h2');
     chartHeading.textContent = 'EGS Potential vs. Current Capacity';
@@ -46,8 +47,8 @@ Dashboard.registerTab({
     const chart = document.createElement('div');
     chart.id = 'global-capacity-generation-chart';
     chart.style.width = '100%';
-    chart.style.height = '1200px';
-    chart.style.minWidth = '0';
+    chart.style.height = '1050px';
+    chart.style.minWidth = '1400px';
     chartColumn.append(chartHeading, chartDescription, chart);
 
     const mapColumn = document.createElement('div');
@@ -304,8 +305,8 @@ Dashboard.registerTab({
       },
       {
         name: 'Installed EGS Capacity (GWe)',
-        values: [0.0296, 0, 0, 0, 0, 0, 0, 0, 0, 0.06327],
-        labels: ['0.0296', '0', '0', '0', '0', '0', '0', '0', '0', '0.06327'],
+        values: [0.03, 0, 0.063, 0, 0, 0, 0, 0, 0, 0],
+        labels: ['0.03', '0', '0.063', '0', '0', '0', '0', '0', '0', '0'],
         color: '#c8ebf5',
         description: 'Current installed EGS capacity',
       },
@@ -446,7 +447,7 @@ Dashboard.registerTab({
       y: values,
       text: labels,
       textposition: 'outside',
-      textfont: { color: '#000000', size: 14 },
+      textfont: { color: '#000000', size: 11 },
       marker: { color },
       cliponaxis: false,
       hoverinfo: 'skip',
@@ -597,10 +598,10 @@ Dashboard.registerTab({
       barmode: 'group',
       bargap: 0.2,
       bargroupgap: 0.08,
-      margin: { t: 40, r: 80, b: 210, l: 100 },
+      margin: { t: 40, r: 40, b: 210, l: 100 },
       legend: { orientation: 'h', x: 0, xanchor: 'left', y: -0.1, yanchor: 'top' },
       xaxis: {
-        title: { text: 'Country', standoff: 25 },
+        title: { text: 'Country', standoff: 50 },
         tickangle: -45,
         tickfont: { size: 15 },
         automargin: true,
@@ -610,7 +611,7 @@ Dashboard.registerTab({
         rangemode: 'tozero',
         automargin: true,
       },
-      uniformtext: { mode: 'show', minsize: 14 },
+      uniformtext: { mode: 'show', minsize: 11 },
     }).then(() => {
       addLegendDescriptions();
       chart.on('plotly_afterplot', addLegendDescriptions);
