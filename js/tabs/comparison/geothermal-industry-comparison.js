@@ -1223,25 +1223,13 @@ Dashboard.registerTab({
       function getSeriesColors(isSubset) {
         return kpi.stackedData.map(item => {
           if (item.source === selectedSource) {
-            return isSubset ? theme.colors.sky : theme.colors.cobalt;
+            return isSubset ? theme.colors.cobalt : theme.colors.sky;
           }
-          return isSubset ? theme.colors.gridline : theme.colors.cadet;
+          return isSubset ? theme.colors.cadet : theme.colors.gridline;
         });
       }
 
       return [
-        {
-          type: 'bar',
-          orientation: 'h',
-          name: remainderLabel,
-          x: kpi.stackedData.map(item => item.total - item.subset),
-          y: kpi.stackedData.map(item => item.label),
-          customdata,
-          marker: { color: getSeriesColors(false) },
-          hovertemplate: isFunding
-            ? `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<br>R&D funding: $%{customdata[2]:,.0f}M<br>R&D share: %{customdata[3]:.1f}%<extra></extra>`
-            : `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
-        },
         {
           type: 'bar',
           orientation: 'h',
@@ -1253,6 +1241,18 @@ Dashboard.registerTab({
           hovertemplate: isFunding
             ? `<b>%{y}</b><br>R&D funding: $%{customdata[2]:,.0f}M<br>${totalLabel}: ${totalTemplate}<br>R&D share: %{customdata[3]:.1f}%<extra></extra>`
             : `<b>%{y}</b><br>${subsetLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
+        },
+        {
+          type: 'bar',
+          orientation: 'h',
+          name: remainderLabel,
+          x: kpi.stackedData.map(item => item.total - item.subset),
+          y: kpi.stackedData.map(item => item.label),
+          customdata,
+          marker: { color: getSeriesColors(false) },
+          hovertemplate: isFunding
+            ? `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<br>R&D funding: $%{customdata[2]:,.0f}M<br>R&D share: %{customdata[3]:.1f}%<extra></extra>`
+            : `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
         },
       ];
     }
@@ -1430,9 +1430,16 @@ Dashboard.registerTab({
               showlegend: kpi.chartType === 'stacked' || kpi.chartType === 'learningCurve',
                 ...(kpi.chartType === 'learningCurve'
                   ? { legend: { orientation: 'h', x: 0, y: 1.14, xanchor: 'left', yanchor: 'bottom', font: { size: 9 } } }
-                  : kpi.key === 'funding'
-                    ? { legend: { orientation: 'h', x: 0, y: 1.08, xanchor: 'left', yanchor: 'bottom', traceorder: 'normal', font: { size: 9 } } }
-                  : {}),
+                  : kpi.chartType === 'stacked'
+                    ? {
+                        legend: {
+                          traceorder: 'normal',
+                          ...(kpi.key === 'funding'
+                            ? { orientation: 'h', x: 0, y: 1.08, xanchor: 'left', yanchor: 'bottom', font: { size: 9 } }
+                            : {}),
+                        },
+                      }
+                    : {}),
               barmode: kpi.chartType === 'stacked' ? 'stack' : undefined,
             bargap: kpi.chartType === 'capacity' ? capacityBarGap : undefined,
             annotations: sentimentChart
