@@ -258,8 +258,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
 .power-comparison-charts--solar > [data-kpi="water-consumption"],
 .power-comparison-charts--solar > [data-kpi="sentiment"] { grid-column: span 6; }
 .power-comparison-transmission {
-  width: 80%;
-  height: 28px;
+  width: 100%;
+  height: clamp(44px, 6vw, 56px);
   margin: -.25rem auto .25rem;
   color: var(--muted);
 }
