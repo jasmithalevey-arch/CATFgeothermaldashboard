@@ -8,7 +8,7 @@ Dashboard.registerTab({
   title: 'US Geothermal Project Tracker',
   render(container) {
     container.innerHTML = `
-      <iframe class="map-frame" src="${MAP_URL}" title="Map of US geothermal projects" loading="lazy"></iframe>
+      <iframe class="map-frame" src="${MAP_URL}" title="Map of US Geothermal Projects" loading="lazy"></iframe>
       <p><a href="${MAP_URL}" target="_blank" rel="noopener">Open the map in a new tab</a></p>`;
   }
 });

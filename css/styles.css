@@ -259,7 +259,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
 .power-comparison-charts--solar > [data-kpi="sentiment"] { grid-column: span 6; }
 .power-comparison-transmission {
   width: 80%;
-  height: 48px;
+  height: 28px;
   margin: -.25rem auto .25rem;
   color: var(--muted);
 }
@@ -358,7 +358,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
   font-size: 1.1rem;
   cursor: pointer;
 }
-.power-comparison-source-dialog [data-source-dialog-link] {
+.power-comparison-source-dialog [data-source-dialog-citation] p {
+  margin: 0 0 .65rem;
+}
+.power-comparison-source-dialog [data-source-dialog-citation] p:last-child { margin-bottom: 0; }
+.power-comparison-source-dialog [data-source-dialog-citation] a {
   color: var(--cobalt);
   font-weight: 700;
 }
@@ -380,6 +384,28 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
 }
 .power-comparison-chart { height: 235px; }
 .power-comparison-range-chart { height: 250px; }
+.power-comparison-charts > [data-kpi="water-consumption"],
+.power-comparison-charts > [data-kpi="lifetime"] {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+.power-comparison-charts > [data-kpi="water-consumption"] .power-comparison-chart,
+.power-comparison-charts > [data-kpi="lifetime"] .power-comparison-chart {
+  flex: 1 1 auto;
+}
+.power-comparison-charts > [data-kpi="water-consumption"] .power-comparison-range-chart { height: 320px; }
+.power-comparison-charts > [data-kpi="lifetime"] .power-comparison-chart { height: 340px; }
+.power-comparison-charts > [data-kpi="water-consumption"] .power-comparison-chart-note {
+  margin-top: .2rem;
+}
+.power-comparison-charts > [data-kpi="water-consumption"] .power-comparison-range-details {
+  margin-top: .45rem;
+}
+.power-comparison-charts > [data-kpi="water-consumption"] .power-comparison-range-details summary {
+  padding: .4rem 0;
+  font-size: .7rem;
+}
 .power-comparison-lcoe .power-comparison-range-chart { height: 360px; }
 .power-comparison-capex-chart,
 .power-comparison-payback-chart { height: 320px; }
@@ -468,7 +494,24 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
 .power-comparison-sentiment-chart { height: 400px; }
 .power-comparison-funding-chart { height: 320px; }
 .power-comparison-policy-chart { height: 320px; }
-.power-comparison-learning-curve-chart { height: 360px; }
+.power-comparison-learning-curve-chart { height: 400px; }
+.power-comparison-charts > [data-kpi="capacity"],
+.power-comparison-charts > [data-kpi="lcoe"] {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+.power-comparison-charts > [data-kpi="capacity"] .power-comparison-chart-head,
+.power-comparison-charts > [data-kpi="lcoe"] .power-comparison-chart-head {
+  margin-bottom: .5rem;
+}
+.power-comparison-transmission--placeholder { visibility: hidden; }
+.power-comparison-charts > [data-kpi="capacity"] .power-comparison-capacity-chart,
+.power-comparison-charts > [data-kpi="lcoe"] .power-comparison-range-chart {
+  flex: 1 1 auto;
+  height: 400px;
+}
 .power-comparison-chart-note {
   margin: .5rem 0 0;
   color: var(--muted);
@@ -557,11 +600,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
   .power-comparison-chart-card { padding: 1rem; }
   .power-comparison-chart { height: 300px; }
   .power-comparison-range-chart { height: 280px; }
+  .power-comparison-charts > [data-kpi="water-consumption"] .power-comparison-range-chart { height: 320px; }
+  .power-comparison-charts > [data-kpi="lifetime"] .power-comparison-chart { height: 340px; }
   .power-comparison-capacity-chart { height: 360px; }
   .power-comparison-capex-chart,
   .power-comparison-payback-chart { height: 320px; }
   .power-comparison-lcoe .power-comparison-range-chart { height: 360px; }
-  .power-comparison-learning-curve-chart { height: 380px; }
+  .power-comparison-learning-curve-chart { height: 420px; }
+  .power-comparison-charts > [data-kpi="capacity"] .power-comparison-capacity-chart,
+  .power-comparison-charts > [data-kpi="lcoe"] .power-comparison-range-chart { height: 380px; }
   .power-comparison-section-head > span { max-width: 180px; }
 }
 @media (max-width: 480px) {
