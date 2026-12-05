@@ -631,7 +631,7 @@ Dashboard.registerTab({
         <section class="power-comparison-overview" aria-labelledby="power-comparison-overview-title">
           <p class="power-comparison-eyebrow">Overview</p>
           <h2 id="power-comparison-overview-title">Geothermal Industry Comparison</h2>
-          <p class="power-comparison-intro">This tab provides insight into key KPIs for geothermal power, specifically for EGS unless otherwise indicated. Each KPI is explained further using the (i) feature, and by clicking the relevant data point, you can find the source used to collect the data.</p>
+          <p class="power-comparison-intro">This tab provides insight into key KPIs for geothermal power, specifically for EGS unless otherwise indicated. Each KPI is explained further using the ⓘ feature, and by clicking the relevant data point, you can find the source used to collect the data.</p>
         </section>
 
         <section class="power-comparison-snapshot" aria-labelledby="power-snapshot-title">
