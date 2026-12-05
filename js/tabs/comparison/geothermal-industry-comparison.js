@@ -997,8 +997,7 @@ Dashboard.registerTab({
           ? ['', median || '', '']
           : median ? [lower, median, upper] : (isSingleValue ? [lower, ''] : [lower, upper]);
         const textposition = kpi.key === 'payback'
-          && (range.source === 'Hydroelectric' || range.source === 'Solar')
-          ? ['middle right', 'top center']
+          ? ['bottom right', 'top center']
           : kpi.key === 'water-consumption' && range.label === 'Solar PV'
             ? ['bottom center', 'middle right', 'bottom center']
             : kpi.key === 'lcoe'
@@ -1406,6 +1405,8 @@ Dashboard.registerTab({
                   : kpi.chartType === 'range'
                     ? kpi.key === 'water-consumption'
                       ? { t: 18, r: 18, b: 60, l: 80 }
+                      : kpi.key === 'payback'
+                        ? { t: 28, r: 24, b: 76, l: 88 }
                       : { t: 24, r: 18, b: 68, l: 80 }
                     : kpi.key === 'funding'
                       ? { t: 44, r: 20, b: 72, l: 140 }
