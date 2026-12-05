@@ -8,7 +8,8 @@ Dashboard.registerTab({
     const capacitySourceOrder = ['Geothermal', 'Hydroelectric', 'Natural gas', 'Solar'];
     const capacityBarGap = 0.6;
     const capacityPlotDomain = [0, 0.87];
-    const capacityProjectDomain = [0.2, 0.24];
+    const capacityProjectDomain = [0.16, 0.2];
+    const capacityErrorBarCapHalfWidth = 2;
     const atb2025SourceCitation = {
       source: 'National Laboratory of the Rockies. (2025). Data | electricity | 2025 | ATB | NLR. Nlr.Gov.',
       url: 'https://atb.nlr.gov/electricity/2025/data',
@@ -1048,6 +1049,7 @@ Dashboard.registerTab({
         marker: {
           color: [theme.colors.cobalt, theme.colors.accent],
           line: { color: theme.colors.cobalt, width: 1.5 },
+          opacity: 1,
           size: [0, kpi.key === 'lcoe' ? 16 : 12],
           symbol: ['circle', 'diamond'],
         },
@@ -1144,6 +1146,7 @@ Dashboard.registerTab({
           marker: {
             color: theme.colors.accent,
             line: { color: theme.colors.cobalt, width: 1.5 },
+            opacity: 1,
             size: 12,
             symbol: 'diamond',
           },
@@ -1392,9 +1395,10 @@ Dashboard.registerTab({
           const traces = sentimentChart
             ? sentimentChart.traces
             : createTraces(kpi, points, theme);
+          const capacityChartMargin = { t: 18, r: 18, b: 56, l: 80 };
           const layout = {
             margin: kpi.key === 'capacity' || kpi.key === 'lcoe'
-              ? { t: 18, r: 18, b: 56, l: 80 }
+              ? capacityChartMargin
               : kpi.chartType === 'learningCurve'
                 ? { t: 68, r: 24, b: 68, l: 66 }
                 : kpi.chartType === 'sentiment'
@@ -1421,7 +1425,7 @@ Dashboard.registerTab({
               : kpi.key === 'capacity'
                 ? [{
                     x: 'Geothermal (EGS)',
-                    y: 42.5,
+                    y: 80,
                     xref: 'x',
                     yref: 'y',
                     xanchor: 'center',
@@ -1440,11 +1444,12 @@ Dashboard.registerTab({
                   xref: 'paper',
                   yref: 'y',
                   x0: capacityPlotDomain[0]
-                    + ((capacityPlotDomain[1] - capacityPlotDomain[0]) / points.length)
-                      * (1 - capacityBarGap / 2),
+                    + ((capacityPlotDomain[1] - capacityPlotDomain[0]) / (points.length * 2))
+                    + (capacityErrorBarCapHalfWidth / (element.clientWidth - capacityChartMargin.l - capacityChartMargin.r)),
                   x1: (capacityProjectDomain[0] + capacityProjectDomain[1]) / 2,
                   y0: kpi.capacityProject.value,
                   y1: kpi.capacityProject.value,
+                  layer: 'below',
                   line: { color: theme.colors.cobalt, width: 1.5 },
                 }]
               : undefined,
