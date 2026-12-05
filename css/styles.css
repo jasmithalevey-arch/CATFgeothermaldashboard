@@ -251,7 +251,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
 .power-comparison-charts > [data-kpi="funding"] { grid-column: span 8; }
 .power-comparison-charts > [data-kpi="policy"],
 .power-comparison-charts > [data-kpi="learning-curve"] { grid-column: span 6; }
-.power-comparison-charts > [data-kpi="sentiment"] { grid-column: 1 / -1; }
+.power-comparison-charts > [data-kpi="sentiment"] { grid-column: span 6; }
 .power-comparison-charts--geothermal > [data-kpi="funding"],
 .power-comparison-charts--geothermal > [data-kpi="policy"],
 .power-comparison-charts--geothermal > [data-kpi="sentiment"] { grid-column: span 6; }
