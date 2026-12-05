@@ -479,6 +479,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
   font-size: .8rem;
   line-height: 1.45;
 }
+.power-comparison-charts > [data-kpi="funding"] [data-benchmark-value="funding"] {
+  white-space: pre-line;
+}
 .power-comparison-kpi-detail small {
   display: block;
   margin-bottom: .15rem;

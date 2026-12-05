@@ -409,22 +409,17 @@ Dashboard.registerTab({
       createKpi({
         key: 'funding',
         name: 'Resource & Funding Allocation',
-        chartLabel: '2022 Total Federal Support (Millions $)',
+        chartLabel: 'Federal Support by Technology (FY 2022)',
         chartType: 'stacked',
         egsSpecific: false,
         explanation: '<strong>Why this matters:</strong> Government spending is one of many possible funding measures and offers a comparable, evaluable basis across energy sources.<br><strong>What the chart shows:</strong> Geothermal federal support is lower than natural gas and petroleum, but higher than hydropower. EGS is not reported separately.<br><strong>2026 DOE announcement:</strong> More than <strong>$99 million</strong> was announced for 21 geothermal projects selected for award negotiations, five of which focused on EGS field tests.',
-        dataBySource: {
-          Geothermal: { benchmark: { value: 'Total: $353M · R&D portion: $45M' } },
-          'Natural gas': { benchmark: { value: 'Total: $2,304M · R&D portion: $121M' } },
-          Solar: { benchmark: { value: 'Total: $7,522M · R&D portion: $94M' } },
-          Hydroelectric: { benchmark: { value: 'Total: $41M · R&D portion: $31M' } },
-        },
         stackedData: [
           {
             source: 'Geothermal',
             label: 'Geothermal<br>(General)',
             total: 353,
             subset: 45,
+            rdShare: 12.7,
             sourceCitation: fundingSourceCitation,
           },
           {
@@ -432,6 +427,7 @@ Dashboard.registerTab({
             label: 'Hydropower',
             total: 41,
             subset: 31,
+            rdShare: 75.6,
             sourceCitation: fundingSourceCitation,
           },
           {
@@ -439,6 +435,7 @@ Dashboard.registerTab({
             label: 'Natural Gas &<br>Petroleum Liquids',
             total: 2304,
             subset: 121,
+            rdShare: 5.3,
             sourceCitation: fundingSourceCitation,
           },
           {
@@ -446,13 +443,14 @@ Dashboard.registerTab({
             label: 'Solar',
             total: 7522,
             subset: 94,
+            rdShare: 1.3,
             sourceCitation: fundingSourceCitation,
           },
         ],
         stackedAxisTitle: 'Federal Support (Millions $)',
         stackedUnit: '$M',
-        stackedRemainderLabel: 'Other federal support',
-        stackedSubsetLabel: 'R&D portion',
+        stackedRemainderLabel: 'Non-R&D federal support',
+        stackedSubsetLabel: 'R&D share of federal support',
         stackedTotalLabel: 'Total federal support',
         purpose: 'Total federal support and research & development investment',
         availability: '2022 EIA data',
@@ -765,6 +763,12 @@ Dashboard.registerTab({
     }
 
     function formatBenchmark(kpi, points) {
+      if (kpi.key === 'funding') {
+        const funding = kpi.stackedData.find(item => item.source === selectedSource);
+        if (!funding) return 'No data available.';
+        return `Total federal support: $${funding.total.toLocaleString('en-US')}M\nOf which R&D: $${funding.subset.toLocaleString('en-US')}M (${funding.rdShare.toFixed(1)}%)`;
+      }
+
       if (kpi.sourceIndependent) {
         return kpi.benchmark
           ? `${kpi.benchmark.value}${kpi.benchmark.unit ? ` ${kpi.benchmark.unit}` : ''}`
@@ -1204,11 +1208,17 @@ Dashboard.registerTab({
 
     function createStackedTraces(kpi, theme) {
       const isCurrency = kpi.stackedUnit === '$M';
+      const isFunding = kpi.key === 'funding';
       const subsetLabel = kpi.stackedSubsetLabel || 'R&D investment';
       const remainderLabel = kpi.stackedRemainderLabel || 'Other federal support';
       const totalLabel = kpi.stackedTotalLabel || 'Total federal support';
       const valueTemplate = isCurrency ? '$%{x:,.0f}M' : '%{x:,.0f} bills';
       const totalTemplate = isCurrency ? '$%{customdata[0]:,.0f}M' : '%{customdata[0]:,.0f} bills';
+      const customdata = kpi.stackedData.map(item => (
+        isFunding
+          ? [item.total, item.sourceCitation || null, item.subset, item.rdShare]
+          : [item.total, item.sourceCitation || null]
+      ));
 
       function getSeriesColors(isSubset) {
         return kpi.stackedData.map(item => {
@@ -1226,9 +1236,11 @@ Dashboard.registerTab({
           name: remainderLabel,
           x: kpi.stackedData.map(item => item.total - item.subset),
           y: kpi.stackedData.map(item => item.label),
-          customdata: kpi.stackedData.map(item => [item.total, item.sourceCitation || null]),
+          customdata,
           marker: { color: getSeriesColors(false) },
-          hovertemplate: `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
+          hovertemplate: isFunding
+            ? `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<br>R&D funding: $%{customdata[2]:,.0f}M<br>R&D share: %{customdata[3]:.1f}%<extra></extra>`
+            : `<b>%{y}</b><br>${remainderLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
         },
         {
           type: 'bar',
@@ -1236,9 +1248,11 @@ Dashboard.registerTab({
           name: subsetLabel,
           x: kpi.stackedData.map(item => item.subset),
           y: kpi.stackedData.map(item => item.label),
-          customdata: kpi.stackedData.map(item => [item.total, item.sourceCitation || null]),
+          customdata,
           marker: { color: getSeriesColors(true) },
-          hovertemplate: `<b>%{y}</b><br>${subsetLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
+          hovertemplate: isFunding
+            ? `<b>%{y}</b><br>R&D funding: $%{customdata[2]:,.0f}M<br>${totalLabel}: ${totalTemplate}<br>R&D share: %{customdata[3]:.1f}%<extra></extra>`
+            : `<b>%{y}</b><br>${subsetLabel}: ${valueTemplate}<br>${totalLabel}: ${totalTemplate}<extra></extra>`,
         },
       ];
     }
@@ -1417,7 +1431,7 @@ Dashboard.registerTab({
                 ...(kpi.chartType === 'learningCurve'
                   ? { legend: { orientation: 'h', x: 0, y: 1.14, xanchor: 'left', yanchor: 'bottom', font: { size: 9 } } }
                   : kpi.key === 'funding'
-                    ? { legend: { orientation: 'h', x: 0, y: 1.08, xanchor: 'left', yanchor: 'bottom', font: { size: 9 } } }
+                    ? { legend: { orientation: 'h', x: 0, y: 1.08, xanchor: 'left', yanchor: 'bottom', traceorder: 'normal', font: { size: 9 } } }
                   : {}),
               barmode: kpi.chartType === 'stacked' ? 'stack' : undefined,
             bargap: kpi.chartType === 'capacity' ? capacityBarGap : undefined,
@@ -1438,6 +1452,22 @@ Dashboard.registerTab({
                       color: selectedSource === 'Geothermal' ? '#ffffff' : theme.colors.cobalt,
                     },
                   }]
+                : kpi.key === 'funding'
+                  ? kpi.stackedData.map(item => ({
+                    x: item.total,
+                    y: item.label,
+                    xref: 'x',
+                    yref: 'y',
+                    xanchor: 'left',
+                    yanchor: 'middle',
+                    xshift: 4,
+                    text: `$${item.total.toLocaleString('en-US')}M`,
+                    showarrow: false,
+                    font: {
+                      size: 10,
+                      color: item.source === selectedSource ? theme.colors.cobalt : theme.colors.cadet,
+                    },
+                  }))
                 : undefined,
             shapes: kpi.chartType === 'capacity' && kpi.capacityProject && geothermalCapacityPoint
               ? [{
@@ -1477,6 +1507,9 @@ Dashboard.registerTab({
                 : kpi.chartType === 'stacked'
                       ? {
                           title: { text: kpi.stackedAxisTitle || 'Federal Support ($M)', font: { size: 11 } },
+                          ...(kpi.key === 'funding'
+                            ? { range: [0, Math.max(...kpi.stackedData.map(item => item.total)) * 1.25] }
+                            : {}),
                           tickprefix: kpi.stackedUnit === '$M' ? '$' : undefined,
                           automargin: true,
                         }
