@@ -1,0 +1,1420 @@
+CATF_PROJECT_ID,Project Name,Region,Country,Project Description,Alt Name,Project Group,Field Name,Project Website,Approx Latitude,Approx Longitude,Owner/ Operator/ Developers,Investors,Turbine Supplier,EPC/Suppliers,PROJECT ENTITIES REF (Col. L-O),Primary Purpose,PURPOSE REF,Start of Dev (YEAR),Start Date REF,Operational (Year),End (Year),Why cancelled?,Date Range,DATE REFS,Status,STATUS REF,EGS Wells,Power Plant Type,POWER PLANT REF,Reservoir Rock,Reservoir Rock CLEAN,Chemistry,ROCK/CHEM REF,Resource Type,Reservoir type - CONTEXT NOTES,"Reservoir type (CRN, CRF, HYS, HSA)",Geofluid category,GEOFLUID REF,Stimulation type,STIMULATION REF,Before Depth (Enhanced Hydrothermal only),Max Measured Depth (m),Max Horizontal Distance (m),DEPTH REF,MAX BHT (°C),Resource Temp (°C),Production Temp (°C),Avg Temp gradient,TEMP REF,Prior Flow Rate (L/s) (Enhanced Hydrothermal only),Flow Rate (L/s),FLOW REF,Water Use per MWh,Power Cap (MWe),Power Cap Min-Max (MWe),Actual Power Output,POWER CAP REF,Heat Cap (MWt),Actual Heat Output (MWt),THERMAL REF,Thermal Decline (C/years),Gross Prod (GWh/yr),Offtaker,OFFTAKER REF,PPA (USD/MWh),PPA REF,Capex,Drilling costs (as reported),Drilling Costs est. (2024 MUSD),Drilling Days (by well),Co-production,Max Seismicity (M Magnitude),"Associated seismicity (M Magnitude, yr)",SEISMIC REF,Comments,REFERENCES,Creation Date,Edit Date,Edit Description,
+1,Altheim,Upper Austria,Austria,Successful commercial enhancement added 1 MWe,,,Molasse Basin,,48.25,13.23,"Altheim, Terrawat",,,,"Breede et al., 2015",Commercial,"Breede et al., 2015",1989,"Breede et al., 2015",2001,,,1989-,"MND, 2014",Operating,"Pollack et al., 2021","1/1a: 2306m (1989)
+1b: 3078m (1997)",ORC,"Pernecker, 1999","Cristalline Granitic (Pernecker, 1999)
+Limestone (Breede et al., 2013)",Semimentary (Limestone),"Low TDS, clogging","Pernecker, 1999; Breede et al., 2013","Enhanced HSA (Breede et al., 2015)",,HSA,Fluid,"Kamila et al., 2021","Chemical, Hydraulic","Breede et al., 2013",,2306,,"Jiang et al., 2023",,106,104,38 C/km,"Pernecker, 1999; Breede et al., 2013",18,46-81.7,"Evans et al., 2012; Breede et al., 2015",,1,,1,"MND, 2014",22,14,"Pernecker, 1999; Breede et al., 2015",,,,,,,€17M EUR (1999),€16M EUR (1999) total,30.1,,Power and thermal,,,,"Existing conventional plant was used for ~10 MWth District heat. Engineered to expand flow from 46 L/s (artesian)  to 100 L/s (total) and add 1 MWe
+$0.05/kWht (2007 USD)","(Breede et al., 2013, 2015; Christi et al., 2025; Evans et al., 2012; Jiang et al., 2023; Kamila et al., 2021; J. Lund & Chiasson, 2007; MND, 2014; Pemecker, 1999; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+2,Baca,NM,USA,"Stimulation promising, but  unable to save unproductive hydrothermal",,,,,35.90,-106.50,"Union, Republic Geothermal, PNM","US DOE, Union",,"Maurer Engineering, Vetter Research, PTTS, Terra Tek (Republic Geothermal, 1984)","Entingh, 2000; Republic Geothermal, 1984",Demo,"Republic Geothermal, 1984",1981,"Entingh, 2000",,,,1981-,,Abandoned,"Pollack et al., 2021","W-23: 1737m (1981)
+W-20: 1776m (1981)",,,"Volcanic, Banelier Tuff",Igneous (Volcanic),,"Republic Geothermal, 1984","Enhanced Hydrothermal (Entingh, 2000)
+","Fractured (Entingh, 2000)",HYS,,,"Hydraulic, Chemical","Pollack et al., 2021; Entingh, 2000",2112,1776,,"Morris and Bunyak, 1981",282,232-282,,,"Entingh, 2000",7,6,"Entingh, 2000",,0,,,,0,,,,,,,,,$605K (1983 USD),,,,,,,,Part of Collab project experiements,"(Entingh, 2000; Morris & Bunyak, 1981; Pollack et al., 2021; Republic Geothermal, 1983, 1984)",1/1/2025,4/10/2025,,
+3,BacMan I,Sorsogon,Philippines,Successful acid stimulation,"Bacon-Manito, Mt. Apo",,Bacon-Manito (Bac-Man),,13.05,123.97,PNOC Energy Dev Corp (PNOC-EDC),,"Turboden (Turboden.com, 2025)",,"Relativo-Fajardo et al., 1999",Commercial,"Relativo-Fajardo et al., 1999",1993,"Relativo-Fajardo et al., 1999",,,,1993-,,Operating,"Pollack et al., 2021","10 wells stimulated (Pollack et al, 2021)",Existing,"Relativo-Fajardo et al., 1999",Sandstone,Sedimentary (Sandstone),Silica Deposition,"Alcalá, 2012","Enhanced Hydrothermal (Rosell & Ramos, 1998)",,HYS,"2 phase, liquid-dominated (LDS)","Kamila et al., 2021; Rivera Diaz et al., 2016",Chemical,"Relativo-Fajardo et al., 1999",,,,,280,,,,"Rosell and Ramos, 1998",,,,,11.57 (added),,11.57,"Buñing et al., 1995",,,,,,,,,,,,,,,,,,"Injectivity increased in PN-2RD by 367% (Pollack et al., 2021)","(Alcalá, 2012; Buñing et al., 1995; Kamila et al., 2021; Pollack et al., 2021; Relativo-Fajardo et al., 1999; Rivera Diaz et al., 2016; Rosell & Ramos, 1998; TURBODEN, 2024)",1/1/2025,4/10/2025,,
+4,BacMan II,Sorsogon,Philippines,Successful acid stimulation,"Bacon-Manito, Cawayan",,Bacon-Manito (Bac-Man),,13.05,123.97,PNOC Energy Dev Corp (PNOC-EDC),,"Turboden (Turboden.com, 2025)",,"Relativo-Fajardo et al., 1999",Commercial,"Relativo-Fajardo et al., 1999",1997,"Relativo-Fajardo et al., 1999",,,,1997-,,Operating,"Pollack et al., 2021","2 existing production wells:
+OP-3D: ~3000m
+OP-5DA: ~3000m
+(Alcalá, 2012)
+",Existing,"Relativo-Fajardo et al., 1999",Sandstone,Sedimentary (Sandstone),Silica Deposition,"Alcalá, 2012","Enhanced Hydrothermal (Rosell & Ramos, 1998)",,HYS,"2 phase, liquid-dominated (LDS)","Kamila et al., 2021; Rivera Diaz et al., 2016","Chemical, Mechanical","Relativo-Fajardo et al., 1999",,,,,280,,,,"Rosell and Ramos, 1998",,,,,5.4 (added),,,"Alcalá et al., 2012",,,,,,,,,,,,,,,,,,"104-173% improvement from chemical stimulation (Alcalá, 2012)
+Well OP-3D injectivity improved from 0.68 to 3.01 kg/s*bar;
+Well OP-5DA injectivity improved from 0.899 to 1.4 kg/s*bar (Luo et al., 2023)","(Alcalá, 2012; Flores-Armenta & Alcalá, 2012; Kamila et al., 2021; Luo et al., 2023; Malate et al., 1998; Pollack et al., 2021; Relativo-Fajardo et al., 1999; Rivera Diaz et al., 2016; Rosell & Ramos, 1998; TURBODEN, 2025)",1/1/2025,4/10/2025,,
+5,Bad Urach,"Swabian Alps, Baden-Württemberg",Germany,"Abandoned project, equipment issues, stimulation not sustained",HDR Project Urach,,,,48.50,9.38,Operator: Forschungs­ Kollegium Physik des Erdkörpers (FKPE),"Future Investment Program (FIP), German gov't (Schanz et al., 2003)",,,"Breede et al., 2015",Demo/Pilot,"JRC, 2015; Breede et al., 2015",1977,"JRC, 2015",,2008,"Stimulation not sustained, equipment failure (torn bore rod), fluid loss, financing (JRC, 2015)",1977-2008,"JRC, 2015",Abandoned,"Schanz, et al., 2003","4
+Urach 1: 800m expl (1970)
+Urach 2: 800m expl (1974)
+Urach 3: 4445m (1977 & 1983 & 1992) (Schanz et al., 2003)
+Urach 4: 2793m (2004)
+(JRC, 2015)",,,"Metamorphic, gneiss (JRC, 2015)",Metamorphic (gneiss),"90 g/L salinity (Schanz et al, 2003)","JRC, 2015","HDR; 
+Petrothermal (JRC, 2015)",,CRF,,,Hydraulic,"JRC, 2015",,4444,,,170,,150,36.9 C/km,"JRC, 2015",,"50 (single well), 15-25 (doublet)","Breede et al., 2015",,1 (planned),,,"JRC, 2015",17 (planned),11,"Breede et al., 2015",,,,,,,"€6.5M EUR (2013) from BMU (JRC, 2015)",,,,,1.8,"Microseismic;
+1.8 (Rathnaweera et al., 2020)","Breede et al., 2013","Torn off bore rods at Urach 3. Urach 4 halted due to geology, loss of fluid, financing","(Breede et al., 2013, 2015; Carlo Cariaga, 2022; Helmut Tenzer, 2003, 2003; Pollack et al., 2021; Rathnaweera et al., 2020; Sigfússon & Uihlein, 2015a, 2015b; The Future of Geothermal Energy, 2006; U. Schanz et al., 2003)",1/1/2025,4/10/2025,,
+6,Bad Urach: Phase 2,"Swabian Alps, Baden-Württemberg",Germany,Redrilling of abandoned wells for new thermal use,,,,,48.50,9.38,City of Bad Urach,,,,"Cariaga, 2022",Commercial,"Cariaga, 2022",2021,"Cariaga, 2022",,,,2021-,,In Development,"Cariaga, 2022","Redrilled:
+Urach 3: (2021)
+Urach 4: 700m (2022)",N/A,"Cariaga, 2022","Metamorphic, gneiss",Metamorphic (gneiss),,"JRC, 2015",Enhanced Hydrothermal,,HYS,,,,,,700,,"Cariaga, 2022",,,57,36.9 C/km,"Cariaga, 2022",,8-16.4,"Cariaga et al., 2022",,,,,,1,1,"GEOTIS, 2022",,1.5 GWHt,,,,,,"€1.85-2.15M EUR (2021)  for 2 wells redrilled (Richter, 2021)",2.6,,Direct Heat only,,,,"Permanently sealing wells would have cost €1.5-1.8M (2022EUR), redrilling cost €350K more. (Richter, 2021)","(Carlo Cariaga, 2022, 2022; GEOTIS, 2022b; Richter, 2021, 2021; Sigfússon & Uihlein, 2015b)",1/1/2025,4/10/2025,,
+7,Basel EGS,Basel,Switzerland,Abandoned due to seismicity,Deep Heat Mining (DHM) Project,,,,47.59,7.60,Operator: Geopower Basel,"Federal Office of Energy (OFEN) (MIT, 2006)",,,"Breede et al., 2015; MIT, 2006",Commercial,"Häring et al., 2008",1996,"Breede et al., 2015",,2009,Seismicity,1996-2009,"Liu et al., 2024; Sowi?d?a? et al., 2022; Breede et al., 2015",Abandoned,"Breede et al., 2015",Basel 1: 5009m (2006),N/A; Cogen planned,"Häring et al., 2008","Granite
+Igneous (Breede et al., 2013)",Igneous (Granite),,"Kang et al., 2022","HDR;
+Petrothermal (Breede et al., 2015)",,CRF,,,Hydraulic,"Breede et al., 2015",,5009,,"Häring et al., 2008",190,190,170,"42 C/km (Sowi?d?a? et al., 2022)","Sowi?d?a? et al., 2022; Häring et al., 2008; Alt-Epping et al., 2013",,70-50,"Sowi?d?a? et al., 2022",,0,,0,,0,0,,,,,,,,,,,,,3.4,"3.4 (2006); at least 4 > 3.0;
+195 induced events (Evans et al., 2012)","Häring et al., 2008","AKA Deep Heat Mining Project, abandoned due to induced seismicity;
+Detailed log of M>2.3 seismic events at (Grünthal, 2014)","(Alt-Epping et al., 2013; Baujard, Hehn, et al., 2017; Boyet et al., 2023; Breede et al., 2013, 2015; Evans et al., 2012; Grünthal, 2014; Häring et al., 2008; Kang et al., 2022; Liu et al., 2024; Sowi?d?a? et al., 2022; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+8,Beowave,"Eureka County, NV",USA,Early unsuccessful stimulation test,,,Beowave,,40.55,-116.62,"Chevron, Terra-Gen",US DOE,,"Maurer Engineering, Vetter Research, PTTS, Terra Tek (Republic Geothermal, 1984)","Morris et al., 1984",Research,"Entingh, 2000",1983,"ARENA, 2014",,1983,"Mechanical issues (Entingh, 2000)",1983-1983,"Entingh, 2000",Abandoned,"Entingh, 2000",Rossi 21-19: 2198m (1983),Flash (existing),"Clark et al., 2013",Volcanic,Igneous (Volcanic),Scaling issues,"Entingh, 2000; Portier et al., 2009","Enhanced Hydrothermal (Entingh, 2000)
+","Fractured volcanic (Entingh, 2000)",HYS,Water (HWS),"Kamila et al., 2021; Rivera Diaz et al., 2016","Hydraulic, Chemical","Pollack et al., 2021; Morris et al., 1984",,2198,,"ARENA, 2014",190-215,197,,,"Morris et al., 1984; ARENA, 2014",,,,,,,,,,,,,,,,,,,,,,,,,,"Well Rossi 29-19 injectivity improved from 0.9 to 2.3 kg/s*bar (Luo et al., 2023)","(ARENA, 2014a; C.E. Clark et al., 2013; Christi et al., 2025; C.W. Morris et al., 1984; Entingh, 2000; Kamila et al., 2021; Luo et al., 2023; Pollack et al., 2021; Portier et al., 2009; Republic Geothermal, 1984; Rivera Diaz et al., 2016)",1/1/2025,4/10/2025,,
+9,Berlín,Usulutan,El Salvador,Stimulation of 1 well at existing hydrothermal plant,Berlin,,,,13.53,-88.51,"Shell, LaGeo",,,,"Breede et al., 2013",Commercial,"Majer et al., 2007",2001,"Breede et al., 2013",,,,2001-,,Operating,"Pollack et al., 2021",18 existing (2000-2380m),ORC,"Breede et al., 2015",Volcanic,Igneous (Volcanic),Scaling issues,"Kang et al., 2022","Enhanced Hydrothermal
+NF (Majer et al., 2007);
+Petrothermal (JRC, 2015)",,HYS,"2 phase, liquid-dominated (MH-LDS); 
+HWS (Luo et al., 2023)","Kamila et al., 2021; Rivera Diaz et al., 2016","Hydraulic, Chemical","Pollack et al., 2021",2380,2380,,"Breede et al., 2013",183,183,183,,"Breede et al., 2013",,,,,<2 (added),,,"Jiang et al., 2023",56,,"Breede et al., 2013",,,,,,,,,,,,4.4,4.4 (2003),"Kang et al., 2022","Well TR-10 injectivity improved from 0.88 to (1.21-2.06) kg/s*bar;
+Well TR-7 injectivity improved from 0.549 to 1.561 kg/s*bar (Luo et al., 2023)","(Breede et al., 2013, 2015; Jiang et al., 2023; Kamila et al., 2021; Kang et al., 2022; Kumari & Ranjith, 2019; Luo et al., 2023; Majer et al., 2007; Pollack et al., 2021; Rivera Diaz et al., 2016)",1/1/2025,4/10/2025,,
+10,Birdsville,Queensland,Australia,"Retired HSA, unclear on level of EGS stimulation",,,,,-25.90,139.30,Ergon,,,Enreco Pty. Ltd.,"Richter, 2008, Huddlestone-Holmes, 2014",Research,"Huddlestone-Holmes, 2014",1992,"Richter, 2009",,2018,Replaced with solar instead of renewed,1992-2018,"Richter, 2018",Concluded,"Richter, 2018",Existing: 1280m (1960s),ORC,"Huddlestone-Holmes, 2014",,,,"Barrios et al., 2002","Enhanced HSA (Breede et al., 2015)",,HSA,Water (HWS),"Rivera Diaz et al., 2016",,,1280,1280,,"Huddlestone-Holmes, 2014",,,98,,"Huddlestone-Holmes, 2014",,27,"Breede et al., 2015",,0.08,,,"Breede et al., 2015",,,,,,,,,,,,,,,,,,,"(Richter, 2009b; Rivera Diaz et al., 2016)",1/1/2025,4/10/2025,,
+11,Bouillante,Guadeloupe,France,Seawater stimulation increased flow by 50%,,,,,16.14,-61.77,"Geothermie Bouillante, CFG, BRGM, ORKUSTOFNUN, COFOR",,,,"Breede et al., 2013",Commercial,"Breede et al., 2013",1996,"Breede et al., 2013",,,,1996-,,Operating,"Jiang et al., 2023","Existing BO-4: 2,500m (1977) (Sanjuan et al., 2000)",Double & single flash,"Breede et al., 2013",Volcanic lavas and tuffs,Igneous( Volcanic lavas and tuffs),,"Breede et al., 2013","Enhanced Hydrothermal (Sanjuan et al., 2000)",,HYS,"2 phase, liquid-dominated  (LE-LDS)","Kamila et al., 2021",Thermal,"Pollack et al., 2021",,2504,,"Sanjuan et al., 2000",230,240-260,,,"Breede et al., 2013; Sanjuan et al., 2000",22,39,"Sanjuan et al., 2000",,<2 (added),,1,"Jiang et al., 2023",,,,,,,,,,,,,,,,Microseismic (?2.0M),"Breede et al., 2013","Stimulation increased prod flow rate from 80t/h to 140t/h during testing (Sanjuan et al., 2000)","(Breede et al., 2013; Christian Boissavy et al., 2021; Jiang et al., 2023; Kamila et al., 2021; Pollack et al., 2021; Sanjuan, B et al., 2000)",1/1/2025,4/10/2025,,
+12,Bradys Hot Springs,"Churchill County, NV",USA,"HDR project, with notable land subsidence. Did not create permanent connection.",Bradys EGS,,Bradys,,39.80,-119.01,Ormat,"US DOE (Akerley et al., 2021)",,"UNR, TerraTek, EGI, LBNL, GeothermEx","Akerley et al., 2021","Commercial Demo (JRC, 2015)","DOE, 2023; JRC, 2015",2008,"Ziagos et al., 2013",,,,2008-,,Concluded,"Pollack et al., 2021",Existing 15-12 recompleted: 1765m (2007),Existing 15 MW since 1992,"Akerley et al., 2021","Metamorphic and plutonic
+Rhyolite (Ziagos et al., 2013)","Metamorphic & Igneous (plutonic, rhyolite)",,"Ziagos et al., 2013","IF (Wertich et al., 2018);
+NF (Akerley et al., 2021);
+Enhanced HSA (JRC, 2015)",,HSA,Water (HWS),"Kamila et al., 2021; Rivera Diaz et al., 2016",Hydraulic,"Pollack et al., 2021",,1527,,"Akerley et al., 2021",208,15-12: 204 C at 1524m,175,,"Ziagos et al., 2013",,6,"Norbeck and Latimer, 2023",,,,,,,,,,,,,,,"$6.6M, of which $4.4M from DOE 2013USD (Wertich 2018; Drakos & Akerley, 2017)",,,,,,No detectable events,,"Existing 15MWe plant
+Did not reach commercially viable  flow rates","(Akerley et al., 2021; BLM, 2013; Breede et al., 2013; DOE, 2023; Kamila et al., 2021; J. H. Norbeck & Latimer, 2023; Peter Drakos & John Akerley, 2017; Pollack et al., 2021; Rivera Diaz et al., 2016; Wertich, Tiewsoh, & Tiess, 2018; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+13,Bruchsal,Baden-Württemberg,Germany,"Delayed project, successful stimulation improved flow",,,,https://www.enbw.com/unternehmen/themen/geothermie/,49.13,8.57,"Operator: EnBW, Stadwerke Bruchsal","€2.5M EUR (2015) from EU, €2.7M EUR (2015) from German gov't",,,"Breede et al., 2015; EnBW, 2025",Commercial,"JRC, 2015",1983,"Jiang et al., 2023",2009,,,1983-,"ARENA, 2014",Operating,"Jiang et al., 2023","2
+GB I: 1932m (1983)
+GB2: 2540m (1985)",Kalina,"Breede et al., 2013",Bunter sandstone,Sedimentary (Bunter sandstone),"100 g/L salinity, high CO2","Breede et al., 2013","Enhanced Hydrothermal (EnBW, 2025; JRC, 2015);
+Enhanced HSA (Breede et al., 2015)",,HYS,Brine,"Genter, p.c., 2024",,,,2542,,"JRC, 2015",134,135,123,49-63 C/km,"Breede et al., 2013; GEOTIS, 2022",19,28,"EnBW, 2025",,"0.58 (EnBW, 2025)",,0.55,"Kang et al., 2022",7,7,"Breede et al., 2013; GEOTIS, 2022",,2.3 GWht,,,,,,"€8.1M EUR (2015) (JRC, 2015)",11.4,,"162 mg/L Lithium concentration (Genter (p.c.), 2024); Battery-grade lithium carbonate production from 2012 (Cariaga, 2012)",,No induced seismicity detected,"EnBW, 2025","Wells drilled in 1983-1985, production flow ?15 l/s in 1987, until shuttered in 1990. Reopened in 2002 (Evans et al., 2012)","(Albert Genter, personal communication, April 14, 2024; ARENA, 2014a; Breede et al., 2013, 2015; EnBW, 2025; Evans et al., 2012; GEOTIS, 2022b; Jiang et al., 2023; Kang et al., 2022; Sigfússon & Uihlein, 2015b, 2015a)",1/1/2025,4/10/2025,,
+14,Cape Station,"Beaver County, UT",USA,"Planned 900 MWe project, with 100 MWe planned to come online in 2027",Cape Modern,,Milford Basin,https://capestation.com,38.50,-112.90,Fervo,"Capricorn, Breakthrough Energy Ventures, CalSTRS, Congruent Ventures, CPP Investments, DCVC, Devon Energy, Galvanize Climate Solutions, Liberty Mutual, Mercuria, Sabanci Climate Ventures.  (Fervo Energy, 2024)",Turboden,,"capestation.com, 2025",Commercial,"Fervo Energy, 2025",2023,"Cape Station, 2025","Phase 1: 100 MWe by 2027
+Phase 2: +400 MWe by 2028; Phase 3: +400 MWe by 2030",,,2027-,"Cape Station, 2025",In Development,"Cape Station, 2025",Up to 320 planned,ORC,"Fervo Energy, 2025",Granite,Igneous (Granite),,"Fercho et al., 2025","EGS, Greenfield (Norbeck et al., 2024)",,CRF,Fluid,"Fercho et al., 2025",Hydraulic,"Fercho et al., 2025",,4251,1630,"Akindipe and Witter, 2025",229,220,195,,"Akindipe and Witter, 2025; Norbeck et al., 2024; Fervo Energy, 2024",,93-120,"Norbeck et al., 2024",,8-12 (tested); 100 (planned),8-400,,"Cariaga, 2024; Fervo, 2026",,,,,,"SoCalEd, Clean Power Alliance, 9 CA community choice aggregators, Shell Energy","Fervo Energy, 2024; Clean Power Alliance, 2025; Businesswire, 2022; Richter, 2025; Businesswire, 2024",,,,"$9.4 - 4.8M/well for first 4 horizontal wells (Power Engineering, 2024)",4.8,,,,,,"Phase 3 target price: $80/MWh (2022 USD)
+As of mid-2024: 12 PPAs for 373 MW executed (Fervoenergy.com)
+While many investors are announced, unclear which of Fervo's projects are supported by each individual investor (fervoenergy.com news releases)
+Expected gross power: 9.2MWe/producing well (Fervo Energy, 2026)","(Akindipe & Witter, 2025; Bureau of Land Management (BLM), 2024; Businesswire, 2022, 2025, 2025; Capestation.com, 2024; Clean Power Alliance, 2025; El-Sadi et al., 2024; Emma McConville, 2023; Fercho et al., 2025; Fervo Energy, 2023a, 2024, 2026; Hao, 2024; J. H. Norbeck et al., 2024)",1/1/2025,4/29/2026,,
+15,Chevron New Energies EGS,"Sonoma County, CA",USA,EGS planned project  in Sonoma Geozone,,,,,38.30,-122.50,"Chevron New Energies, Sonoma Clean Power","US DOE, Chevron",,,"Sonoma Clean Power, 2024",Demo/Pilot,"Sonoma Clean Energy, 2024",2024,"Sonoma Clean Power, 2024",,,,2035-,,Proposed,"Sonoma Clean Energy, 2024",,,,,,,,EGS,,,,,,,,,,,,,,,,,,,,?20 (planned),,,"Sonoma Clean Power, 2024",,,,,,,,,,,,,,,,,,$15M out of $60 M total DOE grants,"(Energy.gov, 2024; Hao, 2024; Sonoma Clean Power, 2024)",1/1/2025,4/10/2025,,
+16,Clear Lake,"Lake County, CA",USA,"Proposals and simulations, no apparent continuation",Glass Mountain/Geysers,The Geysers,The Geysers,,39.00,-122.00,Sandia NL,,,,"Jager, 1996",Demo,"Jager, 1996",1996,"Jager, 1996",,,"Political and environmental permission issues (MIT, 2006)",1996-,,Abandoned,"MIT, 2006",,,,Granite,Igneous (Granite),,"MIT, 2006","EGS
+NF (MIT, 2006)",HDR concept,CRF,"2 phase, vapor-dominated (VDS)","Rivera Diaz et al., 2016",,,,"6,000 (planned)",,"MIT, 2006",,,,,,,,,,"2.5, then 50 (planned)",2.5-50,,"Jager, 1996",,,,,,,,,,,"21M planned (2008 USD) (Capuano et al., 2008)",30.7,"143 planned (Capuano et al., 2008)",,,,,"Original plans in 1996 called for a 2.5 MWe demo plant in Clearlake;
+Revisited in 2008 drilling proposals","(Capuano et al., 2008; Jager, 1996; Rivera Diaz et al., 2016; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+17,Cooper Basin/ Habanero Geothermal Project (HGP) II,South Australia,Australia,DoA project proposed as a later commercial phase to Habanero,,,Habanero,,-27.71,140.74,Geodynamics Ltd.,,,,"Goldstein et al., 2010",Commercial,"Goldstein et al., 2010",2011,"Goldstein et al., 2010",,2015,Lack of funding and support,2011-2015,"Richter, 2015",Abandoned,"ARENA, 2016","4 + 2 prospecting wells
+H01: 4421m (2003)
+H02: 4725m (2005)
+H03: 4221m (2008)
+H04: 4024m (2012)
+Jolokia 1: 4911m (2008)
+Savina 1: stuck at ~2640m (2009) (ARENA, 2016)",,,"Granite Igneous (Breede et al., 2013)",Igneous (Granite),,"Breede et al., 2013","NF;
+Petrothermal (JRC, 2015)","Overpressure in fractures (Mattson and Blankenship, 2018)",CRN,,,,,,4911,,"ARENA, 2016",,,,,,,,,,,,,,,,,,,,,,,"Projected: $160-182M AUD. Alternative as a 60 MWth direct heat plant estimated at $135M AUD. (ARENA, 2016)",,20.42,,,,,,O&G area,"(ARENA, 2016; Breede et al., 2013; GEODYNAMICS, 2016; GeoEnergy & Richter, 2015; B. A. Goldstein et al., 2009; Hogarth & Holl, 2017; Lowry, Foris, et al., 2017; Mattson & Blankenship, 2018)",1/1/2025,4/10/2025,,
+18,Cooper Basin/ Habanero Pilot Plant (HPP) I,South Australia,Australia,Costly series of phases testing EGS designs,Habanero EGS,,"Habanero, Jolokia, Savina",,-27.71,140.74,Geodynamics Ltd (70%) + Oringin (30%) via Innamincka Deeps JV,Gov't grants,,,"Hogarth & Holl, 2017; Goldstein et al., 2010",Pilot/Demo,"Goldstein et al., 2010",2000,"Hogarth & Holl, 2017",2013,2015,"Mechanical failures stymied the project (Ziagos et al., 2013); OpEx too high (Wertich, 2018)",2000-2015,"Liu et al., 2024; Hogarth & Holl, 2017",Abandoned,"Richter, 2015","4 + 2 prospecting wells
+H01: 4421m (2003)
+H02: 4725m (2005)
+H03: 4221m (2008)
+H04: 4024m (2012)
+Jolokia 1: 4911m (2008)
+Savina 1: stuck at ~2640m (2009) (ARENA, 2016)","Binary (Hogarth & Holl, 2017)
+Kalina (Goldstein et al., 2010)",,"Granite batholith
+Igneous (Breede et al., 2013)",Igneous (Granite-batholith),,"Kong, 2021","Greenfield (Wertich et al., 2018), 
+HDR concept;
+Petrothermal (JRC, 2015)","Fissures cracks granite; Existing fractures (Riffault et al., 2018)",CRN,Brine; 2 phase loop,"Sowi?d?a? et al., 2022",Hydraulic,"Pollack et al., 2021",,4911,,"ARENA, 2016",278,264,215,,"Sowi?d?a? et al., 2022; Hogarth & Holl, 2017; Richter, 2013; Richter, 2010",,"19 (Habanero 1 closed loop)
+40 (Habanero 4)
+5.5 (H4-H1 circuit avg)
+19 (H4-H1 circuit)
+15-16 (avg)","Richter, 2013",,1,,1,"Liu et al., 2024; Sowi?d?al et al., 2022",,,,,,Town of Innamincka,"Goldstein et al., 2010",,,"145M AUD SPEND (Incl. $32.75 AUD from ARENA)
+$108M 2018 USD, of which $25M is gov't subsidy (Wertich 2018)
+21,000 AUD/kWe (2016AUD)
+150-200M AUD Capex (2010AUD)","H1: 11.4M 2016AUD (2x planned)
+H2: 25.7M 2016AUD
+H3: 25.7M 2016AUD
+J1: 35M 2016AUD
+H4: 50.9M 2016 AUD (ARENA, 2016)",9.6 + 21.5 + 21.5 + 29.3 + 42.6 = 124.5,"H1: 241
+H2: 177
+H3: 174
+J1: 192
+S1: Stuck equipment
+H4: 183",,3.7,"3.7 (2003) (Zang et al., 2014)
+3.0 (Bendall, 2014)",,"Wells drilled close to existing petroleum wells
+Mechanical failures hindered some wells
+Lessons from Fenton Hill, Rosemanowes, Hijiori
+Terminated due to high OpEx, flow problems, H2 embrittlement
+H1 drilling cost 2x planned due to high presure and temp
+H2 planned drilling cost: $10.5M AUD (2010), actual much higher due to stuck drill pipe (Budd, 2013)","(ARENA, 2014a, 2016; Augustine et al., 2006; Bendall et al., 2014; Breede et al., 2013, 2015; Budd, 2013; GeoEnergy & Richter, 2010, 2015; B. A. Goldstein et al., 2009; B. Goldstein & Bendall, 2010; Hogarth & Holl, 2017; Kong et al., 2021; Liu et al., 2024; Pollack et al., 2021; Richter, 2013b; Sowi?d?a? et al., 2022; The Future of Geothermal Energy, 2006; Wertich, Tiewsoh, & Tiess, 2018; Zang et al., 2014; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+19,Corsac Station,"Churchill County, NV",USA,Large proposed commercial EGS,,,,,39.60,-118.90,Fervo,,Turboden,,"fervoenergy.com; Penrod, 2024",Commercial,"NV Energy, 2024",2026 (est),"NV Energy, 2024",Phase 1: 150MW by 2030 (planned),,,2026-,"NV Energy, 2024; Fervo, 2026;",Proposed,"Penrod, 2024",,ORC (planned),,,,,,EGS,CRF (assumption),CRF,,,,,,,,,,,,,,,,,,115 (planned),,,"NV Energy, 2024",,,,,"872.14 (Planned) (NV Energy, 2024)","Ava Community Energy (40 MW in 2026 for 15 years);
+Sierra Pacific Power Co/NV Power","NV Energy, 2024; Ava Community Energy, 2024",107,"NV Energy, 2024",,,,,,,,,"Phase 2 and 3 target price: $75/MWh (2022 USD)
+15-year PPA with Sierra Pacific at $107/MWh (NV Energy, 2024)","(Ava Community Energy, 2024; Emma Penrod, 2024; Hall et al., 2022; NV Energy, 2024)",1/1/2025,4/10/2025,,
+20,Coso (FORGE),"Inyo County, CA",USA,Abandoned effort to stimulate for an add'l 20 MW due to stuck equipment,,Coso,Coso,,36.00,-117.79,"EGS Coso, FORGE - Sandia NL",US DOE,,,"Breede et al., 2013","Research; Commercial (JRC, 2015)","Breede et al., 2013",2002,"Breede et al., 2013",,2012,Stuck equipment,2002-2015,"Pollack et al., 2021",Abandoned,"Pollack et al., 2021","46A-19RD  stimulated
+34A-9?",,,"Diorite, granodiorite, granite (Breede et al., 2013)
+Granite (Kang et al., 2022)
+Igneous (Breede et al., 2013)","Igneous (granite, diorite, granodiorite)",Scaling,"Kamila et al., 2021; Portier et al., 2009","NF (MIT, 2006);
+Petrothermal (JRC, 2015)","Marginal to Hydrothermal (MIT, 2006)
+Enhanced Hydrothermal",HYS,"2 phase, liquid-dominated",,"Hydraulic, Chemical","Pollack et al, 2021",,2580,,"Pollack et al., 2021",327,250-300,300 (est),,"Akindipe et al., 2023; Breede et al., 2015; Pollack et al., 2021; Breede et al., 2013",2.5,50,"Rose et al., 2006",,"20 (planned), 0 delivered",,,"EERE, 2002",,,,,,,,,,"$4,425-$4,802 2023USD/kW Net Cap Cost (Akindipe et al., 2023)",,,,,2.8,2.8,"Kang et al., 2022","EGS  on existing Coso well to expand permiability. Existing plant produces 260 MWe. Stuck equipment caused project abandonment (Pollack et al., 2021)","(Akindipe et al., 2023; Breede et al., 2013, 2015; EERE, 2002; GTO, 2020; Horne et al., 2025; Kamila et al., 2021; Kang et al., 2022; Pollack et al., 2021; Portier et al., 2009; Rose et al., 2006; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+21,CUBO,"Tompkins County, NY",USA,Early stages of possible low-temp district heat EGS,Cornell Earth Source Heat (ESH),,"Utica Formation, Appalachian Basin",https://earthsourceheat.cornell.edu/about/,42.44,-76.45,Cornell University,"US DOE, Cornell University",,"SLB, Capuano Engineering, Precision Drilling, JP Reilly Construction, IADC, Casella Waste Svcs.","Tester et al., 2023","Research (current), Commercial (planned)","Cornell, 2025",2022,"Cornell, 2025",2035 (planned),,,2035-,,In Development,"Cornell, 2025",CUBO: 2984m (2022),Direct Heat,"Cornell, 2025","Metamorphic Pre-Cambrian basement, meta-sediments",Metamorphic (Metasedimentary),Chloride dominant brine,"Fulton et al., 2024","Greenfield, low temp",Crystalline basement w/ low transmissivity,CRF,Brine,"Fulton et al., 2024",Planned: Hydraulic,"Fulton et al., 2024",,2984,,"Fulton et al., 2024",79,>80,,"23 C/km (Beckers et al., 2024)","Tester et al., 2023; Fulton et al., 2024",,,,,0,,,,,,,,,Cornell University (planned),,,,"$14M 2020USD, incl. $8.18M from DoE",,,~30 days + 23 trouble days,Planned Thermal,,No detectable events,"Tester et al., 2023",,"(Beckers et al., 2024; Cornell University, 2021, 2022; Fulton et al., 2024; K. Max Zhang et al., 2015; J. Tester et al., 2023)",1/1/2025,4/10/2025,,
+22,Desert Peak,"Churchill County, NV",USA,Successfully added 1.7 MW,,,Desert Peak,,39.75,-118.95,"Ormat, GeothermEx","US DOE (Benato et al., 2016)","Ormat (Richter, 2013)","Rain for Rent, ThermaSource, SLB, Terra Tek","Chabora and Zemach, 2013; EGS Energy, 2016",Commercial,"DOE, 2023",2010,"Benato et al., 2016",2013,,,2010-,,Operating,,"1
+Existing 27-15 recompleted & stimulated: 1765m (2010)",Binary (existing 12.5 MWe),"Benato et al., 2016; Ziagos et al., 2013","Volcanic, metamorphic, rhyolite",Igneous (Volcanic) & Metamorphic,,"Breede et al., 2013","IF (Wertich et al., 2018)
+and NF (MIT, 2006);
+Enhanced HSA (JRC, 2015);
+Enhanced Hydrothermal (Akerley et al., 2021)",,HYS,Brine,"Akerley et al., 2021","Hydraulic, Chemical","Chabora and Zemach, 2013",,1765,,"Benato et al., 2016",210,210,196 (est),,"Ziagos et al., 2013; Breede et al., 2013",,19,"Akerley et al., 2021",,1.7 (added),,"1.7 (Kang et al., 2022)","Chamora and Zemach, 2013",,,,,,,,,,"$7.6M 2013USD, with $5.5M from DOE (Wertich 2018)","$5.5M 2009USD (Sanyal, 2009)",8.1,,,1.7,"1.7
+94-118 events ? 1.6 during stimulation","Chamora and Zemach, 2013","1) Well 27-15 poorly performing, was EGS stimulated.
+2) Drilling 'Most Likely' $5.5M 2007USD (Sanyal, 2009)","(Akerley et al., 2021; Benato et al., 2016; Breede et al., 2013; DOE, 2023; EGS Energy Ltd., 2016; Ethan Chabora & Ezra Zemach, 2013; Horne et al., 2025; Kamila et al., 2021; Kang et al., 2022; Richter, 2013a; Sanyal, 2009; The Future of Geothermal Energy, 2006; Wertich, Tiewsoh, & Tiess, 2018; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+23,East Mesa,CA,USA,Several early stimulation experiments,,,,,32.78,-115.26,Republic Geothermal,US DOE,,"Maurer Engineering, Vetter Research, PTTS, Terra Tek (Republic Geothermal, 1984)","Republic Geothermal, 1984",Research,"Republic Geothermal, 1984",1980,"Entingh, 2000",,1981,,1980-1981,"Republic Geothermal et al., 1981",Concluded,"Republic Geothermal et al., 1981",58-30: 2227m (1980),,,"Sandstone, siltstone","Sedimentary (Sandstone, siltstone)",,"Entingh, 2000","Enhanced HSA (Republic Geothermal, 1984)",,HSA,,,Hydraulic,"Pollack et al., 2021",2227,2227,,"Republic Geothermal et al., 1982",177,160-175,,,"Entingh, 2000; Republic Geothermal, 1984",11,25,"Replublic Geothermal et al.,  1981",,,,,,,,,,,,,,,,,,,,,,,"Production rate more than doubled (Republic Geothermal, 1984)","(Entingh, 2000; Pollack et al., 2021; Republic Geothermal, 1984; Republic Geothermal et al., 1981)",1/1/2025,4/10/2025,,
+24,Eden Geothermal,"Cornwall, England",UK,Single well coaxial system,,,,https://www.edengeothermal.com,50.37,-4.75,Operator: EGS Energy Ltd,"ERDC (16.2M 2023 GBP), Cornwall Council (1.4M 2023 GBP), Gravis Capital (6.5M 2023 GBP)",,BESTEC,"Breede et al., 2015; Eden Geothermal, 2025",Commercial,"Breede et al., 2015",2010,"Breede et al., 2015",2023,,,2023-,"Abesser et al., 2023",Operating,"Abesser et al., 2023","1
+EG-1: 5277m (2021)",CHP,"Abesser et al., 2023",Granite,Igneous (Granite),,edengeothermal.com,"EGS + Open System;
+Petrothermal (Breede et al., 2015)",,CRN,Hot Water Dominated (HWS),"Cossins-Smith, 2023",Hydraulic,"Pollack et al, 2021",,5277,,"Eden Geothermal, 2025",,180,85,38.6 C/km,"Cossins-Smith, 2023",,55,"Breede et al., 2015",,4,,,"Breede et al., 2015","Phase 1: 1.4 MWt 
+Phase 2: 3.45 MWt",1.4,"Abesser et al., 2023",,,Nearby greenhouses & biomes at Eden,"Abesser et al., 2023",,,"$41M 2018USD total (Wertich et al.,  2018);
+9.9M GDP from ERDF, 1.4M GDP from Cornwall, 5.5M GDP from institutional investors (Abesser et al., 2023)
+","
+24M GBP (unconfirmed)",33.7,"162 (Eden Geothermal, 2025)",,1.7,"1.7, 1.5 (2022)","Eden Geothermal, n.d.","Funding from European Regional Development Fund & Cornwall.
+Some fragmentation may be occuring in 40 deg inclinated well","(Abesser et al., 2023; Breede et al., 2015; Cossins-Smith, 2023; Eden Geothermal, 2019, 2021, 2025; Pollack et al., 2021; Wertich, Tiewsoh, & Tiess, 2018)",1/1/2025,4/10/2025,,
+25,Falkenberg,Bayern,Germany,Shallow fracturing research project,,,,,48.46,12.70,BGR,"German Ministry of Research and Tech (15M 1986 Marks); EC (Tenzer, 2003)",,,"Breede et al., 2015",Research,"Breede et al., 2013",1977,"Breede et al., 2015",,1986,"Water loss, low temp (Kang et al., 2022)","1977-1986 (Kang et al., 2022)
+1978-1983 (MIT, 2006)","Breede et al., 2013; Breede et al., 2015",Concluded,"Breede et al., 2015","8
+HB-4a: 500m
+NB-1: 296m
+NB-2: 302m
+NB-3: 301m
+SB-5: 285m
+SB-6: 285m
+PB-7: 500m
+PB-8: 497m",N/A,,Granite,Igneous (Granite),,"Breede et al., 2013","Petrothermal (Breede et al., 2015)",Regional fault EGS,CRF,,,Hydraulic,"Breede et al., 2015",,500,,"Breede et al., 2013",13.5,13.5,,,"Breede et al., 2013; Kappelmeyer and Jung, 1987",,3.4,"MIT, 2006",,,,,,,,,,,,,,,,,,,,,Microseismic,"Breede et al., 2013","Demo only, not inteded to be operational (Breede et al., 2013)
+60-100% water losses (Pollack et al.., 2021)","(Breede et al., 2013, 2015; Helmut Tenzer, 2003; Kang et al., 2022; Kappelmeyer & Jung, R, 1987; Pollack et al., 2021; Rummel & Kappelmeyer, 1983; Stafford, 2010; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+26,Fenton Hill I,"Los Alamos County, NM",USA,"Pioneering EGS project, generated 3.9 MWt and 60 kWe",,Fenton Hill,Valles caldera,,35.88,-106.67,Los Alamos NL,US DOE,,,"Breede et al., 2015",Research,"MIT, 2006",1974,"MIT, 2006",1977,1980,"Thermal short circuit (Stafford, 2010), 
+Budget cuts",1974-1980,"MIT, 2006",Concluded,"Breede et al., 2015","GT-1: 732m (1972)
+GT-2: 2932m (1974)
+EE-1: 3064m (1975)
+EE-2: 4660m (1980), redrilled as EE-2a
+EE-3:4250m (1981)
+EE-3a:4572m",Binary,"MIT, 2006","Biotite-granodiorite, and metamorphic (Laughlin et al., 1983)
+Crystalline (Breede et al., 2013)",Igneous (Biotite-granodiorite) & Metamorphic,,"Laughlin et al., 1983","Greenfield, HDR concept;
+Petrothermal (Breede et al., 2015)","Crystalline, granitic, metamorphic (MIT, 2006); Natural fracture system (Mattson and Blankenship, 2018);
+Low permiability (MIT,2006)",CRF,Liquid,"MIT, 2006","Hydraulic, Chemical","Kumari and Ranjith, 2019",,2932,,,327,135-140,"192 C, dropped to 85 C",65 C/km,"Sowi?d?a? et al., 2022; MIT, 2006",,7-16,"Sowi?d?a? et al., 2022",,Phase 1: 60 kWe,,60 kWe,"MIT, 2006",3-5,3.9,"MIT, 2006",,,,,,,,"FHI&II Drilling & completion actuals: 31.6M in 1983$;
+Actual well drilling & completion (6 wells): $65.32M 2004 USD (MIT, 2006)
+D&C GT-1: $0.48M 2003 USD
+GT-2: $5.7M (1981 USD), GT-2: $7.15M 2003 USD
+EE-1: $5.9M (1981 USD), D&C: EE-1 $7.03M 2003 USD
+EE-2: $8.5M (1981 USD), EE-2 $10.28M
+EE-3: $11.5M (1981 USD), EE-3 $12.53M
+, EE-3a $8.97M all 2003USD.",0.8 + 12.2 + 12 + 17.6 + 20.4 + 15.3 = 78.3,,,,Microseismic,"Breede et al., 2013","Production temp dropped from 175+ to 85 C.
+EE2a recompletion took 21 days to reach 800 m (1.1 m/hr)","(Breede et al., 2013, 2015; Jung, 2013; Kumari & Ranjith, 2019; Laughlin et al., 1983; Mattson & Blankenship, 2018; Murphy et al., 1982; J. H. Norbeck et al., 2018; Pollack et al., 2021; Sowi?d?a? et al., 2022; Stafford, 2010; The Future of Geothermal Energy, 2006; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+27,Fenton Hill II,"Los Alamos County, NM",USA,"Deeper, hotter phase beset by connectivity challenges",,Fenton Hill,Valles caldera,,35.88,-106.67,Los Alamos NL,"US DOE, IEA",,,"MIT, 2006",Research,"MIT, 2006",1979,"MIT, 2006",1992,1996,,1979-1996,"MIT, 2006, Sowi?d?a? et al., 2022",Abandoned,"MIT, 2006","2
+EE2 deeper
+GT2",,,"Biotite-granodiorite, and metamorphic
+Crystalline (Breede et al., 2013)",Igneous (Biotite-granodiorite) & Metamorphic,,"Laughlin et al., 1983","Greenfield, HDR concept;
+Petrothermal (Breede et al., 2015)","Crystalline, granitic, metamorphic (MIT, 2006)
+Natural fracture system (Mattson and Blankenship, 2018);
+Low permiability (MIT,2006)",CRF,Liquid,"MIT, 2006",Hydraulic,"Breede et al., 2013",,4572,,,327,300,"192 (MIT, 2006)",65 C/km,"MIT, 2006; Sowi?d?a? et al., 2022; Kelkar et al., 2016",,10.6-18.5,"MIT, 2006",,Phase 2: 4 MWe,,,"Sowi?d?a? et al., 2022",3.9-4.7,4,"Kelkar et al., 2016",,,,,,,,,,,,,Microseismic,"Breede et al., 2013","Phase 2) 4.4 cents/kWh break-even, based on 75 MWe for 10 years, 20% drawdown, financed at 17%
+Only 7-12% water losses (Pollack et al., 2021)","(Breede et al., 2013; Jung, 2013; Kelkar et al., 2016; Laughlin et al., 1983; Murphy et al., 1982; J. H. Norbeck et al., 2018; Pollack et al., 2021; Sowi?d?a? et al., 2022, 2022; The Future of Geothermal Energy, 2006; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+28,Fjällbacka,Uddevalla,Sweden,"Early test project, moderate success in flow test",Fjallbacka,,,,58.60,11.30,"University of Technology, Gothenburg, Sweden",,,,"Breede et al., 2015",Research,"MIT, 2006; Breede et al., 2015",1984,"MIT, 2006",,1995,"Severe (>50%) water loss (Kang et al., 2022)",1984-1995,"Breede et al., 2015",Concluded,"Pollack et al., 2021","4
+Fjb 0: 200m (1984)
+Fjb 1: 500 m (1984)
+Fjb 2: 500 m (1984)
+Fjb 3: (1987) (MIT, 2006)",,,Granite,Igneous (Granite),,"Jiang et al., 2023; MIT, 2006","Petrothermal (Breede et al., 2015)",,CRF,,,"Hydraulic, Chemical","MIT, 2006",,700,,"MIT, 2006",16,16,,"17.5 C/km (Eliasson et al., 1988)","Breede et al., 2013; Wallroth et al., 1999",,,,,,,,,,,,,,,,,,,,,,,,Microseismic,"Breede et al., 2013","Demo only, not inteded to be operational
+50% fluid losses","(Breede et al., 2013, 2015; Eliasson et al., 1987; Jiang et al., 2023; Kang et al., 2022; Pollack et al., 2021; Rummel & Kappelmeyer, 1983; Stafford, 2010; The Future of Geothermal Energy, 2006; Wallroth et al., 1999)",1/1/2025,4/10/2025,,
+29,Frome,South Australia,Australia,,,,Frome Basin,,-31.60,139.79,Geothermal Resources Ltd,Havilah Resources; Gov't grants (> $2.4M 2009AUD),,,"Geothermal Resources, 2009","Research; Commercial (Breede et al., 2015)","Huddlestone-Holmes, 2014",2006,"Geothermal Resources, 2009",,,,2006-,,,,8 exploratory wells,,,Granite,Igneous (Granite),,"Geothermal Resources, 2009","Petrothermal (Breede et al., 2015);
+Hot Fractured Rock (Geothermal Resources, 2009)",,CRF,,,Hydraulic,"Breede et al., 2015",,1809,,"Geothermal Resources, 2009",96,,,">40 C/km (Geothermal Resources, 2009)","Geothermal Resources, 2009",,,,,,,,,,,,,,,,,,,,,,,,,,"$2.5M in govt grants (2007 AUD) (Goldstein et al., 2009)","(Breede et al., 2015; Energy News Bulletin, 2007; Geothermal Resources Limited, 2009; B. A. Goldstein et al., 2009; Huddlestone-Holmes, 2014; Long et al., 2010; Richter, 2009a)",1/1/2025,4/10/2025,,
+30,Geelong Geothermal PP,Victoria,Australia,Cancelled project hoping to build up to 140 MWe of commercial production,GCPP,,,,-38.15,144.45,Greenearth Energy,"ARENA and Victoria gov't grants ($32M 2010 AUD)…later withdrawn (Parkinson, 2013)",,,"Goldstein et al., 2010",Demo,"Richter, 2011",2011,"Goldstein and Bendall, 2010",,2013,Funding withdrawn,2011-2013,"Parkinson, 2013",Abandoned,"Parkinson, 2013",N/A,ORC (planned),"Goldstein et al., 2010",,,,,"Enhanced HSA (Richter, 2021)",,HSA,,,,,,"4,000 (planned)",,"Goldstein and Bendall, 2010",,,,,,,,,,12-140 (planned),12-140,0,"Goldstein et al., 2010",,,,,,,,,,,,,,,,,,"$27M+$5M AUD (2017) grants, later rescinded due to insufficient project funding. (Huddlestone-Holmes, 2014)","(GeoEnergy & Richter, 2009b, 2011, 2013; Giles Parkinson, 2017; B. A. Goldstein et al., 2009; B. Goldstein & Bendall, 2010; Huddlestone-Holmes, 2014)",1/1/2025,4/10/2025,,
+31,GeneSys Hannover,Nedersachsen,Germany,One well demo,,,,https://www.genesys-hannover.de/Genesys/DE/Home/genesys_node.html,52.40,9.83,"Op: Federal Institute for Natural Resources and Geosciences (BGR), GEOZENTRUM",Fed Ministries (BMU & BMWi): €15M 2015EUR,,,"Breede et al., 2015; JRC, 2015",Demo,"Breede et al., 2015",2009,"Breede et al., 2013; Liu et al., 2024",,2017,,2005-2017,,Concluded,"Pollack et al., 2021","1
+GT-1: 3901m (2009)",N/A,"Breede et al., 2015",Bunter sandstone,Sedimentary (Bunter sandstone),Scaling issues,"Kang et al., 2022","Petrothermal (Breede et al., 2015)",,CRF,,,Hydraulic,"Breede et al., 2015",,3901,,"Kong et al., 2021",160,169,,,"JRC, 2015; GEOTIS, 2022",,7 (planned),"Breede et al., 2015",,,,,,2 (planned),,"Breede et al., 2015",,,,,,,">€15M+ 2015EUR (JRC, 2015)",,,,,1.8,1.8,"Breede et al., 2013",Was briefly On Hold due to salt deposition,"(Breede et al., 2013, 2015; Genesys Hannover, n.d.; GEOTIS, 2022b; Kang et al., 2022; Kong et al., 2021; Liu et al., 2024; Pollack et al., 2021; Sigfússon & Uihlein, 2015b)",1/1/2025,4/10/2025,,
+32,GeneSys Hortsberg,Nedersachsen,Germany,"R&D demo in abandoned gas well, successful frac but insufficient flow",,,,https://www.genesys-hannover.de/Genesys/DE/Deutsch/deutsch_node.html,52.90,10.40,"Op: Federal Institute for Natural Resources and Geosciences (BGR), GEOZENTRUM",,,,"MIT, 2006",Demo,"Breede et al., 2015",2003,"MIT, 2006",,2007,,2003-2007,"Breede et al., 2015",Concluded,"Breede et al., 2015","1
+Z1: 3800m",N/A,"Breede et al., 2015","Bunter sandstone (MIT, 2006)",Sedimentary (Bunter sandstone),,"MIT, 2006","Enhanced HSA (Evans et al., 2012);
+Petrothermal (Breede et al., 2015)","Tight sedimentary rock (Jung et al., 2005)",HSA,,,Hydraulic,"MIT, 2006",,3800,,"Breede et al., 2013",158,150,115,,"Breede et al., 2013; Jung et al., 2005",,"4 (Breede et al., 2015)
+10-20 (JRC, 2015)","Breede et al., 2015",,0,,,,1 - 1.4,,"Breede et al., 2015",,,,,,,,,,,,,"7 microseismic events (2003/2004);
+No felt seismicity (Evans et al., 2012)","Evans et al., 2012",Borehole originally drilled for gas E&P,"(Breede et al., 2013, 2015; Evans et al., 2012; GEOTIS, 2022b; Jung et al., 2005; Sigfússon & Uihlein, 2015b; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+33,Geysers/Unocal,CA,USA,Unsuccessful explosive stimulation effort,,The Geysers,The Geysers,,38.79,-122.76,"Unocal/Chevron, Physics International Company, Los Alamos NL",,,,"Entingh, 2000",Research,"Entingh, 2000",1981,"Entingh, 2000",,,,1981-,,Abandoned,"Pollack et al., 2021","1
+FL-30: 2691m (1980) (Mumma, 1982)",,,,,,,"Enhanced Hydrothermal (DOE, 2023)",,HYS,"2 phase, vapor-dominated (VDS)","Entingh, 2000; Rivera Diaz et al., 2016",Explosive,"Pollack et al., 2021",,2691,,"Mumma, 1982",260,,,,"Entingh, 2000",,,,,,,,,,,,,,,,,,,,,,,2.1,~2.1M (1981),"Mumma, 1982","Explosive treatment resulted in 37+BT34% reduction in permiability and steam flow rate (Mumma, 1982)","(Douglas M Mumma, 1982, 1982; Entingh, 2000; Pollack et al., 2021; Rivera Diaz et al., 2016)",1/1/2025,4/10/2025,,
+34,Gonghe EGS,NE Qinghai-Tibet,China,Successful testing of ~2 MWe of power to grid,,,Gonghe,,36.30,100.60,China Geological Survey,,,,"Yin et al., 2024",Demo,"Zhang et al., 2022",2011,"Jiang et al., 2023",2021,,,2011,"Zhang et al., 2024",In Development,"Yin et al., 2024","6
+GH-1, GH-2, GH-3, GH-3A, GH-4, GH-5",ORC (2: 340 kW & 1200 kW),"Zhang et al., 2022",Granite,Igneous (Granite),,"Jiang et al., 2023","HDR concept (Zhang et al., 2024)","shear action of natural fractures (Zhang et al., 2024)",CRN,,,Chemical,"Liu et al., 2024",,4000,,"Yin et al., 2024",236,150-236,125.7,40.5-65.2 C/km,"Jiang et al., 2023; Zhang et al., 2022",,6.25,"Zhang et al., 2022",,1.5,,,"Zhang et al., 2022",,,,,,,,,,,,,,,3.2,"3.2 (July 2021), 
+Multiple ? 2.0 (2021)
+228 events ? 0.72 (2021);
+59 felt events (>1.5M) between 2019-2024 (Zhang et al., 2024)","Yin et al., 2024","Grid connection in 2021/2022, testing up to 1.2 MW. (Zhang et al., 2024)","(Jiang et al., 2023; Kong et al., 2021; Liu et al., 2024; Wei et al., 2023; Yin et al., 2024; Zhang et al., 2022, 2024)",1/1/2025,4/10/2025,,
+35,Göttingen,Nedersachsen,Germany,Proposed EGS to replace nat gas CHP for existing district heating & cooling system,,,,,51.54,9.94,Göttingen University,,,,"Romanov &Leiss, 2021",Demo,"MEET, 2020",2020,"Romanov &Leiss, 2021",,,,2020-,,Proposed,"MEET, 2020",2 planned,N/A,,"Metasedimentary, metavolcanic",Metamorphic (Metasedimentary) & Igneous,,"Romanov & Leiss, 2021",Greenfield,,CRF,Brine,"MEET, 2020",Hydraulic (planned),"Romanov & Leiss, 2021",,"5,000 (planned)",,,,,125-140 (planned),,"MEET, 2020",,30-40 (planned),"MEET, 2020",,0,,,"MEET, 2020",7-11 (planned),,"MEET, 2020",,,Göttingen University Campus,"MEET, 2020",,,,,,,Thermal output only (planned),,,,"Estimated break-even at: 11 MWt, 40l/s, 140 C. 
+With 50% subsidy, est. at: 7.2 MWt, 30L/s, 135 C.
+Projected LCOH range: €80-525 EUR/MWht","(Hérisson, 2021; MEET-H2020, 2019; Romanov & Leiss, 2021)",1/1/2025,4/10/2025,,
+36,Groß Scho?nebeck,Brandenburg,Germany,"Research project challenged by scaling, corrosion, and obstruction, short-lived 1 MWe output.",,,North German Basin,https://www.gfz.de/sektion/geoenergie/infrastruktur/geothermie-forschungsplattform-gross-schoenebeck/,52.80,14.00,"Op: GFZ; 
+Schmidt & Clemens",,,,"Breede et al., 2015",Research,"Breede et al., 2015",2000,"Breede et al., 2015",,,,2000-,,Concluded,"Interreg EU, 2024","1 Former O&G well, 1 new
+3/90: 4,309m (2006)
+4/05: 4,400m (2007)",ORC,"Breede et al., 2015","Volcanic and sedimentary Rotliegend sandstone
+Sandstone (Kang et al., 2022)
+Igneous & Sedimentary (Breede et al., 2013)",Igneous (Volcanic) & Sedimentary (Rotliegend sandstone),"Scaling issues
+265 g/l salt content (Breede et al., 2015)",,"Enhanced HSA (Evans et al., 2012);
+Petrothermal (JRC, 2015, Breede et al., 2015)","Volcanic basement, conglomerate (Christi et al., 2025);
+Fracture-dominated Sedimentary system (Mattson and Blankenship, 2018)",HSA,Hot Water Dominated (HWS),"Sowi?d?a? et al., 2022; Luo et al., 2023","Hydraulic, Chemical, Thermal","Breede et al., 2015",,4404,,"Blöcher et al., 2016",149,143,,,"Christi et al., 2025",,6-19,"Henninges et al., 2016",,1,,,"Breede et al., 2015",,,,,,,,,,,"Well 4/05: ~€13M EUR (2005EUR) (Huenges, p.c., 2024)",21.5,,,,"1.8;
+No felt seismicity (Evans et al., 2012)","Kang et al., 2022","While power plant is no longer operating, there is apparent ongoing research on geochemical and microbial processes. (Regenspurg et al., 2024)
+Well 4/05 injectivity improved from 0.067 to 0.408 kg/s*bar (Luo et al., 2023)","(Blöcher et al., 2016; Breede et al., 2013, 2015; Christi et al., 2025; Ernst Huenges, personal communication, June 19, 2024; Evans et al., 2012; Henninges et al., 2015; Interreg, 2024; Kang et al., 2022; Luo et al., 2023; Mattson & Blankenship, 2018; Patel, 2023; Sowi?d?a? et al., 2022)",1/1/2025,4/10/2025,,
+37,Haute Sorne,Jura,Switzerland,"Commercial EGS under construction, with planned horizontal well segments",,,Molasse Basin,https://www.geo-energie-jura.ch,47.33,7.22,Geo-Energie Jura (operator),"Geo-Energie Suisse, EBL, EWB, EWZ, City of Zurich",,,"GeoEnergie Jura, 2025",Pilot Demo--> commercial power,"Geo-Energie Jura, 2025",2022,"Richter, 2022",2030 (planned),,,2030-,,In Development,"Geo-Energie Suisse, 2025","2 planned:
+GVL-1: 4041m (2024)",,,Granite,Igneous (Granite),,"Khodayar and Björnsson, 2024",Petrothermal,Crystalline basement,CRF,,,Hydraulic (planned),"DESTRESS, 2017",,4042,,"Castilla et al., 2024",135,160-180 (planned),150 (planned),31.5 C/km,"DESTRESS, 2017; Cariaga, 2024; Geo-Energie Suisse, 2025",,75 (planned),"DESTRESS, 2017",,? 5 (planned),,,"Renewable Energy Magazine, 2022",,,,,,,,,,"Projected: 100M CHF (2023)
+90M 2020CHF from Gov't (GeoEnergie Suisse, 2025)",,,"68 (Castilla et al., 2024)",,,No felt seismicity,,"No reported seismicity to date (3/2025)
+Drilling ~ 90 days, 68 to bottom (Geo-Energie Suisse, 2024)
+Geo SUISSE performing testing at FORGE","(Cariaga, 2024a; Castilla et al., 2024; DESTRESS, 2017a; Geo-Energie Jura, n.d., 2024; Geo-Energie Suisse, 2023, 2025; GeoEnergy & Cariaga, 2024b; Khodayar & Björnsson, 2024; Renewable Energy Magazine, 2022)",1/1/2025,5/1/2026,,
+38,Hellisheiði,Hengill,Iceland,Multiple stimulation phases improved injectivity,Hellisheidi,,Hellisheiði/Hengill,https://www.on.is/virkjanasvaedi,64.04,-21.40,Reykjavík Energy (Orkuveitan),,,,"Bjornsson, 2004",Commercial,,2003,"Bjornsson, 2004",,,,2003-,,Operating,,"Stimulated 2:
+HE-8: 2808m (2003)
+HE-21: 2100m (2006)",Existing,,Basaltic lava,Igneous (basalt),,"Bjornsson, 2004","Enhanced Hydrothermal (Franzson et al., 2005)",,HYS,"2 phase, liquid-dominated (HH-LDS) (Kamila et al., 2021)
+","Rivera Diaz et al., 2016",Thermal,"Pollack et al., 2021",2808,2808,,"Bjornsson, 2004",300,250-260,,,"Bjornsson, 2004, Luo et al., 2023",HE21: 0,,,,,,,,,,,,,,,,,,,,"47 (Bjornsson, 2004)",,2.4,22 quakes (July-Nov 2003) of which 1 was ~2.4 and rest < 2.0M,"Bjornsson, 2004","Hydrothermal drilling of HE-8 took 47 days.
+Injectivity improved from 1-2 to 6/7 kg/s/bar (Bjornsson, 2004)","(Grimur Bjornsson, 2004; Kamila et al., 2021; Luo et al., 2023; Pollack et al., 2021; Rivera Diaz et al., 2016)",1/1/2025,4/10/2025,,
+39,Higashi-Hachimantai,Iwate,Japan,"Early, shallow fracture testing project",Tohoku University ?-project,,Higashi-Hachimantai,,40.00,141.00,Tohoku University,"Japan Ministry of Education, Science & Culture (MESC)",N/A,"Halliburton pump (Niitsuma, 1989)","Niitsuma, 1989",Research,"Stafford, 2010",1983,"Stafford, 2010",1989,,,1983-1989,,Concluded,"Abe, 1989",6,N/A,,"Granite, Sedimentary (Niitsuma, 1989)",Igneous (Granite) & Sedimentary,,"Niitsuma, 1989",HDR concept,"no significant natural fractures (Niitsuma, 1989)",CRF,Fluid,"Niitsuma, 1989",Hydraulic,"Niitsuma, 1989",,500,,"Niitsuma, 1989",60,60,34,,"Niitsuma, 1989; Niitsuma, 1985",,25,"Niitsuma, 1989",,,,,,,,,,,,,,,"$2.8M 1989USD (Niitsuma, 1989)",,,,,,,,"$2.8M budget (1989 USD) (Niitsuma, 1989)","(International Workshop on Hot Dry Rock. Creation and Evaluation of Geothermal Reservoirs, 1988, pp. 91–107; Niitsuma, 1989; Stafford, 2010)",1/1/2025,4/10/2025,,
+40,Hijiori,Yamagata,Japan,Shallow and deep reservoirs; 3 production wells improved modest 50 kW output,Hijiori HDR,,Hijiori caldera,,38.61,140.16,New Energy and Industrial Technology Development Organization (NEDO),New Energy and Industrial Technology Development Organization (NEDO),,,"MIT, 2006; Sowi?d?a? et al., 2022","Demo; Commercial (JRC, 2015)","Breede et al., 2013",1985,"Sasaki, 1998",2003,2003,"Failure to create reservoir (Ziagos et al., 2013)
+Loss of fluid (Sowi?d?a? et al., 2022)",1985-2003,"Sasaki, 1998",Abandoned,"Pollack et al., 2021","4
+HDR-1:  2205m (1989)
+HDR-2: 1909m (1990)
+HDR-3: 1907m (1991)
+SKG-2: 1802m (1989)",Binary,"MIT, 2006","Cretaceous granodiorite, edge of volcanic caldera (Sasaki, 1998)","Igneous (Cretaceous granodiorite, volcanic)",Scaling issues,"MIT, 2006","NF;
+Petrothermal (JRC, 2015)","not pure HDR, some large natural  joints (Kaieda, 2021)",CRN,2 phase,"MIT, 2006",Hydraulic,"MIT, 2006",,2303,,"MIT, 2006",253,270,"HDR-2: 163 C
+HDR-3: 172 C",,"Kaieda, 2021; MIT, 2006; Sasaki, 1998",,"8  (Horne, p.c., 2024)
+8.7 (MIT, 2006)
+17 (Sasaki, 1998)
+13.9 (Sowi?d?a? et al., 2022)",,,"1 (Sowi?d?a? et al., 2022)
+0.13 (Breede et al., 2015)",0.13-1,"130 kWe (MIT, 2006)",,8,8,"MIT, 2006; Sowi?d?a? et al., 2022",,,,,,,,,,,,,Microseismicity,"Breede et al., 2013","Anhydrite scaling, 30-55%  loss of circulation fluids led to termination (Pollack et al., 2021)","(Breede et al., 2013, 2015; Kaieda, 2021; Pollack et al., 2021; Sasaki, 1998; Sowi?d?a? et al., 2022; Stafford, 2010; The Future of Geothermal Energy, 2006; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+41,Hunter Valley,New South Wales,Australia,"Abandoned project, only investigatory well drilled",,,,,-32.40,151.20,"Pacific Power, ANU, Geodynamics","ARENA, NSW grants",,,"MIT, 2006; Richter, 2013",Research,"JRC, 2015",1999,"MIT, 2006",,2015,"Lack of funding and support (Kang et al., 2022)",1999-2015,"Kang et al., 2022",Abandoned,"Kang et al., 2022",PPHR1: 1946m,,,"Granite (Stafford, 2010)",Igneous (Granite),,"Stafford, 2010","Petrothermal (JRC, 2015)",,CRF,,,,,,1946,,"MIT, 2006",,250,200-220 (planned),"55 C/km (Huddlestone-Holmes, 2014)","Sowi?d?a? et al., 2022",,75 (planned),"Kitsou et al., 2000",,,,,,,,,,,,,,,,,,,,,,,"Abandoned due to insufficient funding and public support
+17M 2008AUD offered, much returned (Huddlestone-Holmes, 2014)
+","(Breede et al., 2015; Huddlestone-Holmes, 2014; Kang et al., 2022; Kitsou et al., 2000; Richter, 2013b; Sigfússon & Uihlein, 2015b; Sowi?d?a? et al., 2022; Stafford, 2010; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+42,Illkirch-Graffenstaden,Strasbourg,France,"Planned commercial EGS, on hold due to Basel seismicity.",,,,,48.51,7.73,Électricité de Strasbourg (ES),,,,"Boissavy et al., 2021",Commercial,"Maurer et al., 2021",2013,"Boissavy et al., 2021",,,On hold since 2016 due to other project's 3.9M seismicity in area,2013,,In Development,"Glaas et al., 2021","2
+GIL-1: 3800m (2019)",CHP (planned),"Maurer et al., 2021",Granite,Igneous (Granite),,"Maurer et al., 2021",,,CRF,,,,,,3800,,"Glaas et al., 2021",,target: 150,150 (planned),,"Boissavy et al., 2021",,70 (planned),"Boissavy et al., 2021",,3,,,"Boissavy et al., 2021",25,,"Boissavy et al., 2021",,,,,,,,,,,,,,,,"(Christian Boissavy et al., 2021; Glaas et al., 2021; Maurer et al., 2021)",1/1/2025,4/10/2025,,
+43,Innamincka Shallows,South Australia,Australia,Abandoned JV seeking to complement deeper Habanero JV,Shallows HSA,,Eromanga Basin/Innamincka,,-27.94,140.55,Innamincka Shallows JV (Geodynamics & Origin); Operator: Origin,"The Sentient Group, Sunsuper Pty Ltd, Tata Power Ltd",,,"Goldstein et al., 2010",,,2010,"Goldstein et al., 2010",,2014,Origin withdrew in 2013 due to poor permiability,2010-2014,"ARENA, 2016",Abandoned,"Richter, 2013","Exploratory: 
+Celsius 1: 2,418 m (2011)
+Celsius 2: ~2,200 m",,,Hutton sandstone,Sedimentary (Hutton sandstone),,"Richter, 2011","Enhanced HSA (Richter, 2011)",,HSA,,,,,,2418,,"ARENA, 2016",145,,,,"McLaughlin, 2011",,,,,,,,,,,,,,,,,,,,,,,,,,,"(ARENA, 2016; B. Goldstein & Bendall, 2010; Howard McLaughlin, 2011; Richter, 2011, 2013c)",1/1/2025,4/10/2025,,
+44,Insheim,Rheinland-Pfal,Germany,Test of side-leg injection well,,Upper Rhine Graben,,,49.15,8.15,"Operator: Natürlich Insheim (VER);
+Owner: Vulcan Energy Resources",,,,"Breede et al., 2015; Vulcan Energy, 2021",Commercial,"Liu et al., 2024",2007,"Breede et al., 2015",2012,,,2007-,"Breede et al., 2013",Operating,"Pollack et al., 2021","2+
+GTI1: 3654m (2008)
+GTI1b: 3848m (2009)
+GTI2: 3858m (2010)",ORC,"Breede et al., 2013","Keuper, perm, bunter sandstone, granite
+Granite (Kang et al., 2022); Maurer, 2021
+Igneous & Sedimentary (Breede et al., 2013)",Igneous (Granite) & Sedimentary (Bunter sandstone),,"Maurer, 2021","Enhanced/EGS (BESTEC, 2018);
+Enhanced HSA (JRC, 2015; Breede et al., 2015);
+Greenfield (Wertich et al., 2018)","Characteristics of EGS, hydrothermal, and HSA (JRC, 2015)",HSA,Brine,"Genter, p.c., 2024",Hydraulic,"Pollack et al., 2021",,3858,,"Baujard et al., 2017",165,165,160,,"Breede et al., 2013",,50-85,"BESTEC, 2018; Jiang et al., 2023; ARENA, 2014",,4.8,,4.8,"Breede et al., 2013",6-10,8,"Breede et al., 2013",,,,,FiT: €250/MWh,,,,,,"168 mg/L Lithium concentration in brine (Genter, p.c., 2024",2.4,2.0 - 2.4 (2010),"Kang et al., 2022; Breede et al., 2013",,"(ARENA, 2014a; Baujard, Hehn, et al., 2017; BESTEC GmbH, 2018a; Breede et al., 2013, 2015; Cariaga, 2024b; Jiang et al., 2023; Kang et al., 2022; Liu et al., 2024; Maurer et al., 2021; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+45,Kit Station,NV,USA,"Proposed ?100 MW project in NV, potentially Fervo's 4th project",,,,,,,Fervo Energy,,,,"Hall et al., 2022",Commercial,,2027 (planned),"Hall et al., 2022",,,,2027-,,Proposed,"Hall et al., 2022",,,,,,,,EGS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Phase 1-3 target price: $80/MWh (2022 USD) (Hall et al., 2022)","(Hall et al., 2022)",1/1/2025,4/10/2025,,
+46,Klaip?da,Klaip?da,Lithuania,"Enhanced HAS for district heating, modest improvement in injectivity","KGDP, Klaipeda",,,,55.67,21.22,JSC Geoterma,"EU (Horizon 2020 programme); World Bank ($5.9M), Denmark gov't ($3M), Lithuania gov't ($3.6M), Global Envir. Facility Trust ($6.9M), in 1998USD.",,,"Petrauskas et al., 2018",Commercial,"Petrauskas et al., 2018",2014,"Petrauskas et al., 2018",,2017,"Company declared bankrupcy (Guinot and Marnat, 2021)",2014-2017,"Guinot and Marnat, 2021",Concluded,"Petrauskas et al., 2018",1I stimulated,N/A,,Lower Devonian sandstone,Sedimentary (Lower Devonian sandstone),"Gypsum Scaling issues, TDS: 108 g/l","Petrauskas et al., 2018; DESTRESS, 2017","Enhanced HSA (Petrauskas et al., 2018)",,HSA,Brine,"Petrauskas et al., 2018","Jetting, Chemical","Pollack et al., 2021",,1116,,"Guinot and Marnat, 2021",,40,38,,"Petrauskas et al., 2018",,,,,0,,0,"Petrauskas et al., 2018",,,,,"328.5 MWht/month added (Petrauskas et al., 2018)",Klaipeda Municipal Buildings,"Petrauskas et al., 2018",,,"$19.5M 1998USD (Guinot and Marnat, 2021)",,,,"Thermal output only (41 MWt) (Guinot and Marnat, 2021)",,,,"39.2% increase in injectivity after 2 years of operation (Petrauskas et al., 2018);
+Closed due to bankrupcy in 2017, proposal to reopen in 2021 (Guinot and Marnat, 2021)","(DESTRESS, 2017b; Guinot & Marnat, 2021; Petrauskas et al., 2018; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+47,Krafla,Mývatn,Iceland,Successful thermal stimulation of hydrothermal well,,,Krafla caldera,https://www.landsvirkjun.com/powerstations/krafla,65.70,-16.77,Landsvirkjun,,,,"Eggertsson et al., 2020",Commercial,,"1980, 2015","Eggertsson et al., 2020",,,,1980-,,Operating,,"Stimulated KJ-14: 2100m (1980) (Axelsson et al., 2006)",Existing,,Basaltic lava,Igneous (basalt),,"Eggertsson et al., 2020","Enhanced Hydrothermal (Eggertsson et al., 2020)",,HYS,"2 phase, liquid-dominated (HH-LDS)","Kamila et al., 2021",Thermal,"Pollack et al., 2021",,,,,320,350,,,"Eggertsson et al., 2020",,,,,,,,,,,,,,,,,,,,,,,,No apparent related seismicity,"Axelsson et al., 2006","Hydrothermal plant in operation since ~1977 (Axelsson et al., 2006)
+","(Axelsson et al., 2006; Eggertsson et al., 2020; Kamila et al., 2021; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+48,Landau,Upper Rhine Graben,Germany,"Abandoned EGS stimulation of injector, contaminated groundwater",,,,,49.19,8.12,"Operator: BESTEC, Geox",,"Ormat (Baumgärtner et al., 2013)",,"Breede et al., 2015",Commercial,"Liu et al., 2024",2003,"EGS Energy, 2016, Liu et al., 2024; Breede et al., 2013",2007,2014,"Ground water contamination (Breede et al., 2015)",2003-2014,"ARENA, 2014",Abandoned,"Breede et al., 2015","2
+GT La1: 3170m (2006)
+GT La2: 3300m (2007)",ORC,"Liu et al., 2024","Granite, carbonates, and sandstone
+Granite (Maurer, 2021)
+Metamorphic (Breede et al., 2013)
+Igneous (Breede et al., 2013)",,,"Kang et al., 2022","Enhanced CRF (Trullenque et al., 2018);
+Enhanced HSA (Breede et al., 2015)","Characteristics of EGS, hydrothermal, and HSA (JRC, 2015)",CRF,Brine (HWS),"Genter, p.c., 2024; Kamila et al., 2021; Rivera Diaz et al., 2016",Hydraulic,"Pollack et al., 2021",,3300,,"Breede et al., 2015",159,159,"175 (Horne, p.c., 2024)",,"Breede et al., 2013",,70-80,"Breede et al., 2013",,4.8,3.6-3.8,3.8,"Breede et al., 2013; Baumgärtner et al., 2013",4,4,Schindler et al. 2010,,,,,,,"$24M., including $12M from gov't subsidy (Wertich et al., 2018)",,,,"180 mg/L Lithium concentration (Genter (p.c.), 2024)",2.7,"2.4, 2.7;
+2.6, 2.3 (2009) (Grünthal, 2014);
+Felt Seismicity (Breede et al., 2013)","Kang et al., 2022","2.7M & 2.4M led to abandonment (Sigfússon & Uihlein, 2015)
+Only 1 of 2 well was fractured","(Albert Genter, personal communication, April 14, 2024; ARENA, 2014b; Baumgärtner et al., 2013; BESTEC GmbH, 2018b; Breede et al., 2013, 2015; EGS Energy Ltd., 2016; Kamila et al., 2021; Kang et al., 2022; Liu et al., 2024; Maurer et al., 2021; Pollack et al., 2021; Rivera Diaz et al., 2016; Schindler et al., 2010; Sigfússon & Uihlein, 2015b; Vidal & Genter, 2018)",1/1/2025,4/10/2025,,
+49,Lardarello,Tuscany,Italy,EGS stimulation to pioneering hydrothermal plant,,,,,43.14,10.83,ENEL Green Power,,,,"Breede et al., 2013","Research, Commercial","Breede et al., 2013","1983, 2006","Pollack et al., 2021",,,,1983-,,Operating,,Venelle 2 (2500-4000),,,Metamorphic,Metamorphic,,"Breede et al., 2013",Enhanced Hydrothermal,,HYS,"2 phase, vapor-dominated (VDS)","Kamila et al., 2021","Hydraulic, Thermal, Chemical","Pollack et al., 2021",,4000,,,350,,,,"Breede et al., 2013",,100,"Breede et al., 2013",,,,,,,,,,,,,,,,,,,,3,3,"Breede et al., 2013","Lardarello also site of EU DESCRAMBLE program;
+SHR up to 514 C at 2.9 km","(Breede et al., 2013, 2015; Kamila et al., 2021; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+50,Latitude 53 Hinton,Alberta,Canada,Proposed 10 MWe and Direct Use EGS/AGS project,,,,https://e2eenergysolutions.com/latitude-53-hinton,54.40,-117.58,E2E Energy Solutions; NovusEarth,"Gov't of Canada, Mitacs National Research Organization",,Ormat,"E2E Energy Solutions, 2025; NovusEarth, 2025; Cariaga, 2022",Commercial,"E2E Energy Solutions, 2025",2025,"E2E Energy Solutions, 2025",,,,2025-,,Proposed,"E2E Energy Solutions, 2025",,,,,,,,,,,,,,,,,,,,,,,,,,,,10 (planned),,,"E2E Energy Solutions, 2025",,,,,,Nearby greenhouses and Town of Hinton,"E2E Energy Solutions, 2025",,,,,,,"50 GJ/hr of Thermal to strawberry greenhouse planned (Richter, 2024)",,,"E2E Energy Solutions, 2025","Unclear if EGS/AGS (E2E Energy Solutions, 2025; NovusEarth, 2025)","(E2E Energy Solutions, 2025; GeoEnergy & Cariaga, 2022a; Novus Earth, 2022)",3/15/2025,4/10/2025,,
+51,Le Mayet de Montagne,Auvergne-Rhône Alpes,France,Early shallow granite hydraulic stimulation,,,,,46.10,3.62,,,,,,Research,"Breede et al., 2015",1983,"Cornet, 2021",,1987,,1983-1987,"Cornet, 2021",Concluded,"Breede et al., 2015","2
+III-8: 783m
+III-9: 840m
+",N/A,"Breede et al., 2015",Granite,Igneous (Granite),,"Cornet, 2021","Petrothermal (Breede et al., 2015)","Pre-existing fractures (Cornet et al., 2021)",CRN,,,Hydraulic,"Breede et al., 2015",,840,,,22,22,,,"Breede et al., 2015",,5.2,"Breede et al., 2013, 2015",,,,,,,,,,,,,,,,,,,,,No felt seismicity,"Breede et al,, 2015","Demo only, not inteded to be operational;
+Prior phases in 1979-1981 at shallower depths (Cornet, 1987)","(Breede et al., 2013, 2015; F. Cornet, 1987; F. H. Cornet, 2021; Sigfússon & Uihlein, 2015b; Stafford, 2010; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+52,Leyte,Leyte,Philippines,"Successful acid stimulations of hydrothermal facility to clear mud, improve injectivity, and power production",,,Greater Tongonan,,11.17,124.63,PNOC Energy Dev Corp (PNOC-EDC),,,,"Malate et al., 1997",Commercial,"Malate et al., 1997",1995,"Malate et al., 1997",1997,,,1996-,"Yglopaz et al., 1998",Operating,"Pollack et al., 2021","Stimulated 3 injection wells:
+MG-7RD: 1815m (1995)
+4R7D: 2492m (1995)
+4R12D: 2624m (1996) (Malate et al., 1997);
+Add'l Phase stimlated 7 wells:
+MG-26D, MG27D, MG-29D, MG-30D, MG-31D, MG-28D, MG-24D (Yglopaz et al., 1998)",Existing 60 MWe,"Yglopaz et al., 1998",,,Silica scaling damage,"Alcalá, 2012","Enhanced Hydrothermal (Apuada et al., 2005)",,HYS,"2 phase, liquid-dominated","Kamila et al., 2021",Chemical,"Pollack et al., 2021",,2624,,"Malate et al., 1997",250,,,,"Malate et al., 1997",,,,,42 (Added),,,"Yglopaz et al., 1998",,,,,,,,,,,,,,,,,,"Injectivity improvements of +55kg/s to +289kg/s (Malate et al., 1997);
+Add'l stimulation phase discussed in (Yglopaz et al., 1998)","(Alcalá, 2012; Apuada et al., 2005; D. M. Yglopaz et al., 1998; Kamila et al., 2021; Malate et al., 1997; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+53,Litom??ice,Ústí nad Labem,Czech Republic,"Several projects, including  EGS demo, and thermal storage + district heat",Litomerice,,,,50.52,14.15,"Municipality;
+Geotermalni Litomerice Co.",,,,"Breede et al., 2015",Research/Demo,"Breede et al., 2015",2007,"Breede et al., 2015",2026 (planned),,,2007-,,In Development,"Fischer et al., 2023",Pilot  PVGT-LT1: 2112m (2007),,,Garnet-kyanite mica-schists,Metamorphic (Garnet-kyanite mica-schists),,"Šafanda et al., 2020","Petrothermal (Breede et al., 2015)",,CRF,,,Hydraulic,"Fischer et al., 2023",,"2,112 (completed), 5,000 (planned)",,"Fischer et al., 2023",56,,,,"Šafanda et al., 2020",,120 (est),"Breede et al., 2015",,,,,,,,,,,,,,,,,,,,,No induced microquakes to date (2023),"Fischer et al., 2023","€55M expected cost, €6.5M expected for drilling (Tym, 2019)","(Breede et al., 2013, 2015; Dr. Antonín Tym, 2019; Fischer et al., 2023; Pollack et al., 2021; Šafanda et al., 2020)",1/1/2025,4/10/2025,,
+54,Los Azufres,Michoacan,Mexico,"Existing 188 MW hydrothermal, acid stimulation to 13 wells to improve declining production",,,Los Azufres,,19.79,-100.66,CFE,,,,"Flores-Armenta and Alcalá, 2012",Commercial,"Tello-López and Torres-Rodríguez, 2010",2000,"Flores-Armenta and Alcalá, 2012",,,,2000-,,Operating,"Pollack et al., 2021","4 injectors stimulated: AZ-7, AZ-15, AZ-8: 2301m, AZ-52 and 
+9 productors stimulated: AZ64, AZ-9AD, AZ-9Dm AZ-56R, AZ-25, AZ-68D, AZ-57, AZ-36, AZ-51 (Tello-López and Torres-Rodríguez, 2010)",Existing,"Tello-López and Torres-Rodríguez, 2010",Volcanic,Igneous (Volcanic),Scaling issues,"Flores-Armenta and Alcalá, 2012","Enhanced Hydrothermal (Flores-Armenta and Alcalá, 2012);
+Heavily faulted and fractured (Tello-López and Torres-Rodríguez, 2010)",,HYS,"2 phase, liquid-dominated (HH-LDS) (Kamila et al., 2021)
+2 phase, vapor-dominated (HH-VDS) (Luo et al., 2023)
+","Kamila et al., 2021",Chemical,"Pollack et al., 2021",,3500,,"Tello-López and Torres-Rodríguez,2 010",335,200-280,,,"Torres-Rodríguez et al., 2005; Luo et al, 2023",,,,,,,,,,,,,,,,,,,,,,,,,,"Az-9AD had a 188% increase in production, AZ-25 an 88% increase; AZ-68D a 540% increase from stimulation (Tello-López and Torres-Rodríguez, 2010)
+Well AZ-68D had an injectivity increase from 0.23 to 0.99 kg/s*bar;
+Well AZ-47D had a injectivity increase from 0.11 to 1.39 kg/s*bar (Luo et al., 2023)","(Flores-Armenta & Alcalá, 2012; Kamila et al., 2021; Luo et al., 2023; Pollack et al., 2021; Tello-López et al., 2010; Torres-Rodríguez et al., 2005)",1/1/2025,4/10/2025,,
+55,Los Humeros,Puebla,Mexico,Existing hydrothermal with mixed results from acid stimulation,,,Los Humeros,,19.67,-97.46,CFE,,,,"Flores-Armenta and Alcalá, 2012",Commercial,"Peter-Borie et al., 2019",2010,"Peter-Borie et al., 2019",,,,2010-,,Operating,"Peter-Borie et al., 2019","3 (p) wells
+H-01D: 1895m, production (1995)  (2010 stim)
+H-33: production (2011 stim)
+H-41: production (2012 stim) (Alcalá, 2012)",Existing,"Peter-Borie et al., 2019",Volcanic,Igneous (Volcanic),Scaling issues,"Jolie et al., 2021","Enhanced Hydrothermal (Jolie et al., 2021)",,HYS,"2 phase, liquid-dominated (HH-LDS);
+VDS (Luo et al., 2023)","Rivera Diaz et al., 2016",Chemical,"Alcalá, 2012",,2300,,"Jolie et al., 2021",290,,,,"Jolie et al., 2021",,,,,,,,,,,,,,,,,,,,,,,,,,"Existing 94.8 MWe hydrothermal;
+Part of GENex project;
+Previously applied chemical stimulation in 2010-2012; 
+Well H-40 injectivity improved from <1.4 to >30.5 kg/s*bar (Luo et al., 2023)","(Alcalá, 2012; Flores-Armenta & Alcalá, 2012; Jolie et al., 2021; Peter-Borie et al., 2019; Rivera Diaz et al., 2016)",1/1/2025,4/10/2025,,
+56,Los Humeros SHR,Puebla,Mexico,Potential super hot site,GEMex,,,,19.67,-97.46,"GEMex, CFE",,,,"Jolie et al., 2021",Research,"Jolie et al., 2021",2018,"Jolie et al., 2021",,,,2018-,,Proposed,"Jolie et al., 2021","H-38: 2190m
+H-64: 2300m
+~30 existing wells",Existing,,Volcanic,Igneous (Volcanic),Aggressive physicochemistry,"Jolie et al., 2021",SHR,,,"2 phase, liquid dominated","Kamila et al., 2021",,,2300,,,"Jolie et al., 2021",290,380,,,"Jolie et al., 2021",,,,,,,,,,,,,,,,,,,,,,,,,,,"(Flores-Armenta & Alcalá, 2012; Jolie et al., 2021; Kamila et al., 2021; Kumari & Ranjith, 2019)",1/1/2025,4/10/2025,,
+57,Manhay,"Cornwall, England",UK,Planned heat and power project,,,,https://gel.energy/key-information/other-projects/,50.13,-5.23,Geothermal Engineering Ltd. (GEL),,,,"Cariaga, 2023",Commercial,"Cariaga, 2023",2023,"Cariaga, 2023",,,,2023-,,Proposed,"Cariaga, 2023","2 planned:
+3000m and 4500m",,,,,,,,,,Fluid,"Cariaga, 2023",,,,,,,,,,,,,,,,5 (planned),,,"Cariaga, 2023",20 (planned),,"Cariaga, 2023",,,,,,,,,,,,,,,"Similar to United Downs, implying possible EGS development (Cariaga, 2023)","(GeoEnergy & Cariaga, 2023a; Olver & Law, 2025)",1/1/2025,4/10/2025,,
+58,Mauerstetten,Bayern,Germany,"1st phase cancelled due to insufficient water supply, possible 2nd phase",,,,,47.90,10.70,"Exorka, GFZ, TUBAF",,,,"Breede et al., 2015",Research,"Breede et al., 2015",2011,"Breede et al., 2015",,2016,insufficient water supply,2011-2016,"Richter, 2016",Abandoned,"Pollack et al., 2021","2
+GT1: 4545m
+GT1a sidetrack: 4458m (Mraz et al., 2018)",Modular binary (planned),"Breede et al., 2015",Limestone,Sedimentary (Limestone),,"Mattson and Blankenship, 2018","EGS;
+Petrothermal (JRC, 2015)","faulted (Wolfgramm et al., 2015)",CRF,,,"Hydraulic, Chemical","Breede et al., 2015",,4545,,"Breede et al., 2013",130,130,,,"Mraz et al., 2018; GEOTIS, 2022",,,,,,,,,,,,,,,,,,,,,,,,,,,"(Breede et al., 2013, 2015; GeoEnergy & Richter, 2016a; GEOTIS, 2022b; Mattson & Blankenship, 2018; Mraz et al., 2018; Pollack et al., 2021; Sigfússon & Uihlein, 2015b; Wolfgramm et al., 2015)",1/1/2025,4/10/2025,,
+68,Mazama,"Deschutes County, OR",USA,New SHR entrant may be a phoenix from Newberry's ashes,,,Newberry volcano,mazamaenergy.com,43.75,-121.31,"Mazama Energy; LBNL, PNNL, NREL, U. of OK, Oregon State U.",US DOE,,,"Energy.gov, 2024",Demo,"Energy.gov, 2024",2024,"Energy.gov, 2024",,,,2024-,,In Development,"Energy.gov, 2024","2
+NWG 55-29: recompleted (2025)
+NWG 55A-29: (2025)",N/A,mazamaenergy.com,Volcanic,Igneous (Volcanic),,mazamaenergy.com,"NF, SHR",,CRN,,,Hydraulic,"mazamaenergy.com; Grubac et al., 2026",3353,"4,800 (planned)",,"Mazama Energy, 2025",331,,,,"mazamaenergy.com, Globe Newswire, 2025",,,,,"15 (planned in 2026, scaling to 200)",,,"Mazama Energy, 2025; Globe Newswire, 2025",,,,,,,,,,,,,,,2.3,2.3 (2024),Mazamaenergy.com,"$20M (out of $60M) in DOE funding.
+2) 15 MWe planned 2026, 200 MWe total TBD
+3) 90-100m well spacing (Grubac et al., 2026)","(Energy.gov, 2024; Mazama Energy, 2025; Globe Newswire, 2025; Grubac et al., 2026)",1/1/2025,4/29/2026,"BHT, depth, ROP",
+59,Mez?berény,,Hungary,Succesful soft chemical stimulation of an HSA for district heating,Mezobereny,,Békés,,46.82,21.03,Mez?berény Város Önkormányzata,,,,"DESTRESS, n.d.",,,2011,"Brehme et al., 2024",,,,2011-,,In Development,,"2 existing
+B-115: 2003 (2012)
+K-116: 2001 (2012)",,,Sandstone,Sedimentary (Sandstone),,"Brehme et al., 2024","Enhanced HSA (Brehme et al., 2024)",,HSA,Brine,"Brehme et al., 2024",Chemical,"Brehme et al., 2024",,2003,,"Brehme et al., 2024",113,,77,,"Brehme et al., 2024",,,,,0,,0,"DESTRESS, n.d.",,,,,,,,,,,,,,District Heating only,,,,"System originally drilled/built for district heating in 2011/2012;
+Stimuation increased injectivity by 4-10x (Brehme, 2024)","(Brehme et al., 2024; DESTRESS, n.d.)",4/1/2025,4/10/2025,,
+60,Milford (FORGE),"Beaver County, UT",USA,Ongoing lab center for geothermal research,,FORGE,,,38.50,-112.88,FORGE - U. of Utah,US DOE,,,"Utah FORGE, 2025",Research,"Utah FORGE, 2025",2015,"Jiang et al., 2023",,,,2015-,,Operating,"Brehme et al., 2024",,,,Granite,Igneous (Granite),,"Jiang et al., 2023",EGS,,CRF,,,"Hydraulic, Thermal","Utah FORGE, 2025",,3854,,"Jiang et al., 2023",,175-230,,,"Jiang et al., 2023",,,,,<2,,,"Jiang et al., 2023",,,,,,,,,,,,,,,,,,,"(Brehme et al., 2024; GTO, 2020; Jiang et al., 2023)",1/1/2025,4/10/2025,,
+61,Mindanao,Cotobato,Philippines,Successful stimulation enhanced flow and output,,,,,7.01,125.09,PNOC Energy Dev Corp (PNOC-EDC),,,,"Malate et al., 2000",Commercial,,1993,"Malate et al., 2000",,,,1993-,,Operating,"Pollack et al., 2021","stimulated SK-2D: 1838m (1993) (Malate et al., 2000)",Existing 52MWe,"Malate et al., 2000",,,,,"Enhanced Hydrothermal (Trazona et al., 2002)",,HYS,"2 phase, liquid dominated (HH-LDS)","Malate et al., 2000","Chemical, Explosive","Pollack et al., 2021; Malate et al., 2000",,1838,,"Malate et al., 2000",240,,,,"Malate et al., 2000",58,81,"Malate et al., 2000",,4.3 (added),,,"Malate et al., 2000",,,,,,,,,,,,,,,,,,Acid treatment and casing perforation,"(Malate et al., 2000; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+62,Mosfellsveit,Höfuðborgarsvæðið,Iceland,Successful stimulation of low temp hydrothermal,,,Mosfellssveit,,64.16,-21.67,Orkuveitan Reykjavíkur (OR),,,,"Gunnlaugsson, 2004",Commercial,"Gunnlaugsson, 2004",1977,"Pollack et al., 2021",,,,1977-,,Operating,"Pollack et al., 2021","MG-22
+MG-25: 2025 m (1974)
+MG-27: 
+MG-35: 
+MG-39",N/A,"Gunnlaugsson, 2004",Basalt,Igneous (basalt),,"Einarsson, 2018","Enhanced Hydrothermal (Einarsson, 2018)",,HYS,Liquid,"Gunnlaugsson, 2004","Thermal, Hydraulic","Pollack et al., 2021",,,,,,,85-95,,"Gunnlaugsson, 2004",200,,"Gunnlaugsson, 2004",,,,,,,,,,,,,,,,,,,District Heating only,,,,,"(Pollack et al., 2021)",1/1/2025,4/10/2025,,
+63,Nagoorin,Queensland,Australia,"Proposed,  never constructed",,,,,-24.35,151.30,Granite Power,,,,"Stafford, 2010",Commercial,"Stafford, 2010",2008,"Stafford, 2010",,2010,May have never received funding,2008-2010,,Abandoned,,,Modified ORC (was planned),"Granite Power, 2009","Metasediments, granite",Igneous (Granite) & Metamorphic (Metasediments),,"Stafford, 2010","EGS (Stafford, 2010)",,,,,,,,"5,000 (planned)",,"Stafford, 2010",,200,,,"Granite Power, 2008",,,,,,,,,,,,,,,,,,,,,,,,,,,"(Granite Power, 2009; Stafford, 2010)",1/1/2025,4/10/2025,,
+64,Naknek,"Bristol Bay Borough, AK",USA,Abandoned demo to replace diesel due to cost and drilling issues,,,,,58.75,-156.90,Naknek Electric Association,US DOE,,,"Stafford, 2010",Demo,"Stafford, 2010",2009,"Stafford, 2010",,2011,Lack of funding and drilling issues,2008-2011,"Loy, 2016",Abandoned,"Loy, 2016",,,,,,,,,,,,,,,,3471,,"Loy, 2016",,,,,,,,,,,,,,,,,,,,,,,"$40M (2010USD), $12.4M from DOE (Stafford, 2010; Jennejohn, 2010)",,,,,,,,,"(C.E. Clark et al., 2013; Jennejohn, 2010; Stafford, 2010; Wesley Loy, 2016)",1/1/2025,4/10/2025,,
+65,Neustadt-Glewe,Mecklenburg-Vorpommern,Germany,Modest stimulation as part of first geothermal power in Germany,,,,https://www.erdwaerme-neustadt-glewe.de,53.37,11.59,"Erdwärme Neustadt Glewe GmbH (operator); WEMAG, Netstadt-Glewe, Geothermie Neubrandenburg",,,,"Breede et al., 2015; Erdwärme Neustadt-Glewe, 2025",Pilot/Commercial,"Breede et al., 2015",1984,"Breede et al., 2015",1994,,,1984-,"ARENA, 2014",Operating,"Jiang et al., 2023","NG1: 2455m (1989)
+NG2: 2320m (1989)",ORC,"Breede et al., 2013",Sandstone,Sedimentary (Sandstone),High salt and gas,"Breede et al., 2013","Enhanced HSA (Breede et al., 2015)",,HSA,Water (HWS),"Rivera Diaz et al., 2016","Hydraulic, Chemical","Evans et al., 2012",,2455,,"Evans et al., 2012",97,99,99,,"Breede et al., 2013; GEOTIS, 2022",,30.6 - 35,"ARENA, 2014, Breede et al., 2013",,0.21,,0.21,"Kang et al., 2022",4-6,6,"Breede et al., 2013; GEOTIS, 2022",,16.03 GWht/yr,,,,,"$8.37M 2007USD (Lund and Chiasson, 2007)",,,,,,,,"Pilot for low enthalpy;
+District heat output from 1995, power output from 2003 (Evans et al., 2012)","(ARENA, 2014a, 2014b; Breede et al., 2013, 2015; Erdwärme Neustadt-Glewe, 2025; Evans et al., 2012; GEOTIS, 2022b; Jia et al., 2022; Jiang et al., 2023; Kang et al., 2022; J. Lund & Chiasson, 2007; Rivera Diaz et al., 2016; Seibt et al., 2005)",1/1/2025,4/10/2025,,
+66,New York Canyon,"Pershing, NV",USA,Cancelled project due to insuffiicient water and other challenges,,,,,40.18,-118.47,"Terra-Gen (TGP Development?), Ormat",US DOE,,,"Jennejohn, 2010",Commercial,,2009,"Pollack et al., 2021",,2012,Insufficient water supply,2009-2012,,Abandoned,"Pollack et al., 2021",,,,,,,,,,,,,Hydraulic,"Pollack et al., 2021",,,,,,,,,,,,,,,,,,,,,,,,,,,"$14M from DOE (2010 USD) (Jennejohn, 2010)",,,,,,,,"Total funding: $15.7M (2010USD), incl. $8.9M from DoE (US Dept of Energy (DOE), 2010)","(Jennejohn, 2010; Pollack et al., 2021; Raemy, 2012; US Dept of Energy (DOE), 2010)",1/1/2025,4/10/2025,,
+67,Newberry/Altarock (FORGE),"Deschutes County, OR",USA,"Series of next-gen projects on existing wells, including EGS and SHR","Newberry Volcano EGS, NEWGEN",,Newberry volcano,https://altarockenergy.com/projects/newberry-egs-demonstration/,43.72,-121.23,"Altarock/Davenport, Pacific Northwest NL, Lawrence Berkeley NL, U. of Utah, Temple U.",US DOE,,CSI Technologies,"Breede et al., 2015; Ziagos et al., 2013; Altarock Energy, 2025","Demo (Breede et al., 2015; DOE, 2023);
+Research (JRC, 2015)","Breede et al., 2015; JRC, 2015; DOE, 2023",2010,altarockenergy.com,,2015,Lack of funding,2010-2015,"Cladouhos et al., 2016",Abandoned,"Cladouhos et al., 2016","NWG 55-29: 3,067m (2008) EGS
+NWG 46-16: 3,534m (2008) SHR
+",N/A,"Cladouhos et al., 2016","Basalt, felsic dikes","Igneous (Basalt, Felsic Dike)",,"Cladouhos et al., 2016","Greenfield (Wertich et al., 2018);
+Petrothermal (Breede et al., 2015)","Natural fractures (Cladouhos et al., 2016",CRN,Up to supercritical (planned),"Cladouhos et al., 2018","Thermal, Hydraulic","Pollack et al., 2021",,3067,,"Cladouhous et al., 2016",331,,,"112 C/km (Cladouhos et al., 2018)","Cladouhos et al., 2016",,,,,,,,,,,,,,,,,,"$44M, incl. $21M from DOE subsidy (2013 USD) (Wertich 2018)",,,,,2.39,"175 events ? 2.39 (2012)
+398 events ? 2.26 (2014)","Cladouhos et al., 2016","1) 2 wells originally drilled in 2008 for failed hydrothermal.
+2) 1 of 5 projects under FORGE
+3) DOE funding ended in 2015, so production well 55A-29 not drilled., no phase 3.
+4) 2.5 million gallons of water injected.
+5) Extensive public outreach throughout.
+6) TZIM used to temporarly block areas to focus stimulation on other areas.
+7) Future: drill production well to close loop, possible 35 MW binary baseload power (Cladouhos et al., 2016)","(AltaRock Energy, Inc, n.d.; Breede et al., 2015; Cladouhos et al., 2016, 2018; Data.gov, 2012; DOE, 2023; Pollack et al., 2021; Sonnenthal et al., 2012; Stafford, 2010; Wertich, Tiewsoh, & Tiess, 2018; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+69,North Narracan,Victoria,Australia,"Proposed, never constructed",Narracan,,,,-38.25,146.25,Granite Power,,,,"Stafford, 2010",Commercial,"Stafford, 2010",2008,"Stafford, 2010",,2016,May have never received funding,2008-2010,"Beardsmore et al., 2016",Abandoned,"Beardsmore et al., 2016",,Modified ORC (was planned),"Granite Power, 2008","Metasediments, granite",Igneous (Granite) & Metamorphic (Metasediments),,"Stafford, 2010",EGS,,,,,,,,"~5,500 (planned)",,"Beardsmore et al., 2016",,195 (planned),,,"Beardsmore et al., 2016",,40 (planned),"Granite Power, 2008",,,,,,,,,,,,,,,"145M AUD (2008), including grid connection (Granite Power, 2008)","10M AUD (2008) per well est. (65M total) (Granite Power, 2008)",10,,,,,,,"(Beardsmore et al., 2016; Granite Power, 2009; Stafford, 2010)",1/1/2025,4/10/2025,,
+70,NW Geysers/Calpine,"Sonoma County, CA",USA,Success in creating EGS below hydrothermal reservoir,Geysers Calpine,The Geysers,The Geysers,https://geysers.com/egsGeysers,38.79,-122.72,Calpine,"US DOE, Calpine",,,"Breede et al., 2015; Hartline et al., 2019","Demo;
+Research (JRC, 2015)","Breede et al., 2015; DOE, 2023",2008,"Stafford, 2010",2012,,,2008-,"Hartline et al., 2019",Operating,,"2 deepened
+PS-31: 3089m (2011)
+P-32: 3396m (2011)
+P-25: monitoring",Existing,,"Greywacke Sandstone; Thermally Atered Metagreywacke (Hartline et al., 2019)
+Sedimentary (Breede et al., 2013)",Metamorphic (metagreywacke),Corrosion in prod well,"Breede et al., 2015, Kang et al., 2022","Enhanced Hydrothermal (DOE, 2023);
+IF (DOE, 2023);
+Petrothermal (Breede et al., 2015)","High-temp res below normal temp res, low permiability (Hartline et al., 2019)",HYS,Dry Steam,"Ziagos et al., 2013",Thermal,"Breede et al., 2015",,3396,,"Breede et al., 2015",399,400,235,,"Garcia et al., 2012",,"9.7 (Breede et al., 2015)
+7  (Garcia, Walters, and Beall, 2012)",,,5.8 (added),,5.8,"Liu et al., 2024",5?,,,,,,,,,"$13M, incl. $6M from DOE 2013 USD (Wertich, 2018)",,,"75/well avg (Ziagos et al., 2013)",,2.9,"2.9
+2.53, 2.67 (2011), 1.1 avg (as of 2012)","Breede et al., 2013; Garcia et al., 2012","Abandoned wells reopened, deepened, and stimulated;
+Treated wastewater used for injection (Hartline et al., 2019)","(Breede et al., 2013, 2015; Garcia et al., 2012; Hartline et al., 2019; IRENA, 2023; John Farison, 2019; Kang et al., 2022; Liu et al., 2024; J. H. Norbeck & Latimer, 2023; Sigfússon & Uihlein, 2015b; Stafford, 2010; Wertich, Tiewsoh, & Tiess, 2018; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+105,Obsidian,"Deschutes County, OR",USA,Early development project with 2 reservoirs (315 C and 365 C),Project Obsidian,,Newberry volcano,https://www.quaise.com/,-121.12,43.39,Quaise,,,,,Commercial,"Quaise, 2026",2025,"Dichter et al., 2026",2030 Phase 1 (planned),,,2025-,"Dichter et al., 2026",In Development,"Quaise, 2026",6 planned,Binary (planned),"Dichter, 2026",Volcanic,Igneous (Volcanic),,,,,,,,,,,4900 (planned),,"Dichter, 2026",,365 (expected),,100 C/km (expected),"Dichter et al., 2026",,,,,"Phase 1: 50 MW, Phase 2: 250 MW, Phase 3: 1+ GW (all planned)",,,"Quaise, 2026",,,,,,,,,,,,,,,,,,,,4/1/2026,,,
+71,Ogachi,Akita,Japan,Abandoned shallow EGS due to water losses & funding,,,"Akinomiya (Ziagos et al., 2013)",,38.97,140.52,CRIEPI and Tohoku U.,,,,"Ziagos et al., 2013",Research,"Kaieda, 2021",1990,"Ziagos et al., 2013",,2002,Lack of funding and >70% water losses,1990-2002,"Kang et al., 2022",Concluded,"Kang et al., 2022","3
+OGC-1: 1027m
+OGC-2: 1000m
+OGC-3: 1300m",,,"Cretaceous granodiorite, edge of volcanic caldera",,Anhydrite scaling,"Ziagos et al., 2013","Greenfield, HDR concept;
+Petrothermal (JRC, 2015)","not pure HDR, many small nat joints (Kaieda, 2021)",CRN,"Water, CO2","Sowi?d?a? et al., 2022",Hydraulic,"Breede et al., 2015",,1303,,"Sowi?d?a? et al., 2022",240,230,165,,"Kaieda, 2021; MIT, 2006",,2,"Ziagos et al., 2013",,,,,,,,,,,,,,,,,,,,,Microseismic (?2.0M),"Breede et al., 2013","Anhydrite scaling, up to 90% water loss
+Post-EGS life:
+2002 Phase: Testing of CO2 storage in wells, resulted in 127 C production well flow as a result. 
+2007 phase: tests of CO2 & dry ice.","(Breede et al., 2013, 2015; Kaieda, 2021; Kang et al., 2022; Pollack et al., 2021; Sigfússon & Uihlein, 2015b; Sowi?d?a? et al., 2022; Stafford, 2010; The Future of Geothermal Energy, 2006; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+72,Olympic Dam,South Australia,Australia,EGS exploration near world's largest uranium mine,Flanders West,,"Gawler Craton (Bendall, 2014)",,-30.44,136.87,Dev: Green Rock Energy,,,,"MIT, 2006",Demo,"Bendall, 2014",2005,"Pollack et al., 2021",,,,2005-,,Abandoned,"Pollack et al., 2021",Blanche 1: 1935m exploratory (2005),,,Granite,Igneous (Granite),,"Bendall, 2014","Petrothermal (Breede et al., 2015)",existing faults,CRN,,,Hydraulic,"Pollack et al., 2021",,1934,,"Bendall, 2014",85,,,30 C/km,"Bendall, 2014",,,,,,,,,,,,,,BHP Billiton (was planned),"Goldstein et al., 2009",,,,2 exploratory wells expected to cost $20M AUD (2007 AUD),20.8,,,,,,"Planned offtaker: BHP Billiton (130-500 MWe)
+Expected 7.6 MWe per prod well
+Earths Energy may revive the site as Flanders West in 2025 (Earths Energy, 2025)","(Bendall et al., 2014; Breede et al., 2015; Earths Energy, 2025a; B. A. Goldstein et al., 2009; Green Rock Energy Ltd., 2008; Larking et al., 2010; Pesa News, 2007; Pollack et al., 2021; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+73,Parachilna,South Australia,Australia,"Test well drilled, then abandoned",,,,,-31.20,138.14,Torrens Energy,Gov't grants ($10M 2009 AUD),,,"Long et al., 2010",Commercial,"Long et al., 2010",2006,"Stafford, 2010",,,Lack of funding,2006-,,Abandoned,,Treebeard 1A: 1807m,ORC,"Breede et al., 2015","Granite, sandstone;
+Granite (Breede et al., 2015)",Igneous (Granite) & Sedimentary (Sandstone),,,"Petrothermal (Breede et al., 2015)",,CRF,,,,,,4500,,"Breede et al., 2015",99,,,,"Breede et al., 2015",,,,,,,,,,,,,,,,,,,,,,,,,,,"(Breede et al., 2015; Long et al., 2010; Stafford, 2010)",1/1/2025,4/10/2025,,
+74,Paralana EGS,South Australia,Australia,Abandoned in 2014 due to lack of funding for add'l wells. New study in 2024 may revive the project.,Callabonna,,Flinders Ranges,,-30.20,137.50,"Petratherm, Beach Petroleum & TRUenergy","Beach (30M 2010AUD), TRUenergy ($57M 2010AUD), Gov't grants ($70M 2010AUD)",,,"Reid et al., 2010; McAllister, 2010",Commercial,"Breede et al., 2015",2005,"Breede et al., 2015",,2014,Lack of funding,2005-2014,"Rojas, 2014",Abandoned,"Rojas, 2014","2
+P1b: 1800m
+P2: 4003m (2009)",Binary,"Reid et al., 2010","Metasediments, granite;
+Igneous & Sedimentary (Breede et al., 2013)",Igneous (Granite) & Sedimentary (metasediments),,"Kong, 2021; Breede et al., 2013","Greenfield, HDR concept;
+Petrothermal (Breede et al., 2015)",,CRF,,,"Hydraulic, Chemical","Pollack et al., 2021",,4012,,"Earths Energy, 2025",176,190,171,"77 C/km (Reid et al., 2010)","McLaughlin, 2011; Bendall, 2014",,6-20,"Norbeck and Latimer, 2023; Earths Energy, 2025",,3.75,,,"Lu et al., 2017",,,,,,Beverley Mine,"Goldstein et al., 2009",,,"Not total: $4.9M REDI grant + $6.9M GDP grant + $61.9M REDP grant (2010USD) (Goldstein and Bentall, 2010)","$15-20M/ well (2011 AUD) (McLaughlin, 2011)",16.2,,,2.6,"Max 2.6M, most below 1.0M;
+4 between 2.5 -2.4 (2011) (Zang et al., 2014)","Kang et al., 2022","Abandoned due to insufficient financing
+Funding: Beach: $30M AUD (2010), TRUenergy: $57M AUD (2010) (McAllister, 2010)
+Govt: $7M AUD (2010) for drilling, $62.8M AUD (2010) REDP grant (McAllister, 2010)
+Earths Energy (EE1) has comissioned a 2024 study to revive the site (Cariaga, 2024)
+","(Bendall et al., 2014; Breede et al., 2013, 2015; Earths Energy, 2025b; B. A. Goldstein et al., 2009; B. Goldstein & Bendall, 2010; Howard McLaughlin, 2011; Kang et al., 2022; Kong et al., 2021; Louise McAllister, 2010; Lowry, Foris, et al., 2017; Lu, 2017; J. H. Norbeck & Latimer, 2023; Pollack et al., 2021; P. Reid & Messeiller, 2013; P. W. Reid et al., 2010; Riffault et al., 2018; Rojas, 2014; Wertich, Tiewsoh, & Tiess, 2018; Zang et al., 2014)",1/1/2025,4/10/2025,,
+75,Penhallow,"Cornwall, England",UK,Planned heat and power project,,,,https://gel.energy/key-information/other-projects/,50.25,-5.05,Geothermal Engineering Ltd (GEL),Thrive Renewables,,,"Cariaga, 2022",Commercial,"Lomax, 2022",2022,"Cariaga, 2022; Lomax, 2022",2026 (planned),,,2026-,,Proposed,"Cariaga, 2022","2 planned
+3000m & 4500m",,,,,,,,,,Fluid,"Cariaga, 2023",,,,,,,,,,,,,,,,5 (planned),,,"Cariaga, 2022",20 (planned),,"Cariaga, 2022",,,,,,,,,,,,,,,"Similar to United Downs, implying possible EGS development (Cariaga, 2023)","(alex.lomax, 2022; GeoEnergy & Cariaga, 2022b, 2022c; Olver & Law, 2025)",1/1/2025,4/10/2025,,
+76,Penola (PANAX),South Australia,Australia,Abandoned after 1 well due to poor flow,Limestone Coast Geothermal Project,,Otway Basin,,-37.50,140.75,"Raya, Panax Geothermal Ltd.",Gov't grants ($7M 2009AUD),,,"Breede et al., 2015; Goldstein et al., 2010",Commercial Demo,"Breede et al., 2015",2010,"Breede et al., 2015",,,Poor production flow,2010-,,Abandoned,"Huddlestone-Holmes, 2014",Salamander 1: 4025m (2010),,,Sandstone,Sedimentary (Sandstone),,"McLaughlin, 2011","Enhanced HSA (Breede et al., 2015)",,HSA,,,Chemical,"McLaughlin, 2011",,4025,,"Huddlestone-Holmes, 2014",171,,145 (planned),,"Huddlestone-Holmes, 2014; Goldstein et al., 2010",,175 (planned),"Huddlestone-Holmes, 2014",,,,,,,,,,,,,,,,"$15M for Salamander 1 (2011 AUD) (McLaughlin, 2011)",13.9,"44 (Huddlestone-Holmes, 2014)",,,,,"$20-25M 2013AUD spent, $43M 2013AUD raised (Huddlestone-Holmes, 2014)","(Breede et al., 2015; B. A. Goldstein et al., 2009; B. Goldstein & Bendall, 2010; Howard McLaughlin, 2011; Huddlestone-Holmes, 2014; Lambertus de Graaf et al., 2009)",1/1/2025,4/10/2025,,
+77,Pohang EGS,North Gyeongsang,South Korea,Abandoned due to seismicity,,,,,36.11,129.38,"Nexgeo (operator), KIGAM, KICT, SNU, POSCO, Innogeo","40% Gov't, 60% Industry",,,"Sowi?d?a? et al., 2022",Pilot/POC,"Breede et al., 2015",2010,"Sowi?d?a? et al., 2022",,2017,"Associated seismicity, demo project only",2010-2017,"Sowi?d?a? et al., 2022",Abandoned,"Sowi?d?a? et al., 2022","Doublet
+PX-1: 4362m
+PX-2: 4208m",,,"Granodiorite (Sowi?d?a? et al., 2022)
+Granite (Kang et al., 2022)","Igneous (Granite, granodiorite)",,,"Greenfield (Wertich et al., 2018);
+Petrothermal (Breede et al., 2015)",,CRF,Hot Water Dominated (HWS),"Sowi?d?a? et al., 2022; Luo et al., 2023",Hydraulic,"Pollack et al., 2021",,4362,,"Jiang et al., 2023",,,,"41 C/km (Sowi?d?a? et al., 2022)",,,47,"Jiang et al., 2023",,1.5,,,"Lu, 2018",,,,,,,,,,"$38M / $16M gov't subsidy (Wertich et al., 2018)
+43 trillion KRW, 40% gov't, 60% industry",,,,,5.5,5.5 (2017),"Sowi?d?a? et al., 2022","Well PX-2 injectivity improved from 0.104 to 0.281 kg/s*bar (Luo et al., 2023)","(Breede et al., 2015; Deliverable D7.8: Final Report on DESTRESS Site Access Program, 2020; Diaz et al., 2018; Ellsworth et al., 2019; Grigoli et al., 2018; Jiang et al., 2023; Kang et al., 2022; Luo et al., 2023; Pollack et al., 2021; Sowi?d?a? et al., 2022; Wertich, Tiewsoh, & Tiess, 2018; Yu, 2022)",1/1/2025,4/10/2025,,
+78,Poplar Dome,"Roosevelt County, MT",USA,"Proposed coproduction in existing oil field, never built",,,,,48.16,-105.19,"Blue Mtn Technology, Ballard",,,,"Petty, 2006",Commercial,,2006,"Petty, 2006",,,,2006-,,Abandoned,,Existing oil wells w/ stimulation (planned),,,Madison Limestone,Sedimentary (Limestone),,"Petty, 2006","Enhanced HSA (Petty, 2006)",,HSA,Brine,"Petty, 2006",,,"2,600m (est)",,,"Petty, 2006",,135-250,82-129 (planned),,"MIT, 2006",,30-60 (planned),"Petty, 2006",,,,,,,,,,,,,,,,,,,"Hot water and oil production (Petty, 2006)",,,,,"(Susan Petty, 2006; The Future of Geothermal Energy, 2006)",1/1/2025,4/10/2025,,
+104,Project Blanford,UT,USA,Data updates in progress,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4/1/2026,,,
+79,Project Red,"Nye County, NV",USA,"First horizontal next-gen EGS design, added 3.5MWe of commercial output",,Blue Mountain,,,41.00,-118.14,Fervo Energy,"Devon Energy, Canada Pension Plan Investment Board (CPP Investments), Liberty Energy, Macquarie, Grantham Foundation for the Protection of the Environment, Impact Science Ventures, Prelude Ventures,Capricorn, Breakthrough Energy Ventures, Congruent Ventures, 3X5 Partners, Helmerich & Payne,  Elemental Excelerator (fervoenergy.com)","Existing Ormat turbine at Blue Mtn (Ormat, 2008)",,"Fervo Energy, 2023",Commercial,"Norbeck et al., 2024",2022,"Norbeck et al., 2024",2023,,,2023-,"Fervo Energy, 2023",Operating,"Norbeck et al., 2024","2
+34A-22: 3420m (2022)
+34-22: 3417m (2022)",Binary (existing),"Akindipe et al., 2023","Metazoic metasedimentary & igneous (phyllite, quartzite, diorite,  granodiorite)","Metamorphic (phyllite, quartite) and Igneous (diorite, granodiorite)",,"Norbeck et al., 2023","NF (Norbeck et al., 2023)",,CRF,Liquid,"Norbeck et al., 2024",Hydraulic,"McClure, 2023",,3420,991,"Akindipe and Witter, 2025",191,,175,,"Norbeck et al., 2024",,"63 (max), 36 (avg)","Fervo Energy, 2023; Fervo Energy, 2026",,3.5,,1.4,"Akindipe and Witter, 2025; Fervo Energy, 2026",0,0,,"2.5 C over 500 days (Fervo Energy, 2026)",,Google,"Fervo Energy, 2023",,,,"Avg of $11.8M/well (Well1: $994.62/ft, Well2: $1106.74/ft) (Akindipe and Witter, 2025)",12.2,72 & 59,, 1.50 ,"5,200 microseismic events (?1.5M); 
+No events > 2.0M from 2020-2023","Norbeck et al., 2023","1)New wells at Cyrq's existing Blue Mountain geothermal plant, using existing 50 MW power station
+2) Drilling times:
+i)     73-22: 41 days
+ii)    34A-22: 72 days
+iii)   59: 59 days (Norbeck et al., 2023)
+3) While many investors are announced, unclear which of Fervo's projects are supported by each individual investor (fervoenergy.com news releases)
+4) Reinjection at ~75 C (Fervo Energy, 2026)
+5) Avg. water recovery rate: ~70% (Fervo Energy, 2026)","(Akindipe et al., 2023; Akindipe & Witter, 2025; El-Sadi et al., 2024; Fervo Energy, 2023b; Fervo Energy, 2026; Mark McClure, 2023; J. Norbeck et al., 2023; J. H. Norbeck et al., 2024; J. H. Norbeck & Latimer, 2023; Ormat, 2008)",1/1/2025,4/29/2026,"Revised flow, generation",
+80,Qiabuqia EGS,Qinghai,China,Proposed EGS system in region with ~10 exploratory wells. Would be China's 1st EGS demo project,,,,,36.25,100.66,"China Geological Survey, Land & Resources Dept of Qinghai",,,,"Zhai et al., 2023",Demo,"Lei et al., 2019",2013,"Zhai et al., 2023",,,,2013-,,Proposed,"Zhai et al., 2023","4
+GR1: 3705m
+GR2: ~3000m
+DR3: ~3000m
+DR4: ~3000m
+",ORC,,Granite,Igneous (Granite),,"Lei et al., 2019",EGS,,CRN,,,"Hydraulic, Thermal","Pollack et al., 2021",,3705,,,236,,,71 C/km,"Lei et al., 2019",,,,,4 (planned),4-5 (planned),,"Lei et al., 2019",,,,,,,,,,"$30M est (2022 USD) (Zhong et al., 2022)","$13.9M est (2023USD) (Zhai et al., 2023)",14.3,,,,,,"a) Exploring CO2 as fluid
+b) Partially-bridging fracture network
+c)  4-12 MWt ?
+d) Potential for China’s first commercial EGS power
+e) Carbon emissions trading savings: $.79-3M USD estimated","(Lei et al., 2019; Linyou Zhang et al., 2025; Pollack et al., 2021; Yu, 2022; Zhai et al., 2023; Zhang et al., 2022; Zhong et al., 2022)",1/1/2025,4/10/2025,,
+81,Raft River EGS,"Power County, ID",USA,Successful EGS stimulation of underperforming well,,Raft River,,,42.10,-113.38,"U. of Utah, Geoscience Institute, US Geothermal","US DOE (Xing et al., 2024)","Ormat (Power Mag, 2007)",Apex HiPoint Reservoir Engineering,"Ziagos et al., 2013","Commercial Demo;
+Research (JRC, 2015)","Ziagos et al., 2013; DOE, 2023",2012,"Xing et al., 2024",2016,,,2012-,"Xing et al., 2024",Operating,,New sidetrack ST1 drilled off existing RRG-9: 1808m (2012),Existing 13 MW binary  plant,,"Metamorphic (Jones et al., 2011)",Metamorphic and Intrusive,,"Jones et al., 2011; Republic Geothermal, 1984","IF (Ziagos et al., 2013);
+Enhanced HSA (JRC, 2015)","Naturally Fractured Hard Rock (Republic Geothermal, 1984)",CRN,Fluid,"Kamila et al., 2021","Hydraulic, Thermal","Pollack et al., 2021",,1808,,"Xing et al., 2024",139,300,,,"Jones et al,. 2011",,,,,2.5 (added),,2.5,"Richter, 2016",,,,,,,,,,"$10M, incl. $8.6M  DOE subsidy (2013USD) (Wertich 2018)",450K in 1983USD?,1.4,,,1.4,Microseismicity (<1.4) in 2014-2015,"Xing et al., 2024; Bradford et al., 2015","Plan to deepen existing well failed due to well integrity issues, requiring costly side leg
+Previous stimulation experiments conducted in 1979 (Entingh, 2000)","(Bradford et al., 2015; CHPM2030, 2019; DOE, 2023; EERE Success Story—Geothermal Technology Breakthrough in Idaho, 2016; GeoEnergy & Richter, 2016b; IRENA, 2023; Jones et al., 2011; Kamila et al., 2021; Pollack et al., 2021; POWER Magazine, 2007; Republic Geothermal, 1984; Xing et al., 2024; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+82,Rainbow Lake,Alberta,Canada,EGRRS proposed project for heat and power,,,,https://e2eenergysolutions.com/rainbow-lake,58.50,-119.40,E2E Energy Solutions,,,,"E2E Energy Solutions, 2024",Commercial,"E2E Energy Solutions, 2024",2023,"Cariaga, 2023",2028 (planned),,,2028-,"E2E Energy Solutions, 2024",Proposed,"E2E Energy Solutions, 2024",,CHP (planned),"E2E Energy Solutions, 2024",,,,,"Former O&G well, EGRRS=conventional & EGS hybrid (E2E Energy Solutions, 2024)
+NF (Wertich et al., 2018)",,,,,,,,,,,,,,21.3,"Huang et al., 2020",,,,,,,,,,,,,,Rainbow Lake municipality,"E2E Energy Solutions, 2023",,,,,,,"Heat, Power, Lithium, nat gas, carbon capture",,,,"Combo of EGS and conventional, EGRRS, output is Heat, Power, Lithium, nat gas, carbon capture","(E2E Energy Solutions, 2023, 2025; GeoEnergy & Cariaga, 2022a, 2024c; Huang et al., 2020; Wertich, Tiewsoh, & Tiess, 2018)",1/1/2025,4/10/2025,,
+83,Reykjanes,Suðurnes,Iceland,Abandoned attempt to create superhot EGS below hydrothermal reservoir,IDDP-2,,Reykjanes,,63.83,-22.68,HS Orka,"HS Orka, Equinor, Landsvirkjun, OR, Nat'l Energy Authority (Iceland), EU's Horizon 2020",,,"Sigurdsson, 2021",Research,"Sigurdsson, 2021",2016,"Sigurdsson, 2021",,2019,"Loss of circulation, casing failed, production not accessible (Gunnarsson et al., 2024)",2016-2019,"Friðleifsson et al., 2018",Abandoned,"Gunnarsson et al., 2024",IDDP-2 (was RN-15): 4659 m (2017),Existing,,"Basalt, dolerites","Igneous (basalt, dolerites)",Seawater injection,"Friðleifsson et al., 2018",Enhanced Hydrothermal,,HYS,"2 phase, liquid brine-dominated (HH-LDS)
+Supercritical --> superheated steam (Friðleifsson et al., 2018)","Kamila et al., 2021","Thermal, Hydraulic","Sigurdsson, 2021",2507,4659,,"Sigurdsson, 2021",500,290,320,,"Sigurdsson, 2021",,0,,,2-3,2-3,0,"Sigurdsson, 2021",0,0,,,,,,,,,,,"167 (Sigurdsson, 2021)",,,Abundant seismicity ? 2 (2017-2018),"Friðleifsson et al., 2018","Drilling, casing, cementing, coring: 168 days
+An EU DEEPEGS project
+Reservoir recharged with seawater (Friðleifsson et al., 2018)
+While perhaps not officially abandoned, the well is blocked and inaccessible; with research focusing on IDDP-3 (Gunnarsson et al., 2024)","(Friðleifsson et al., 2020; Gunnarsson et al., 2024; Hofmann et al., 2021; Kamila et al., 2021; Pollack et al., 2021; Sigurdsson, 2021)",1/1/2025,4/10/2025,,
+84,Rittershoffen,Alsace,France,Commercial EGS producing direct use heat for nearby biorefinery.,ECOGI,Upper Rhine Graben,URG,https://geothermie.es.fr/decouvrir-nos-centrales/la-centrale-geothermique-de-rittershoffen,48.90,7.94,"ÉS Géothermie (operator)
+ECOGI, Roquette Frères","ÉS Géotermie, Roquette Frères, Caisse des dêpôts",,,"Ravier, 2020",Commercial,"Boissavy et al., 2021",2011,"Baujard et al., 2017",2016,,,2011-,"Boissavy et al., 2021",Operating,"Pollack et al., 2021","2
+GRT-1: 2582m
+GRT-2: 3196m",,,"Granite (Baujard et al, 2017)",Igneous (Granite),"Stable, TDS 100 g/L, scaling inhibitors injected","Ravier, 2020","Regional fault EGS (Trullenque et al., 2018)
+Greenfield (Wertich et al., 2018)","Crystalline basement, fractured",CRN,Fluid,"Boissavy et al., 2021","Thermal, Chemical, Hydraulic","Ravier, 2020",,3196,,"Baujard et al., 2017",177,,168,,"Baujard et al., 2017; Genter, p.c., 2024",,70-80,"Boissavy et al., 2021; Maurer, 2021; Genter, p.c., 2024",,0,,0,,24,24,"Genter, p.c., 2024",,"190 GWh(t) (Geothermie, 2025)",Roquette Frères bio-refinery (Beinheim),"Lacirignola, 2015",,,"55M 2015EUR, 18+6M EUR from ADEME
+$65M 2018USD incl. $47M in gov't subsidies (>70% of total) (Wertich et al., 2018)
+€42M EUR, plus €15M EUR for thermal transport loop  (Genter, p.c., 2024)",,,,"190 mg/L Lithium concentration (Genter, p.c., 2024)",1.7,1.7 (2018); no felt seismicity,"Maurer, 2021","1800-2000 tonnes of Li production/year possible (Genter, p.c., 2024)","(Albert Genter, personal communication, April 14, 2024; Baujard, Genter, et al., 2017; Christian Boissavy et al., 2021; Genter et al., 2023; Guillaume Ravier, 2020; IRENA, 2023; Lacirignola, 2015; Maurer et al., 2021; Mouchot et al., 2019; Pollack et al., 2021; Trullenque et al., 2018; Wertich, Tiewsoh, Tiess, et al., 2018)",1/1/2025,4/10/2025,,
+85,Rosemanowes,"Cornwall, England",UK,Sustained EGS improvements but high water losses.,,,,,50.17,-5.17,"Camborne School of Mines (CSM) (operator), 
+U. Paris","UK Dept of Energy, EC",,,"Breede et al., 2015; Sowi?d?a? et al., 2022",Research,"Sowi?d?a? et al., 2022",1977,"MIT, 2006",1986,1991,">70% water loss (Olver and Law, 2025)",1977-1991,"Reinecker et al., 2021",Concluded,"MIT, 2006","3
+RH-11: 2175m (1980)
+RH-12: 2143m (1980)
+RH-15: 2652m (1983)",,,"Granite
+Igneous (Breede et al., 2013)",Igneous (Granite),,"EGS Energy, 2016","Greenfield, HDR concept
+Petrothermal (Breede et al., 2015)","Non-faulted granite (Reinecker et al., 2021)
+Natural fractures (Mattson and Blankenship, 2018",CRF,Fluid,"Sowi?d?a? et al., 2022",Hydraulic,"Breede et al., 2015",,2652,,"MIT, 2006",79,100,Fell from 80 to 55 C,35 C/km,"Breede et al., 2013; Parker, 1999",,4-15,"MIT, 2006",,,,,,,,,,,,,,,"
+","D&C: RH-11: 1.24 1981GBP, RH-12: 1.24 1981GBP, RH-15: 2.25 1985GBP (Augustine et al., 2006);
+RH-11: 1.51M 2004GBP, RH-12: 1.51M 2004GBP, RH-15: 3.79M 2004GBP (Augustine et al., 2006);
+$4M 2004USD well cost (MIT, 2006); 
+10.53 2004GBP for 3 wells drilling and completion (MIT, 2006);",3.4 + 3.4 + 8.5 = 15.3,,,3.10,"3.1;
+2.0 (1987) (Zang et al., 2014);
+No felt seismicity (Evans et al., 2012)","Breede et al., 2015","Phase 1 ran from 1977-1980 at 300m depth, Phase 2 from 1980-1988 at ~2000m (Parker, 1999)","(Augustine et al., 2006; Breede et al., 2013, 2015; EGS Energy Ltd., 2016; Evans et al., 2012; Mattson & Blankenship, 2018; Olver & Law, 2025; Parker, 1999; Reinecker et al., 2021; Sowi?d?a? et al., 2022; Stafford, 2010; The Future of Geothermal Energy, 2006; Zang et al., 2014; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+86,Salak,West Java,Indonesia,A decade of various stimulation efforts with varying success,,,Cianten Caldera; Salak (Awibengkok),,-6.74,106.65,Star Energy,,,,"Yoshioka et al., 2019",,,"2004, 2008, 2012","Pollack et al., 2021",,,,2004-,,Operating,"Richter, 2020","5+ wells stimulated
+Awi 18-1
+Awi-3
+Awi 11-6OH
+Awi 11-5",,"Pasikki et al., 2010",Pyroclastics (volcanics) & sedimentary,"Igneous (Pyroclastics), Semimentary",Benign,"Yoshioka et al., 2019; Golla et al., 2020","NF (Yoshioka et al., 2019)","Naturally fractured reservoir (Pasikki et al., 2010)",CRN,"Liquid Dominated System;
+HH-LDS (Rivera Diaz et al., 2016)","Yoshioka et al., 2019","Thermal, Chemical, Hydraulic","Pollack et al., 2021",,2939,,"Yoshioka et al., 2019",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Awi 18-3 injectivity improved from 0.64 - 1.37 kg/s*bar
+Awi-3 injectivity improved from 0.55 - 2.19 kg/s*bar (Luo et al., 2023)","(GeoEnergy & Richter, 2020; Golla et al., 2020; Luo et al., 2023; Pasikki et al., 2010; Pollack et al., 2021; Rivera Diaz et al., 2016; Yoshioka et al., 2019)",1/1/2025,4/10/2025,,
+87,Schneeberg (GIGS),Saxony,Germany,"Abandoned research project, although some exploration continues",Roter Kamm,,Roter Kamm,,50.60,12.60,Federal Institute for Geoschiences & Nat. Resources (BGR),BMWi,,,"Richter, 2019",Research,"Richter, 2019",2017,"Richter, 2019",,2019,"Too costly & mining risks (Richter, 2019)",2017-2019,"Richter, 2019",Abandoned,"Richter, 2019",Silberberg1: 5000m research borehole (planned and cancelled),,,Granite,Igneous (Granite),,"Richter, 2019",EGS,Crystalline basement,CRF,,,Hydraulic,"Pollack et al., 2021",,"5,000 (planned)",,"Richter, 2019",,180-200 (planned),,,"Wagner et al., 2015",,,,,,,,,,,,,,,,,,"€40-50M projected cost (2019 EUR) (Richter, 2019)",,,,,,,,"New exploration project underway, unclear if it will be EGS (Richter, 2023)"," (GeoEnergy & Cariaga, 2023b; GeoEnergy & Richter, 2019; Pollack et al., 2021; Think GeoEnergy & Richter, 2019; Tiefe Geothermie, 2010; Wagner et al., 2015)",1/1/2025,4/10/2025,,
+88,SDS Dikili EGS,?zmir,Turkey,"Proposed 1st EGS in Turkey, although remains in planning after 14 years",Kozak,,Dikili-?zmir,,39.30,27.00,SDS Energy,,,,"Hou et al., 2015",Pilot,"Hou et al., 2015",2010,"Hou et al., 2015",,,,2010-,,Proposed,"Mertoglou et al., 2021",,,,Kozak granodiorite,Igneous (Kozak granodiorite),High Na + K and SO4 ionic species,"Hou et al., 2015","Hot dry rock system (Turan et al., 2021)",,CRF,,,Hydraulic (planned),"Hou et al., 2015",,"2,500 (planned)",,"Hou et al., 2015",,130,,"70 C/km (Hou et al., 2015)","Mertoglu et al., 2021",,,,,,,,,,,,,,,,,,,,,,,,,,,"(Hou et al., 2015; Mertoglu et al., 2021; Turan et al., 2021)",1/1/2025,4/10/2025,,
+89,SE Geysers,"Sonoma County, CA",USA,Abandoned project due to wellbore collapse and seismicity risks,,The Geysers,The Geysers,,38.75,-122.70,"NCPA, Altarock",,,,"AltaRock, 2013",Demo/Pilot,"JRC, 2015; AltaRock, 2013",2008,"Breede et al., 2013",,2009,"Drilling difficulties, wellbore collapse, seismicity (Breede et al., 2013)",2008-2009,"Breede et al., 2013",Abandoned,"Breede et al., 2013",,,,"Greywacke; Felsite (Altarock, 2013)","Sedimentary (Greywacke), Igneous (Felsite)",,"Breede et al., 2013","Enhanced hydrothermal; Enhanced HSA (JRC, 2015)","Felsite below steam reservoir (Altarock, 2013)",CRN,"2 phase, vapor-dominated (VDS)","Rivera Diaz et al., 2016",Hydraulic,"Pollack et al., 2021",,1341,,"Altarock, 2013",,,,,,,,,,,,,,,,,,,,,,,,"e7: $7M (2013USD)  (AltaRock, 2013)",9.5,,,4.6,4.6,"Rathnaweera et al., 2020",E7 workover: was deepened by 3000 ft and expanded; Well of Opportunity program,"(AltaRock Energy, Inc, 2013; Breede et al., 2013; Petty, 2014; Pollack et al., 2021; Rathnaweera et al., 2020; Rivera Diaz et al., 2016; Sigfússon & Uihlein, 2015b)",1/1/2025,4/10/2025,,
+90,Seltjarnarnes,Höfuðborgarsvæðið,Iceland,Successful stimulation with enhanced flow,,,Seltjarnarnes,,64.15,-21.99,Hitaveita Seltjarnarnes,,,,"Tulinius et al., 1996",Commercial,,1994,"Tulinius et al., 1996",,,,1994-,,Operating,,"Existing Prod well SN-12: 2,714m (1994) (Axelsson and Bjornsson, 2006)",,,Basaltic lavas,Igneous (basalt),High salinity,"Tulinius et al., 1996",Enhanced hydrothermal,,HYS,"Fluid;
+HWS (Luo et al., 2023)","Tulinius et al., 1996",Hydraulic,"Pollack et al., 2021",2714,2714,,"Axelsson and Bjornsson, 2006",140,80-140,107,,"Tulinius et al., 1996",1.5,35,"Tulinius et al., 1996",,0,,,,,,,,,,,,,,,,,,,,,"Well SN-12 injectivity improved from 0.1 - (5-8) kg/s*bar (Luo et al., 2023)","(Axelsson et al., 2006; Luo et al., 2023; Pollack et al., 2021; Tulinius et al., 1996)",1/1/2025,4/10/2025,,
+91,Soda Lake,"Churchill County, NV",USA,EGS stimulation appears to have improved production,,,,https://cyrqenergy.com/energy-plant-locations/,39.56,-118.84,Magma Energy; Cyrq,,,,"Ohren et al., 2011; Cyrq Energy, 2025",Commercial,"Cyrq Energy, 2025",2011,"Pollack et al., 2021",,,,2011-,,Operating,"Cyrq Energy, 2025","4 stimulated:
+81-33: 2240m (1991)
+45A-33:1362m (2009)
+41B-33: 2742m (2009)
+25A-33:1829m (1991)
+(Ohren et al., 2011)",Binary (existing),"Cyrq Energy, 2025",Volcanic,Igneous (Volcanic),,"Echols et al., 2011",IF,,,Water (HWS),"Kamila et al., 2021","Explosive, Thermal","Pollack et al., 2021; Ohren et al., 2011",2741,2741,,"Bakar and Zarrouk, 2018",199,,169,,"Ohren et al., 2011; Bakar and Zarrouk, 2018",,,,,,,,,,,,,,Univ. of Utah via Rocky Mtn Power,"Cyrq Energy, 2025",,,,,,,,,,,"Deflagration increased well 25A-33 permiability by 2 orders of magnitude (Ohren et al., 2011)","(Bakar & Zarrouk, 2018; Cyrq Energy, 2025; Echols et al., 2011; Kamila et al., 2021; Ohren et al., 2011; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+92,Soultz-sous-Forêts,Alsace,France,"First commercial EGS plant, operating since 2016",,Upper Rhine Graben,,https://geothermie.es.fr/decouvrir-nos-centrales/la-centrale-geothermique-de-soultz-sous-forets,48.94,7.87,"ES Géothermie (operator),
+EEIG Heat Mining (owner),
+EnBW, EC collaboration","European Commission (EC), Energy Ministries of France, Germany, and UK. (Ziagos et al., 2013)","Turboden (Richter, 2016)",Bestec,"Geothermie, 2025; Ziagos et al., 2013",Pilot/Commercial,"Boissavy et al., 2021",1986,"Maurer, 2021",2016,,,1986-,"Boissavy et al., 2016",Operating,"Geothermie, 2025","3
+GPK-1: 3500m
+GPK-2: 5057m
+GPK-3: 5101m
+GPK-4: 5258m",ORC,"Boissavy et al, 2021","Granite
+Igneous (Breede et al., 2013)",Igneous (Granite),"96 g/L salinity, corrosion, scaling inhibitors injected","Kang et al., 2022","Greenfield (Wertich et al., 2018);
+R&D->HDR->EGS concept (Trullenque et al., 2018);
+Petrothermal (Breede et al., 2015)","Hard crystalline;
+Crystalline (Boissavy et al., 2021);
+Fractured Crystalline Rock (Bestec, 2008);
+Hydroshearing dominant (Riffault et al., 2018)",CRN,"Brine, HWS","Boissavy et al., 2021; Luo et al., 2023","Hydraulic, Chemical, Thermal","Baujard et al., 2021",,5270,,"Baujard et al., 2021",209,165,150,"100 C/km (Baujard et al., 2021)","Breede et al., 2013; Genter p.c., 2024; MIT, 2006; Baria et al., 2006",,"30-60
+30 (Maurer, 2021)","Sowi?d?a? et al., 2022",,1.8,,1.7,"Genter, p.c., 2024",13,,"Genter, p.c., 2024",,"12 GWHt (Geothermie, 2025)",EDF,"Genter, p.c., 2024",€246 EUR/MWh (FIT),"Genter, 2021","$94M 2009USD (Wertich et al., 2018)","$5.2M (2004USD) to 5260m =  $989/m (MIT, 2006)
+$6.88M (2004USD) to 5100m = $1349/m (MIT, 2006)
+~$1,166/m (2004USD)",8.7 + 10.7 = 19.4,,"173 mg/L Lithium concentration (Geothermie, 2025); Lithium carbonate extraction started in 2021",2.9,"1.9, 1.6 from GPK1 stimulation (1993);
+2.6 from GPK2 stim (2000);
+2.9 from GPK3 stim (2003);
+2.2, 2.3, 2.3, 2.7 from GPK4 stim (2004/2005);
+1.7 (2017) (Maurer, 2021)","Zang et al., 2014","UK invested in Soultz when it closed Rosemanowes;
+Well GPK-1 injectivity improved from 0.09 to 0.4 kg/s*bar (Luo et al., 2023);
+FIT in place for 15 years (€246 EUR/MWh),
+173 mg/L Lithium concentration in brine, Lithium carbonate extraction since 2021 (Genter, p.c., 2024);
+Detailed log of M>2.3 seismic events at (Grünthal, 2014)","(Albert Genter, 2021, personal communication, April 14, 2024; Baria et al., 2006; Baujard et al., 2021; BESTEC GmbH, 2018a; Boissavy et al., 2016; Breede et al., 2013; Christian Boissavy et al., 2021; F. H. Cornet, 2021; ÉS Géothermie, 2025; Genter et al., 2023; GeoEnergy & Richter, 2016c; Grünthal, 2014; Heidinger, 2010; IRENA, 2023; Jung, 2013; Kang et al., 2022; Luo et al., 2023; Maurer et al., 2021; Mouchot et al., 2019; Riffault et al., 2018; Schindler et al., 2010; Schmittbuhl et al., 2021; Sowi?d?a? et al., 2022; The Future of Geothermal Energy, 2006; Trullenque et al., 2018; Wertich, Tiewsoh, Tiess, et al., 2018; Zang et al., 2014; Ziagos et al., 2013)",1/1/2025,4/10/2025,,
+93,South Hungarian EGS (SHEGSDP),"Békés, Battonya",Hungary,Suspended plans for first EGS in Hungary,Ferencszállás;; Szeged; Bettonya,,,,46.29,21.02,"NER300, Hungarian Ministry of Nat'l Development,, EU. EU-FIRE, Mannvit (COWI)",NER300,,,"Breede et al., 2015",Commercial,"Breede et al., 2015",2012,"Breede et al., 2015",,2018,,2012-2018,"Nádor et al., 2019",Abandoned,"Nádor et al., 2019",~10 planned (3000-3500m),"ORC (was planned)
+CHP (Breede et al., 2015)",,"Granite, granodiorite, gneiss, serpentinite, mylonite, and quartzite (Ádám and Cladouhos, 2016)","Igneous (Granite, granodiorite, gneiss, serpentinite, mylonite, quartzite)",,"Ádám and Cladouhos, 2016","EGS
+Petrothermal (Breede et al., 2015)",,CRF,,,Hydraulic,"Pollack et al., 2021",,"3,500 (planned)",,"Ádám and Cladouhos, 2016",,170-180,170 (planned),,"Ádám and Cladouhos, 2016",,280 (total planned for 10 well project),"Ádám and Cladouhos, 2016",,,,,,,,,,,,,,,"$140M (2014 USD) total (Rojas, 2014)
+Project missed online by 2015 deadline for $51 M EU funding (Richter, 2014)
+EU funding of up to €116M EUR not received. Closed 2018. (Interreg EU, 2021)
+Awarded up to €39.3M EUR from EU (Pollack, 2021)",,,,,,,,"Projected cost $140M (2014USD) (Rojas, 2014)","(Ádám & Cladouhos, 2016; Breede et al., 2015; GeoEnergy & Richter, 2012; Interreg EU, 2018; Nádor et al., 2019; Pollack et al., 2021; Rojas, 2014; Toth & Nádor, 2023)",1/1/2025,4/10/2025,,
+94,Southampton,Hampshire,UK,EGS/HSA?,,,,,50.90,-1.41,Southampton Geothermal Heating Co (SGHC); Cofely District Energy,,,,"Breede et al., 2015; Lund and Toth, 2021",,,1981,"Breede et al., 2015",1987,2020,District Heating failure (unrelated to geothermal project),1981-2020,"Abesser et al., 2023",Abandoned,"Abesser et al., 2023",single well,"CHP, district heating","Breede et al., 2015",Triassic Sherwood Sandstone,Sedimentary (Triassic Sherwood sandstone),,"Abesser et al., 2023","Enhanced HSA (Breede et al., 2015)",,HSA,Brine,"Abesser et al., 2023",,,,1800,,"Breede et al., 2015",76,,76,,"Abesser et al., 2023",,35,"Breede et al., 2015",,2.7,,,"Breede et al., 2015",23,,"Breede et al., 2015",,,,,,,,,,,,,,,Also 10.5 MWth chilled water,"(Abesser et al., 2023; Breede et al., 2015; J. W. Lund & Toth, 2021)",1/1/2025,4/10/2025,,
+95,St Gallen,St Gallen,Switzerland,Abandoned effort due to poor flow rates,,,Molasse Basin,https://www.geothermie.stadt.sg.ch/aktuell/uebersicht.html,47.45,9.32,"Operator: ITAG Tiefbohr
+City of St. Gallen, Sankt Galler Stadwerke",,,,"Breede et al., 2015",Commercial,"JRC, 2015",2009,"Breede et al., 2015",,2014,"Pump failure, poor flow rates, induced seismicity",2009-2014,"Breede et al., 2015",Abandoned,"Breede et al., 2015",GT1: 4450m (2013),,,"Malm, shell limestone
+Carbonate (Kang et al., 2022)
+Sedimentary claystone (Wolfgramm et al., 2015)",,25 g/L salinity,,"Enhanced HSA (Breede et al., 2015; Hirschberg et al., 2015)",Faulted target,HSA,Fluid,"Wolfgramm et al., 2015","Hydraulic, Chemical","Pollack et al., 2021",,4450,,"Wolfgramm et al., 2015",145,130-150,95,,"JRC, 2015; Wolfgramm et al., 2015",,6,"JRC, 2015",,,,,,,,,,,,,,,"160M 2013CHF (Mateeva, 2013)","38M 2019CHF (Saar, 2019)",36.5,"124 (Wolfgramm et al., 2015)",,3.6,3.6,"Liu et al., 2024",Pump failure and induced seismicity stopped project,"(Breede et al., 2015; Hirschberg et al., 2014; Kang et al., 2022; Kumari & Ranjith, 2019; Liu et al., 2024; Mateeva, 2013; Pollack et al., 2021; Saar, 2019; Sigfússon & Uihlein, 2015b; Wolfgramm et al., 2015)",1/1/2025,4/10/2025,,
+96,St Johns Dome,"Catron County, NM",USA,"CO2 geofluid trial, unclear if completed",,,,,34.30,-109.02,"Greenfire, U. of UT",US DOE,,,"Eastman and Muir, 2012",Research,"Eastman and Muir, 2012",2010,"Eastman and Muir, 2012",,,,2010-,,In Development,,~2000m,,,Granitic,Igneous (Granite),,"Eastman and Muir, 2012","EGS (Eastman and Muir, 2012)","Weathered and faulted granites (Eastman and Muir, 2012)",CRN,CO2 (planned),"Eastman and Muir, 2012",,,,1981 (planned),,"Eastman and Muir, 2012",,,,,,,,,,1-2 (planned),1-2,,"Eastman and Muir, 2012",,,,,,,,,,,,,,,,,,,"(Eastman & Muir, 2012)",1/1/2025,4/10/2025,,
+97,ST1 Otaniemi,Espoo,Finland,"Deep pilot project for EGS district heat, cancelled due to minimal fluid flow",ST1 Deep Heat Project,,,,60.19,24.83,ST1,,,,"Kukkonen et al., 2023",Commercial Pilot,"Kukkonen and Pentti, 2021",2014,"Kukkonen et al., 2023",,2022,Lack of fluid flow and not commercially viable,2014-2022,"Kukkonen et al., 2023",Abandoned,"Kukkonen et al., 2023","2 - Deviated
+OTN-2: 6213m (2017)
+OTN-3: 6400m (2017)
+OTN-1: 2000m (2005 pilot)",,,"Gneiss, Mica, Amphibolite, granitic
+Granite (Kang et al., 2022)","Igneous (Granite, gneiss, mica, amphibolite)",,"Kukkonen and Pentti, 2021","Deep EGS (Kukkonen and Pentti, 2021)",,CRF,Fluid,"Kukkonen and Pentti, 2000",Hydraulic,"Pollack et al., 2021",,6400,,"Kukkonen et al., 2023",110,130 (expected),,"17 C/km (Kukkonen and Pentti, 2021)","Kukkonen and Pentti, 2021",,3,"ST1, n.d.",,0,,,,20-40 (planned),0,"Kukkonen et al., 2023",,,,,,,,,,"246 for first well (Cardoe et al., 2021)",District Heat only,1.8,1.8,"Kang et al., 2022",,"(Cardoe et al., 2021; Kang et al., 2022; I. Kukkonen & Pentti, 2021; I. T. Kukkonen et al., 2023; Pollack et al., 2021; ST1, 2020)",1/1/2025,4/10/2025,,
+98,Sumikawa,Akita,Japan,Cold-water stimulation with modest productivity improvements,,,Sumikawa,,39.98,140.78,Mitsubishi,,,,"Kitao et al., 1990",Commercial,"Kitao et al., 1990",1989,"Kitao et al., 1990",1995,,,1989-,,Operating,"Pollack et al., 2021","Stimulation of SA-1 (2002m), SA-2 (2005m), SA-4 (2009m), all production wells (Christi et al., 2025)",,,Andesite,Igneous (Andesite),,"Kitao et al., 1990","Enhanced Hydrothermal (Kitao et al., 1990)",Natural fractures present,HYS,"2 phase, vapor-dominated (VDS)","Kamila et al., 2021; Luo et al., 2023)",Hydraulic (cold water),"Kitao et al., 1990",,2009,,"Kitao et al., 1990",~325,,,,"Kitao et al., 1990","SA-1: 9.3
+SA-2: 7.6
+SA-4: 6.7","SA-1: 13.7
+SA-2: 7.3
+SA-4: 6.9","Kitao et al., 1990",,,,,,,,,,,,,,,"Stimulation: 34M (1990 YEN), approx 5M (1990 YEN) per well (Kitao et al., 1990)",,,,,,,,"Well SA-1 injectivity index improved from 0.9 to 2.0 kg/s*bar (Luo et al., 2023)","(Christi et al., 2025; Kamila et al., 2021; Kitao et al., 1990; Kumari & Ranjith, 2019; Luo et al., 2023; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+99,Tiwi,Albay,Philippines,Repeated stimulation to improve injectivity and remove scaling,,Tiwi,,,13.46,123.64,"Chevron, Unocal",,,,"Richter, 2009",Commercial,,2000,"Ontoy et al., 2003",2000,,,2000-,,Operating,,"Existing Nag-67: 2114m (Christi et al., 2025)",Existing,,,,Scaling issues,"Ontoy et al., 2003","Enhanced Hydrothermal (Balin, 2024)",,HYS,"2 phase, Liquid dominated (MH-LDS)","Ontoy et al., 2003",Chemical,"Ontoy et al., 2003",,2114,,"Ontoy et al., 2003",310,260,,,"Ontoy et al., 2003",25.2,113.4,"Ontoy et al., 2003",,,,,,,,,,,,,,,,,,,,,,,,"(Balin, 2024; Christi et al., 2025; GeoEnergy & Richter, 2009a; Ontoy et al., 2003; Pollack et al., 2021)",1/1/2025,4/10/2025,,
+100,United Downs,"Cornwall, England",UK,"Power, heat, & lithium production, expected online in 2025",UDDGP,,,https://gel.energy/about/united-downs/,50.23,-5.17,Geothermal Engineering Ltd. (GEL),"European Regional Development Fund, Cornwall Council, Kerogen Capital (~9-12M 2023GBP), Thrive Renewables plc. (5.8M 2023GBP)",Exergy,"Exergy (EPC), Baker Hughes (GEL Energy, 2024; Olver and Law, 2025)","Reinecker et al., 2021; Olver and Law, 2025; Thrive Renewables, 2024; GEL, 2024",Commercial,"Breede et al., 2015","2018 (Olver and Law, 2025)
+2010 (Breede et al., 2015)","Olver and Law, 2025; Breede et al., 2015",2025,,,2018-,"Olver and Law, 2025",In Development,"Olver and Law, 2025","2 - Deviated
+UD-1: 5275m (2018)
+UD-2: 2393m (2019)
+",ORC,"Olver and Law, 2025",Radiogenic granite batholith,"Igneous (Radiogenic granite, batholith)",,"GEL, 2025","Deep HDR, CHMP, CHP
+Petrothermal (Breede et al., 2015)","Fractured geothermal Reservoir along fault zone (Reinecker et al., 2021)
+Faulted and fractured granitic",CRN,Fluid,"Reinecker et al., 2021",Hydraulic,"Olver and Law, 2025",,5275,,"Olver and Law, 2025",188,,"165
+175 (planned) (Reinecker et al., 2021)",,"Olver and Law, 2025; Reinecker et al., 2021",,20 (current) - 40 (planned),"Farndale and Law, 2022",,5,3-5,"3 (Olver and Law, 2025)","Abesser et al., 2023",12,12,"Abesser et al., 2023",,,Ecotricity (power) and Cornish Geothermal Distillery (heat),"Abesser et al., 2023; Richter, 2021",,,"18M 2017GDP phase, incl. 13M 2017 GDP  gov't subsidy. (Ledingham et al., 2019)
+Separate 22M GBP from UK Green Heat Network fund to connect plant to proposed  Langarth Garden Village community. (Triple Point Heat Networks, n.d.)",,,"31 (for UD-2) (Farndale and Law, 2022)","Power, heat, lithium (GEL, 2025))
+290-330 ppm Lithium concentrations (Olver and Law, 2025). 
+Future: plans for 20 MWe and 23,000 tpa Direct Lithium Extraction (Olver and Law, 2030",2.07,2.07 or less,"Reinecker et al., 2021","1) Funding: European Regional Development Fund (pre-Brexit?), Cornwall, private, other
+2) Community Acceptance studies: Gibson et al (2020), Langdon et al (2020) and Tirotto et al (2020).
+3) Planned lithium extraction (220 mg/L)
+4) UD-1: ROP reached 24m/hr, avg of 8m/hr (to first 700m)
+5) UD-2: ~31 days of drilling","(Abesser et al., 2023; Breede et al., 2015; Engineering, 2023; Farndale & Law, 2022; GEL Energy, 2024; Ledingham et al., 2019; Ledingham & Cotton, 2020; Olver & Law, 2025; Reinecker et al., 2021; Thrive Renewables, n.d.; Triple Point Heat Networks, n.d.)",1/1/2025,4/10/2025,,
+101,Unterhaching,Bayern,Germany,"HSA project with chem stimulation. Power output discontinued due to costs, finally abandoned.",,,Molasse Basin,https://geothermie-unterhaching.de,48.02,11.62,"Geothermie Unterhaching, Rödl & Partner",,,,"Breede et al., 2015",Commercial,"JRC, 2015",2004,"Liu et al., 2024",2007,2018,,2004-2018,"ARENA, 2014",Abandoned,"Richter, 2018","Gt Uha1a (2004)
+GT Uha2 (2007)",Kalina CHP,"Liu et al., 2024","Limestone, dolomite","Sedimentary (Limestone, dolomite)",,"Wolfgramm et al., 2007","Enhanced HSA (Breede et al., 2015)","Faulted (Wolfgramm et al., 2007)",HSA,Fluid,"Kamila et al., 2021",Chemical,"Wolfgramm et al., 2007",,3864,,"Wolfgramm et al., 2007",123.3,123.7,134,,"Breede et al., 2013; Wolfgramm et al., 2007; GEOTIS, 2022",,120-140,"Wolfgramm et al., 2007, Breede et al., 2013; GEOTIS, 2022; Evans et al., 2012",,3.36,,3.36,"Breede et al., 2013",38,38,"Breede et al., 2013; GEOTIS, 2022",,183.7 GWht/yr,Local community (heat) and grid (power),,€0.23EUR(2015)/kWh (FIT),"B. Richter, 2015",,,,,Power and heat,2.3,"2.3, plus 3 between 2.1-2.4 (2008);
+7 between 0.7-2.1 (2009);
+Seismicity felt (Evans et al., 2012)","Evans et al., 2012","Feed-in tariff: €0.23EUR/kWh (2015 EUR) (B. Richter, 2015)
+In 2018, power plant closed as power sales not economic (but heat sales were profitable);
+District heat output from 2007, power output from 2009 (Evans et al., 2012);","(ARENA, 2014b; Breede et al., 2013, 2015; Evans et al., 2012; GeoEnergy, 2018, 2018; GEOTIS, 2022a; Kamila et al., 2021; Liu et al., 2024; Wolfgramm et al., 2007)",1/1/2025,4/10/2025,,
+102,Vendenheim/ Georhin,Strasbourg,France,Abandoned due to seismicity,"Fonroche, Georhin",,,,48.67,7.80,"Developer: Fonroche Geothermie
+Georhin Geothermie",,,,"Boissavy et al., 2021",Commercial,,2017,"Sanjuan et al., 2021",,2021 (shut in),Shut-in due to induced seismicity (3.9),2018-2021,"Fiori et al., 2023",Abandoned,"Fiori et al., 2023","2
+VDH-GT1: 5408m (2018)
+VDH-GT2: 6312m (2018)",ORC,"GEODEEP, 2020",Granitic,Igneous (Granite),TDS: 100 g/l,"Sanjuan et al., 2021",EGS,Crystalline basement,CRF,,,,,,6312,,"DEEPEGS, 2020",200,225,,,"Peter-Borie et al., 2019; Sanjuan, 2021",,125,"DEEPEGS, 2020",,10 (planned),,,"DEEPEGS, 2020",? 40 (planned,,"DEEPEGS, 2020",,,,,,,,,,,"Heat for fish farming (DEEPEGS, 2020) and possible lithium (planned)",3.9,"3.9 (2020); 
+2.8, 2.3, 2.2, 2.1 (2020)","Fiori et al., 2021","EU DEEPEGS project; 
+There is debate on whether seismicity was induced (Richter, 2022)","(Christian Boissavy et al., 2021; DEEPEGS, 2020; Fiori et al., 2023; GEODEEP, 2020; Peter-Borie et al., 2019; Wertich, Tiewsoh, Tiess, et al., 2018)",1/1/2025,4/10/2025,,
+103,Yakedake,Gifu,Japan,Early fracture testing project,MITI HDR Project,,,,36.20,137.60,"MITI, NEDO",,,,"Yamaguchi et al., 1984; Tomita et al., 1988",Research,,1978,"Tomita et al., 1988",,1984,,1978-1984,"Tomita et al., 1988",Concluded,"Tomita et al., 1988","2
+HY: 300m (1980)
+HY2: (1982) 
+Yamaguchi et al., 1984",,,Sedimentary,Sedimentary,,"Kuriyagawa, 1987","Enhanced HSA (Kuriyagawa, 1987)",,HSA,,,Hydraulic,"Yamaguchi et al., 1984",,300,,"Yamaguchi et al., 1984",180,,N/A,,"Yamaguchi et al., 1984",,N/A,,,0,,,,0,,,,,,,,,,,,,,,,,,"(Kobayashi, 1982; Kuriyagawa, 1987; Tomita et al., 1988; Yamaguchi et al., 1984)",1/1/2025,4/10/2025,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
