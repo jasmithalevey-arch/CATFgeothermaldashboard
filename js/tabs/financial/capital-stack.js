@@ -7,6 +7,11 @@ window.FinancialSections.capitalStack = function (el) {
       year: '2025',
       url: 'https://atb.nlr.gov/electricity/2025/geothermal',
     },
+    schlumbergerGeothermalEconomics: {
+      author: 'Schlumberger Business Consulting',
+      year: '2008',
+      url: 'https://www.smu.edu/-/media/site/dedman/academics/programs/geothermal-lab/documents/oil-and-gas-publications/schlumberger_improving_the_economics_of_geothermal_development.pdf#page=6',
+    },
     fervoSeriesC: {
       author: 'Fervo Energy',
       year: '2024',
@@ -287,6 +292,13 @@ window.FinancialSections.capitalStack = function (el) {
       note: 'Conservative / Moderate / Advanced; same rates for development and stimulation',
       status: 'modeled',
       citation: sources.atb,
+    },
+    {
+      label: 'Historical hydrothermal project IRR (not EGS)',
+      value: '10.95%',
+      note: 'Figure 9 models a 50 MW flashed-steam hydrothermal plant (circa 2008). The paper expects early EGS returns to be lower but gives no numeric EGS IRR; this is not an EGS return or current forecast.',
+      status: 'historical',
+      citation: sources.schlumbergerGeothermalEconomics,
     },
   ];
 
@@ -584,6 +596,7 @@ window.FinancialSections.capitalStack = function (el) {
     actual: 'Actual / reported',
     target: 'Target',
     modeled: 'Modeled forecast',
+    historical: 'Historical source model',
     undisclosed: 'Not disclosed',
     'not-applicable': 'Not applicable',
   };
@@ -1074,9 +1087,9 @@ window.FinancialSections.capitalStack = function (el) {
         <aside class="cs-card">
           <div class="cs-card-heading">
             <div><h3>EGS resource and cost drivers</h3></div>
-            <span class="cs-pill">NLR 2025 ATB</span>
+            <span class="cs-pill">Mixed sources</span>
           </div>
-          <div class="cs-metrics" aria-label="EGS cost metrics">
+          <div class="cs-metrics" aria-label="EGS cost and historical return metrics">
             ${sourceMetrics.map((metric) => `
               <article class="cs-metric">
                 ${statusMarkup(metric.status)}
@@ -1087,7 +1100,7 @@ window.FinancialSections.capitalStack = function (el) {
               </article>
             `).join('')}
           </div>
-          <p class="cs-metrics-note">ATB cost ranges are modeled resource estimates, not project quotes. Near-term EGS costs combine recent commercial drilling and completion costs with modeled improvements; future costs are projections.</p>
+          <p class="cs-metrics-note">ATB cost ranges and scenario assumptions are modeled resource estimates, not project quotes. The historical hydrothermal IRR is a separate source reference, not an EGS forecast.</p>
           <div class="cs-nav">
             <p class="cs-eyebrow">Navigate the stack</p>
             <div class="cs-layer-list" role="group" aria-label="Capital provider categories">
