@@ -23,7 +23,10 @@ Dashboard.registerTab({
       sections.forEach(s => { s.hidden = s.id !== id; });
       buttons.forEach(b => b.setAttribute('aria-selected', String(b.dataset.target === id)));
       // Charts drawn while hidden have no width, so resize any that are now visible
-      container.querySelectorAll(`#${id} .js-plotly-plot`).forEach(p => Plotly.Plots.resize(p));
+      requestAnimationFrame(() => {
+        container.querySelectorAll(`#${id} .js-plotly-plot`)
+          .forEach(p => Plotly.Plots.resize(p));
+      });
 
     buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.target)));
     show('cmp-industry');
