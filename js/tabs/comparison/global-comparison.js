@@ -1,10 +1,6 @@
 window.ComparisonSections = window.ComparisonSections || {};
 
-Dashboard.registerTab({
-  id: 'cmp-global',
-  label: 'Global Comparison',
-  title: 'Global Comparison',
-  render(container) {
+window.ComparisonSections.global = function(container) {
     const pageHeading = container.closest('[role="tabpanel"]')?.querySelector('.panel-title');
     if (pageHeading) pageHeading.style.textAlign = 'center';
 
@@ -657,5 +653,4 @@ Dashboard.registerTab({
       });
     });
 
-  },
-});
+};
