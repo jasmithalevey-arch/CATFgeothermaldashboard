@@ -485,7 +485,7 @@
                          "region":  "Baden-W�rttemberg"
                      },
                      {
-                         "powerCapRef":  "Cariaga, 2024; Fervo, 2026",
+                         "powerCapRef":  "Fervo Energy, 2026",
                          "flowRef":  "Norbeck et al., 2024",
                          "depthRef":  "Akindipe and Witter, 2025",
                          "resourceTypeRaw":  "EGS, Greenfield (Norbeck et al., 2024)",
@@ -495,7 +495,7 @@
                          "status":  "In Development",
                          "maxBhtC":  229,
                          "hasRecentWells":  true,
-                         "powerCapRaw":  "8-12 (tested); 100 (planned)",
+                         "powerCapRaw":  "GeoBlock 1: 33 MWe; Phase 1: approximately 100 MWe",
                          "operationalYear":  null,
                          "plannedYearHint":  2027,
                          "name":  "Cape Station",
@@ -518,7 +518,7 @@
                          "thermalRef":  "",
                          "maxMeasuredDepthM":  4251,
                          "flowRateLs":  120,
-                         "powerCapMWe":  12,
+                         "powerCapMWe":  33,
                          "plannedHeatMWt":  null,
                          "plantType":  "ORC",
                          "tempRef":  "Akindipe and Witter, 2025; Norbeck et al., 2024; Fervo Energy, 2024",

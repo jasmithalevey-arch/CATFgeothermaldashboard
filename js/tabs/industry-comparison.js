@@ -1568,7 +1568,7 @@ Dashboard.registerTab({
                 }
               : kpi.chartType === 'capacity'
                 ? {
-                    range: [100, 0],
+                    range: [0, 100],
                     dtick: 20,
                     ticksuffix: '%',
                     title: { text: 'Capacity Factor (%)', font: { size: 11 } },

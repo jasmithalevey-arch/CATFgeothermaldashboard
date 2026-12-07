@@ -76,6 +76,7 @@ window.ComparisonSections.global = function(container) {
 
     const mapFrame = document.createElement('div');
     mapFrame.style.position = 'relative';
+    mapFrame.style.containerType = 'inline-size';
     mapFrame.style.width = '100%';
     mapFrame.style.aspectRatio = '1472 / 720';
     mapFrame.style.overflow = 'hidden';
@@ -103,21 +104,21 @@ window.ComparisonSections.global = function(container) {
     mapLegend.setAttribute('role', 'group');
     mapLegend.setAttribute('aria-label', 'Subsurface Temperature at 3000 meters');
     mapLegend.style.position = 'absolute';
-    mapLegend.style.left = '12px';
-    mapLegend.style.bottom = '12px';
+    mapLegend.style.left = 'clamp(4px, 1cqw, 12px)';
+    mapLegend.style.bottom = 'clamp(4px, 1cqw, 12px)';
     mapLegend.style.zIndex = '10';
     mapLegend.style.display = 'flex';
     mapLegend.style.flexDirection = 'column';
     mapLegend.style.alignItems = 'flex-start';
-    mapLegend.style.gap = '0.45rem';
-    mapLegend.style.width = '248px';
+    mapLegend.style.gap = 'clamp(0.15rem, 0.6cqw, 0.45rem)';
+    mapLegend.style.width = 'clamp(110px, 20cqw, 248px)';
     mapLegend.style.maxWidth = 'calc(100% - 24px)';
-    mapLegend.style.fontSize = '1.425rem';
+    mapLegend.style.fontSize = 'clamp(0.55rem, 1.2cqw, 1rem)';
     mapLegend.style.lineHeight = '1.2';
     mapLegend.style.boxSizing = 'border-box';
-    mapLegend.style.padding = '0.75rem';
+    mapLegend.style.padding = 'clamp(0.25rem, 0.8cqw, 0.75rem)';
     mapLegend.style.border = '1px solid rgba(255,255,255,0.55)';
-    mapLegend.style.borderRadius = '15px';
+    mapLegend.style.borderRadius = 'clamp(4px, 1cqw, 15px)';
     mapLegend.style.backgroundColor = '#153171';
     mapLegend.style.color = '#ffffff';
     mapLegend.style.boxShadow = '0 2px 8px rgba(0,0,0,0.25)';
@@ -125,15 +126,15 @@ window.ComparisonSections.global = function(container) {
     const mapLegendTitle = document.createElement('strong');
     mapLegendTitle.textContent = 'Subsurface Temperature at 3000 meters';
     mapLegendTitle.style.width = '100%';
-    mapLegendTitle.style.fontSize = '1.5rem';
+    mapLegendTitle.style.fontSize = 'clamp(0.65rem, 1.4cqw, 1.1rem)';
     mapLegend.appendChild(mapLegendTitle);
 
     const mapLegendItems = document.createElement('div');
     mapLegendItems.style.display = 'flex';
     mapLegendItems.style.flexDirection = 'column';
     mapLegendItems.style.alignItems = 'flex-start';
-    mapLegendItems.style.gap = '0.25rem';
-    mapLegendItems.style.fontSize = '1.425rem';
+    mapLegendItems.style.gap = 'clamp(0.1rem, 0.35cqw, 0.25rem)';
+    mapLegendItems.style.fontSize = 'clamp(0.55rem, 1.15cqw, 1rem)';
 
     [
       { label: '-25 °C', color: '#316fab' },
@@ -147,14 +148,14 @@ window.ComparisonSections.global = function(container) {
       const item = document.createElement('div');
       item.style.display = 'flex';
       item.style.alignItems = 'center';
-      item.style.gap = '0.225rem';
+      item.style.gap = 'clamp(0.1rem, 0.3cqw, 0.225rem)';
       item.style.whiteSpace = 'nowrap';
 
       const swatch = document.createElement('span');
       swatch.setAttribute('aria-hidden', 'true');
       swatch.style.display = 'inline-block';
-      swatch.style.width = '1.2rem';
-      swatch.style.height = '1.2rem';
+      swatch.style.width = 'clamp(0.5rem, 1cqw, 1.2rem)';
+      swatch.style.height = 'clamp(0.5rem, 1cqw, 1.2rem)';
       swatch.style.backgroundColor = color;
       swatch.style.border = '1px solid currentColor';
 
@@ -165,6 +166,24 @@ window.ComparisonSections.global = function(container) {
     });
     mapLegend.appendChild(mapLegendItems);
     mapFrame.appendChild(mapLegend);
+
+    const sampleMapLabel = document.createElement('div');
+    sampleMapLabel.id = 'global-map-sample-label';
+    sampleMapLabel.textContent = 'Sample Map';
+    sampleMapLabel.style.position = 'absolute';
+    sampleMapLabel.style.top = '50%';
+    sampleMapLabel.style.left = '50%';
+    sampleMapLabel.style.transform = 'translate(-50%, -50%)';
+    sampleMapLabel.style.zIndex = '20';
+    sampleMapLabel.style.padding = '0.75rem 1.25rem';
+    sampleMapLabel.style.border = '1px solid #ffffff';
+    sampleMapLabel.style.backgroundColor = '#808080';
+    sampleMapLabel.style.color = '#ffffff';
+    sampleMapLabel.style.fontWeight = '700';
+    sampleMapLabel.style.fontSize = 'clamp(1.25rem, 2vw, 2rem)';
+    sampleMapLabel.style.whiteSpace = 'nowrap';
+    sampleMapLabel.style.pointerEvents = 'none';
+    mapFrame.appendChild(sampleMapLabel);
 
     const mapSourceLine = document.createElement('div');
     mapSourceLine.style.display = 'flex';

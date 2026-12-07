@@ -145,6 +145,28 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--cobalt); outlin
   height: 640px;
   background: var(--chathams);
 }
+.project-map-temperature-status,
+.project-map-temperature-tooltip {
+  position: absolute;
+  z-index: 20;
+  padding: .45rem .7rem;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 6px;
+  background: rgba(21,49,113,.96);
+  color: #fff;
+  font: 400 .72rem/1.4 var(--font-body);
+  pointer-events: none;
+}
+.project-map-temperature-status {
+  top: 12px;
+  left: 12px;
+}
+.project-map-temperature-status[hidden],
+.project-map-temperature-tooltip[hidden] { display: none; }
+.project-map-temperature-tooltip {
+  border-color: var(--accent);
+  white-space: pre-line;
+}
 #project-map-chart .modebar-container {
   right: auto !important;
   left: 12px !important;
