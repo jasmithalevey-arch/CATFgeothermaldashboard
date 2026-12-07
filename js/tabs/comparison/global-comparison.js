@@ -1,7 +1,7 @@
 window.ComparisonSections = window.ComparisonSections || {};
 
 Dashboard.registerTab({
-  id: 'global-capacity-generation',
+  id: 'cmp-global',
   label: 'Global Comparison',
   title: 'Global Comparison',
   render(container) {
