@@ -5,7 +5,7 @@ const MAP_URL = 'https://clausa.app.carto.com/map/29057f4f-e8c8-40c4-987b-4d77e3
 Dashboard.registerTab({
   id: 'project-map',
   label: 'Project Map',
-  title: 'US Geothermal Project Tracker',
+  title: 'US Geothermal project tracker',
   render(container) {
     container.innerHTML = `
       <iframe class="map-frame" src="${MAP_URL}" title="Map of US Geothermal Projects" loading="lazy"></iframe>
