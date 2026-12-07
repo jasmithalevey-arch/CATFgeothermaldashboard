@@ -17,7 +17,7 @@ Dashboard.registerTab({
     FinancialSections.capitalStack?.(container.querySelector('#fin-capital-stack'));
 
     const buttons = container.querySelectorAll('.subtab');
-    const sections = container.querySelectorAll('section');
+    const sections = container.querySelectorAll(':scope > section');
 
     function show(id) {
       sections.forEach(s => { s.hidden = s.id !== id; });
