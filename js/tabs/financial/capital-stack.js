@@ -685,6 +685,7 @@ window.FinancialSections.capitalStack = function (el) {
       .cs-investor-rank { align-items: center; background: var(--card); border-radius: 50%; color: var(--chathams); display: inline-flex; font-size: .65rem; font-weight: 700; height: 28px; justify-content: center; width: 28px; }
       .cs-investor-monogram { align-items: center; background: var(--chathams); border-radius: 9px; color: #fff; display: flex; font: 700 .65rem var(--font-body); height: 40px; justify-content: center; width: 40px; }
       .cs-investor-name { color: var(--chathams); display: block; font-size: .76rem; font-weight: 700; line-height: 1.25; }
+      .cs-investor-egs-tag { background: #fff3bf; border: 1px solid #d5a500; border-radius: 999px; color: #5f4700; display: inline-flex; font-size: .48rem; font-weight: 800; letter-spacing: .04em; margin-top: .25rem; padding: .12rem .35rem; }
       .cs-investor-category { color: var(--cobalt); display: block; font-size: .55rem; font-weight: 700; margin-top: .15rem; }
       .cs-investor-layer-tags { display: flex; flex-wrap: wrap; gap: .25rem; grid-column: 3 / -1; }
       .cs-investor-layer-tag { background: var(--card); border-radius: 999px; color: var(--chathams); font-size: .5rem; font-weight: 700; padding: .25rem .4rem; }
@@ -860,18 +861,18 @@ window.FinancialSections.capitalStack = function (el) {
         position: relative;
         text-align: left;
         transition: opacity .2s ease, transform .2s ease, box-shadow .2s ease, filter .2s ease;
-        width: 100%;
+        width: 80%;
         z-index: 1;
         align-self: center;
       }
-      .cs-tower-layer:nth-child(1) { background: #666; color: #fff; width: 56%; }
-      .cs-tower-layer:nth-child(2) { background: #606060; color: #fff; width: 62%; }
-      .cs-tower-layer:nth-child(3) { background: #5a5a5a; color: #fff; width: 68%; }
-      .cs-tower-layer:nth-child(4) { background: #545454; color: #fff; width: 74%; }
-      .cs-tower-layer:nth-child(5) { background: #4e4e4e; color: #fff; width: 80%; }
-      .cs-tower-layer:nth-child(6) { background: #484848; color: #fff; width: 86%; }
-      .cs-tower-layer:nth-child(7) { background: #424242; color: #fff; width: 93%; }
-      .cs-tower-layer:nth-child(8) { background: #3c3c3c; color: #fff; width: 100%; }
+      .cs-tower-layer:nth-child(1) { background: #666; color: #fff; }
+      .cs-tower-layer:nth-child(2) { background: #606060; color: #fff; }
+      .cs-tower-layer:nth-child(3) { background: #5a5a5a; color: #fff; }
+      .cs-tower-layer:nth-child(4) { background: #545454; color: #fff; }
+      .cs-tower-layer:nth-child(5) { background: #4e4e4e; color: #fff; }
+      .cs-tower-layer:nth-child(6) { background: #484848; color: #fff; }
+      .cs-tower-layer:nth-child(7) { background: #424242; color: #fff; }
+      .cs-tower-layer:nth-child(8) { background: #3c3c3c; color: #fff; }
       .cs-tower-layer:nth-child(1)::after { background: #666; }
       .cs-tower-layer:nth-child(2)::after { background: #606060; }
       .cs-tower-layer:nth-child(3)::after { background: #5a5a5a; }
@@ -1307,6 +1308,12 @@ window.FinancialSections.capitalStack = function (el) {
       .replace(/'/g, '&#39;');
   }
 
+  function hasEgsDeal(investor) {
+    return investor.investments.some(({ geothermalScope }) => (
+      /\bEGS\b/i.test(geothermalScope) && !/not identified as EGS/i.test(geothermalScope)
+    ));
+  }
+
   function statusLabel(status = 'actual', label) {
     const kind = Object.prototype.hasOwnProperty.call(statusLabels, status) ? status : 'actual';
     return label || statusLabels[kind];
@@ -1351,6 +1358,7 @@ window.FinancialSections.capitalStack = function (el) {
           <span>
             <span class="cs-investor-name">${escapeHtml(investor.name)}</span>
             <span class="cs-investor-category">${escapeHtml(investor.investorType)}</span>
+            ${hasEgsDeal(investor) ? '<span class="cs-investor-egs-tag">EGS Investor</span>' : ''}
           </span>
           <span class="cs-investor-chevron" aria-hidden="true">›</span>
           <span class="cs-investor-layer-tags">${layerNames.map((name) => `<span class="cs-investor-layer-tag">${escapeHtml(name)}</span>`).join('')}</span>

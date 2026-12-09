@@ -219,9 +219,13 @@
     const maxBht = pickMax(projects, "maxBhtC");
     const maxDepth = pickMax(projects, "maxMeasuredDepthM");
     const maxMwe = pickMax(projects, "powerCapMWe");
+    const capeStation = projects.find((p) => p.name === "Cape Station");
+    const powerHighlight = capeStation
+      ? { project: capeStation, value: 33 }
+      : maxMwe;
     const maxRop = pickMaxRop(wells, projects);
 
-    if (!maxBht || !maxDepth || !maxMwe || !maxRop) {
+    if (!maxBht || !maxDepth || !powerHighlight || !maxRop) {
       status.dataset.tone = "error";
       status.textContent = "EGS highlight metrics could not be computed from the project file.";
       return;
@@ -260,12 +264,12 @@
       {
         tone: "power",
         label: "Max project power capacity",
-        value: maxMwe.value,
+        value: powerHighlight.value,
         placeholder: "0",
         unit: "MWe",
-        projectName: maxMwe.project.name,
-        meta: highlightMeta(maxMwe.project),
-        source: `${maxMwe.project.powerCapRef || "CATF EGS Projects Data"}, in CATF EGS Projects Data (2025)`,
+        projectName: "Cape Station Phase 1",
+        meta: "September 30, 2026 · Beaver County, Utah, USA",
+        source: "Fervo Energy, 2026, Fervo Energy Reports Third Quarter 2026 Results (Nov. 9, 2026), https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-reports-third-quarter-2026-results",
         formatter: (v) => (v >= 10 ? formatInt(v) : v.toFixed(1)),
       },
       {
@@ -278,6 +282,50 @@
         meta: `${yearFromWell(maxRop.well)} · ${ropPlace}`,
         source: `${maxRop.well.ropRef || maxRop.well.ropRaw || "CATF EGS Projects Data"}, in CATF EGS Projects Data — Wells sheet (2025)`,
         formatter: (v) => (v >= 10 ? v.toFixed(1) : v.toFixed(2)),
+      },
+      {
+        tone: "depth",
+        label: "Number of wells",
+        value: 128,
+        placeholder: "0",
+        unit: "wells",
+        projectName: "Illustrative EGS portfolio",
+        meta: "Sample values · not real data",
+        source: "Placeholder only. This is not real EGS project data.",
+        formatter: (v) => formatInt(v),
+      },
+      {
+        tone: "temp",
+        label: "Number of projects",
+        value: 27,
+        placeholder: "0",
+        unit: "projects",
+        projectName: "Illustrative EGS portfolio",
+        meta: "Sample values · not real data",
+        source: "Placeholder only. This is not real EGS project data.",
+        formatter: (v) => formatInt(v),
+      },
+      {
+        tone: "power",
+        label: "Megawatts online",
+        value: 540,
+        placeholder: "0",
+        unit: "MWe",
+        projectName: "Illustrative EGS portfolio",
+        meta: "Sample values · not real data",
+        source: "Placeholder only. This is not real EGS project data.",
+        formatter: (v) => formatInt(v),
+      },
+      {
+        tone: "rop",
+        label: "Countries with EGS projects",
+        value: 11,
+        placeholder: "0",
+        unit: "countries",
+        projectName: "Illustrative EGS portfolio",
+        meta: "Sample values · not real data",
+        source: "Placeholder only. This is not real EGS project data.",
+        formatter: (v) => formatInt(v),
       },
     ];
 

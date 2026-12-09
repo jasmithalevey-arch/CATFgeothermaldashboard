@@ -67,7 +67,6 @@ FinancialSections.kpiTrends = function (el) {
     fervoGoogle: 'https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/frvo-20260826.htm',
     fervoProspectus: 'https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm',
     drillingPaper: 'https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Akindipe.pdf',
-    fervoS1: 'https://www.sec.gov/Archives/edgar/data/1853868/000162828026033127/fervoenergy-sx1a3.htm',
     fervo10q: 'https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm',
     fervoQ3: 'https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-reports-third-quarter-2026-results',
     fervoTranscript: 'https://www.fool.com/earnings/call-transcripts/2026/11/09/fervo-energy-frvo-q3-2026-earnings-call-transcript/',
@@ -104,23 +103,6 @@ FinancialSections.kpiTrends = function (el) {
       smallerGrantAwardsM: 0.7, grantIncome2025M: 14.1,
       grantIncomeQ32026M: 19.5, potentialAwardsM: 20
     },
-    // Q3 2026 consolidated financial statements (USD millions unless noted).
-    // Income attribution and debt carrying value are distinct accounting measures.
-    fervoQ3Financials: {
-      operatingLossM: -43.746, revenueUSD: 116000,
-      pretaxLossM: -18.251, incomeTaxBenefitM: 29.911,
-      consolidatedNetIncomeM: 11.660,
-      redeemableNoncontrollingIncomeM: 31.187,
-      attributableNetLossM: -19.527,
-      debtPrincipalM: 317.483, unamortizedDebtIssuanceCostsM: 15.874,
-      debtNetOfIssuanceCostsM: 301.609
-    },
-    // Reported contracted electrical capacity; not installed or operating capacity.
-    fervoContractedCapacity: [
-      {label: 'Dec. 2025', date: 'December 31, 2025', capacityMWe: 658, source: 'May 2026 final prospectus, MD&A'},
-      {label: 'Q2 2026', date: 'June 30, 2026', capacityMWe: 658, source: 'November 9, 2026 Q3 results, Commercial (prior-quarter comparison)'},
-      {label: 'Q3 2026', date: 'September 30, 2026', capacityMWe: 1054, source: 'November 9, 2026 Q3 results, Commercial'}
-    ],
     projectCapex: {red: 15000, cape: 7000, google: 5500},
     atb: {historicalYears: [2021, 2024], historicalCapex: [53240, 19757], hotOcc: 9868, binaryOcc: 16795,
       representativeFlashOcc: 6653, representativeBinaryOcc: 10758,
@@ -154,16 +136,6 @@ FinancialSections.kpiTrends = function (el) {
   const average = (values) => values.reduce((sum, value) => sum + value, 0) / values.length;
   const difference = (baseline, next) => (baseline - next) / baseline * 100;
   const dollars = (value, decimals = 0) => '$' + value.toLocaleString('en-US', {minimumFractionDigits: decimals, maximumFractionDigits: decimals});
-  const q3 = kpiData.fervoQ3Financials;
-  const contracted = kpiData.fervoContractedCapacity;
-  const [contractYearEnd, contractQ2, contractQ3] = contracted;
-  const contractedIncrease = contractQ3.capacityMWe - contractQ2.capacityMWe;
-  const contractedGrowth = contractQ2.capacityMWe > 0 ? contractedIncrease / contractQ2.capacityMWe * 100 : null;
-  const contractMW = value => value.toLocaleString('en-US') + ' MWe';
-  const signedGrowth = value => value === null ? 'N/A' : (value > 0 ? '+' : '') + value.toFixed(1) + '%';
-  const accountingMillions = value => value < 0
-    ? '(' + dollars(Math.abs(value), 3) + 'M)'
-    : dollars(value, 3) + 'M';
   const liftoff = kpiData.commercialLiftoff;
   const investmentRange = ([low, high]) => dollars(low) + '–' + dollars(high) + 'B';
   const capacityRange = ([low, high]) => low + '–' + high + ' GW';
@@ -293,8 +265,7 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-highlight-stat.kt-takeaway strong{font-size:18.667px;margin-bottom:4px}
       #fin-kpi-trends .kt-model-update{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.65rem;margin-top:1rem;padding:1rem;border-left:4px solid var(--sky);background:var(--card)}
       #fin-kpi-trends .kt-model-update h3,#fin-kpi-trends .kt-model-update p{grid-column:1/-1;margin-bottom:0}#fin-kpi-trends .kt-model-update div{padding:.7rem;background:var(--page);border:1px solid var(--cadet-light)}#fin-kpi-trends .kt-model-update strong{display:block;color:var(--cobalt);font-size:1.3rem}#fin-kpi-trends .kt-model-update span{color:var(--muted);font-size:.75rem}
-      #fin-kpi-trends .kt-milestone{display:grid;grid-template-columns:auto 1fr;gap:.85rem;align-items:center;margin:1rem 0;padding:1rem;border-left:5px solid var(--cobalt);background:var(--accent)}#fin-kpi-trends .kt-milestone strong{color:var(--chathams);font-size:1.45rem}#fin-kpi-trends .kt-milestone span{color:var(--ink);font-size:.82rem}
-      #fin-kpi-trends .kt-fervo-drilling,#fin-kpi-trends .kt-fervo-capex,#fin-kpi-trends .kt-fervo-growth,#fin-kpi-trends .kt-fervo-history{margin:1.25rem 0;padding:1rem 0;border-top:1px solid var(--cadet-light);border-bottom:1px solid var(--cadet-light)}#fin-kpi-trends #kt-drilling-section{scroll-margin-top:140px}
+      #fin-kpi-trends .kt-fervo-drilling,#fin-kpi-trends .kt-fervo-capex{margin:1.25rem 0;padding:1rem 0;border-top:1px solid var(--cadet-light);border-bottom:1px solid var(--cadet-light)}#fin-kpi-trends #kt-drilling-section{scroll-margin-top:140px}
       #fin-kpi-trends .kt-history-table-wrap{width:100%;overflow-x:auto}
       #fin-kpi-trends .kt-history-table{width:100%;min-width:540px;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
       #fin-kpi-trends .kt-history-table th,#fin-kpi-trends .kt-history-table td{padding:12px 14px;border-bottom:1px solid var(--cadet-light);text-align:right;white-space:nowrap}
@@ -319,17 +290,9 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-capex-status-item strong{display:block;color:var(--chathams);font-size:clamp(1.25rem,2.4vw,1.65rem);line-height:1.25;margin:.3rem 0}
       #fin-kpi-trends .kt-capex-status-item p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}
       #fin-kpi-trends .kt-capex-status-item .kt-label{font-size:11px}
-      #fin-kpi-trends .kt-q3-snapshot{margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid var(--cadet-light)}
-      #fin-kpi-trends .kt-q3-summary{margin:.85rem 0 0}
-      #fin-kpi-trends .kt-q3-more{background:var(--card);margin-top:1rem}
-      #fin-kpi-trends .kt-q3-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.25rem;margin:1rem 0 0}
-      #fin-kpi-trends .kt-q3-details div{padding:.85rem 0;border-bottom:1px solid var(--cadet-light);min-width:0}
-      #fin-kpi-trends .kt-q3-details dt{color:var(--muted);font-size:12px;font-weight:600}
-      #fin-kpi-trends .kt-q3-details dd{margin:.3rem 0 0;color:var(--cobalt);font-weight:700;font-size:17px;font-variant-numeric:tabular-nums}
-      #fin-kpi-trends .kt-q3-details dd span{display:block;margin-top:3px;color:var(--muted);font-size:11px;font-weight:400}
-      @media(max-width:720px){#fin-kpi-trends .kt-q3-details,#fin-kpi-trends .kt-capex-status{grid-template-columns:1fr}}
+      @media(max-width:720px){#fin-kpi-trends .kt-capex-status{grid-template-columns:1fr}}
       @media(max-width:900px){#fin-kpi-trends .kt-span-8,#fin-kpi-trends .kt-span-7,#fin-kpi-trends .kt-span-6,#fin-kpi-trends .kt-span-5,#fin-kpi-trends .kt-span-4,#fin-kpi-trends .kt-metric-primary,#fin-kpi-trends .kt-metric-secondary{grid-column:span 12}#fin-kpi-trends .kt-context{grid-template-columns:repeat(2,minmax(0,1fr))}}
-      @media(max-width:720px){#fin-kpi-trends #kt-atb-capex,#fin-kpi-trends #kt-lcoe,#fin-kpi-trends #kt-drilling-order{height:490px}#fin-kpi-trends #kt-capital-needed-chart{height:460px}#fin-kpi-trends .kt-model-update{grid-template-columns:1fr}#fin-kpi-trends .kt-shell{margin:-2rem -1rem -2rem;padding:16px}#fin-kpi-trends .kt-shell h1{font-size:29px}#fin-kpi-trends .kt-context,#fin-kpi-trends .kt-stats,#fin-kpi-trends .kt-financials,#fin-kpi-trends .kt-model-update,#fin-kpi-trends #kt-fervo-section aside .kt-financials,#fin-kpi-trends #kt-funding+.kt-stats{grid-template-columns:1fr}#fin-kpi-trends .kt-chart{height:360px}#fin-kpi-trends .kt-chart.kt-chart-tall{height:440px}#fin-kpi-trends .kt-milestone{grid-template-columns:1fr}}
+      @media(max-width:720px){#fin-kpi-trends #kt-atb-capex,#fin-kpi-trends #kt-lcoe,#fin-kpi-trends #kt-drilling-order{height:490px}#fin-kpi-trends #kt-capital-needed-chart{height:460px}#fin-kpi-trends .kt-model-update{grid-template-columns:1fr}#fin-kpi-trends .kt-shell{margin:-2rem -1rem -2rem;padding:16px}#fin-kpi-trends .kt-shell h1{font-size:29px}#fin-kpi-trends .kt-context,#fin-kpi-trends .kt-stats,#fin-kpi-trends .kt-financials,#fin-kpi-trends .kt-model-update,#fin-kpi-trends #kt-funding+.kt-stats{grid-template-columns:1fr}#fin-kpi-trends .kt-chart{height:360px}#fin-kpi-trends .kt-chart.kt-chart-tall{height:440px}}
       /* Assignment update: match Kaitlin's rounded-square / rounded-rectangle boxes.
          Use the existing CATF radius token (8px); keep pill controls pill-shaped. */
       #fin-kpi-trends .kt-jump-nav,
@@ -345,7 +308,6 @@ FinancialSections.kpiTrends = function (el) {
       #fin-kpi-trends .kt-milestone,
       #fin-kpi-trends .kt-lcoe-coverage,
       #fin-kpi-trends .kt-capex-status-item,
-      #fin-kpi-trends .kt-q3-more,
       #fin-kpi-trends .kt-context > div {
         border-radius: var(--radius) !important;
       }
@@ -361,7 +323,7 @@ FinancialSections.kpiTrends = function (el) {
         <h1>EGS project economics and investment trends</h1>
         <p class="kt-subtitle">Capital costs, drilling performance, commercial progress, and capital needs</p>
         <article class="card kt-card kt-metric kt-metric-primary"><span class="kt-label">2025 Global Geothermal Funding (All Technologies)</span><strong id="kt-funding-counter" class="kt-value" data-target="18.7" aria-live="off" aria-label="Approximately 18.7 billion U.S. dollars in global geothermal funding in 2025">~$0.0B</strong><p class="kt-note">Approximate annual global funding across geothermal categories, not cumulative EGS investment or a count of transactions</p><p class="kt-source">${ieaCitation}</p><details><summary>Funding methodology</summary><p>The approximately $18.7B total combines rounded estimates of annual geothermal funding worldwide. It includes heating, conventional power, and next-generation geothermal. It is not a cumulative EGS investment figure or a count of individual transactions.</p></details></article>
-        <p class="kt-copy">Enhanced geothermal systems (EGS) use engineered underground reservoirs to produce reliable electricity. This dashboard compares project capital costs (USD/kW), drilling costs (USD/ft), and modeled electricity costs (USD/MWh) to assess how EGS economics are evolving. The Fervo Energy case study connects drilling performance with reported spending and contracted capacity. Reported benchmarks, company expectations, targets, modeled estimates, and illustrative forecasts are distinguished throughout. EGS project metrics are separate from broader geothermal financing and company-wide financial context. MWe and kWe denote electrical power capacity. Source-reported MW and $/kW are retained where the precise denominator is not specified; these project capacity figures refer to electricity rather than heat.</p>
+        <p class="kt-copy">Enhanced geothermal systems (EGS) use engineered underground reservoirs to produce reliable electricity. This dashboard compares project capital costs (USD/kW), drilling costs (USD/ft), and modeled electricity costs (USD/MWh) to assess how EGS economics are evolving. Reported benchmarks, company expectations, targets, modeled estimates, and illustrative forecasts are distinguished throughout. EGS project metrics are separate from broader geothermal financing and company-wide financial context. MWe and kWe denote electrical power capacity. Source-reported MW and $/kW are retained where the precise denominator is not specified; these project capacity figures refer to electricity rather than heat.</p>
       </header>
       <nav class="kt-jump-nav" aria-label="Financial KPI sections">
         <a href="#kt-investor-snapshot">Overview</a>
@@ -369,7 +331,6 @@ FinancialSections.kpiTrends = function (el) {
         <a href="#kt-capex">CapEx</a>
         <a href="#kt-drilling-section">Drilling</a>
         <a href="#kt-lcoe-section">LCOE</a>
-        <a href="#kt-fervo-section">Fervo</a>
         <a href="#kt-capital-needed">Capital Needed</a>
         <a href="#kt-sources-section">Sources</a>
       </nav>
@@ -630,39 +591,9 @@ FinancialSections.kpiTrends = function (el) {
         </div>
       </section>
 
-      <section id="kt-fervo-section" class="kt-section" aria-labelledby="kt-fervo-heading"><div class="kt-section-head"><p class="kt-eyebrow">06 | Company case study</p><h2 id="kt-fervo-heading">Fervo Energy: From Drilling Innovation to Commercial Development</h2><p class="kt-copy">Achieved EGS operations, company-wide consolidated financial results and future electricity contracts are shown separately. Company-wide results are not individual EGS project unit costs.</p></div><div class="kt-card"><div class="kt-milestone"><strong>33 MWe GeoBlock 1</strong><span><b>Achieved milestone:</b> commercial operation began September 30, 2026. Fervo reported <b>36 MWe of total operating capacity</b> at quarter-end. ${apa('Fervo Energy Company','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results')}</span></div><div class="kt-fervo-capex"><h3>Fervo's Annual Capital Expenditures (2024 to 2025)</h3><div class="kt-axis-graph"><div class="kt-side-axis-title" aria-hidden="true">Annual capital<br>expenditures<span>(USD millions)</span></div><div id="kt-fervo-capex" class="kt-chart kt-chart-compact" role="img" aria-label="Bar chart comparing Fervo Energy annual capital expenditures in 2024 and 2025, in USD millions"></div></div><p class="kt-note"><strong>Fervo's annual company-wide capital expenditures increased from $178.7 million in 2024 to $465.7 million in 2025, approximately 2.61 times the previous year's spending.</strong> This reflects greater total capital deployment, not an increase in the construction cost per kilowatt.</p><p class="kt-source">${apa('Fervo Energy Company','2026','Amendment No. 3 to Form S-1',sources.fervoS1,'Form S-1/A, p. F-9')} Audited consolidated statements of cash flows, p. F-9. U.S. Securities and Exchange Commission.</p></div><div class="kt-fervo-growth">
-          <h3>Fervo's Contracted Power Capacity Growth</h3>
-          <p class="kt-note">Electrical capacity under binding power purchase agreements (PPAs), not operating generation. MWe is used to identify electric power; Fervo reports MW. The chart shows three disclosed reporting dates, not a complete quarterly series.</p>
-          <div class="kt-axis-graph"><div class="kt-side-axis-title" aria-hidden="true">Capacity under<br>binding PPAs<span>(MWe)</span></div><div id="kt-fervo-ppa-growth" class="kt-chart kt-chart-compact" role="img" aria-label="Bar chart of Fervo contracted capacity: ${contracted.map(p=>contractMW(p.capacityMWe)+' on '+p.date).join('; ')}"></div></div>
-          <div class="kt-highlight-stat kt-takeaway"><strong>${signedGrowth(contractedGrowth)} contracted capacity growth</strong><span>${contractedIncrease > 0 ? '+' : ''}${contractMW(contractedIncrease)} from Q2 to Q3 2026</span></div>
-          <p class="kt-note">The May 2026 final prospectus confirms <strong>${contractMW(contractYearEnd.capacityMWe)} at ${contractYearEnd.date}</strong>. Fervo's Q3 results report <strong>${contractMW(contractQ2.capacityMWe)} at the end of Q2 2026</strong> and <strong>${contractMW(contractQ3.capacityMWe)} at the end of Q3 2026</strong>. The quarter-over-quarter increase of <strong>${contractMW(contractedIncrease)} (${signedGrowth(contractedGrowth)})</strong> matches the 396 MW Google EGS power purchase agreement announced in August 2026. Contracted capacity represents future power commitments, not megawatts already operating.</p>
-          <p class="kt-source">${apa('Fervo Energy Company','2026','Final prospectus (Form 424B4)',sources.fervoProspectus,'MD&A, Overview, Dec. 31, 2025 PPA capacity')} ${apa('Fervo Energy Company','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results, Commercial, Q2 and Q3 comparison')} ${apa('Fervo Energy Company','2026','Form 8-K, Google PPA',sources.fervoGoogle,'Item 1.01')}</p>
-          <details><summary>Sources &amp; methodology</summary><p>Each bar represents a reported point-in-time contracted electrical capacity. The year-end figure comes from the May 2026 final prospectus, and the two quarter-end figures come from the Q3 earnings release. The December and June values are equal, so the year-end-to-Q3 change equals the Q2-to-Q3 change. The highlighted percentage uses Q2 as the denominator: (Q3 capacity minus Q2 capacity) divided by Q2 capacity, multiplied by 100. No Q1 observation is inferred. The Google PPA is already included in the Q3 total; do not add it again. Review quarterly earnings releases and SEC filings for the same binding-PPA capacity KPI and material agreement changes. Exclude nonbinding framework agreements and do not treat contracted capacity as operating capacity.</p></details>
-        </div><div class="kt-fervo-history"><h3>Fervo's Historical Financial Performance (2024 to 2025)</h3><p class="kt-note">Audited full-year consolidated company results, not individual EGS project costs. All figures below are reported actuals.</p><div class="kt-history-table-wrap"><table class="kt-history-table"><thead><tr><th scope="col">Financial KPI</th><th scope="col">2024 actual</th><th scope="col">2025 actual</th></tr></thead><tbody><tr><th scope="row">Annual revenue</th><td>$199,000</td><td>$138,000</td></tr><tr><th scope="row">Operating loss</th><td>($41.838M)</td><td>($48.806M)</td></tr><tr><th scope="row">Net loss</th><td>($41.110M)</td><td>($57.788M)</td></tr><tr><th scope="row">Year-end cash and cash equivalents</th><td>$193.428M</td><td>$461.836M</td></tr></tbody></table></div><p class="kt-note"><strong>Investor context:</strong> Annual revenue remained below $200,000 in both years, while operating and net losses grew. Year-end cash increased from $193.428 million to $461.836 million as Fervo expanded. Cash on the balance sheet should not be confused with profit.</p><p class="kt-source">${apa('Fervo Energy Company','2026','Amendment No. 3 to Form S-1',sources.fervoS1,'Form S-1/A, pp. F-4, F-6')} Audited consolidated financial statements, pp. F-4 and F-6. U.S. Securities and Exchange Commission.</p></div><div class="kt-q3-snapshot">
-          <h3>Fervo's Q3 2026 Financial Snapshot</h3>
-          <p class="kt-note">Company-wide cash and contracted revenue backlog as of September 30, 2026; capital expenditures for the three months ended September 30, 2026.</p>
-          <div class="kt-financials kt-q3-summary">
-            <div class="kt-balance"><small>Reported actual</small><strong title="$1.916477 billion as reported">$1.916B</strong><span>Cash and cash equivalents, not profit</span></div>
-            <div class="kt-contract"><small>Contractual</small><strong>~$11.9B</strong><span>Contracted revenue backlog, not recognized revenue</span></div>
-            <div class="kt-operations"><small>Reported actual</small><strong>$256.7M</strong><span>Q3 2026 capital expenditures</span></div>
-          </div>
-          <details class="kt-q3-more">
-            <summary>View additional Q3 financial and contract metrics</summary>
-            <dl class="kt-q3-details">
-              <div><dt>Total debt, net of unamortized debt issuance costs</dt><dd>${accountingMillions(q3.debtNetOfIssuanceCostsM)} <span>As of September 30, 2026; cash has not been deducted</span></dd></div>
-              <div><dt>Capacity under binding PPAs</dt><dd>${contractMW(contractQ3.capacityMWe)} <span>Contracted capacity, not operating generation</span></dd></div>
-              <div><dt>Operating loss</dt><dd>${accountingMillions(q3.operatingLossM)} <span>Reported actual for Q3 2026</span></dd></div>
-              <div><dt>Revenue</dt><dd>${dollars(q3.revenueUSD)} <span>Reported actual for Q3 2026</span></dd></div>
-              <div><dt>Consolidated net income</dt><dd>${accountingMillions(q3.consolidatedNetIncomeM)} <span>Q3 2026; includes subsidiaries and noncontrolling interests</span></dd></div>
-              <div><dt>Net loss attributable to Fervo Energy Company</dt><dd>${accountingMillions(q3.attributableNetLossM)} <span>Q3 2026; after allocation to redeemable noncontrolling interests</span></dd></div>
-            </dl>
-            <div class="kt-scope-note"><strong>Q3 income reconciliation:</strong> Consolidated net income of ${accountingMillions(q3.consolidatedNetIncomeM)} less ${accountingMillions(q3.redeemableNoncontrollingIncomeM)} of net income attributable to redeemable noncontrolling interests results in the ${accountingMillions(q3.attributableNetLossM)} loss attributable to Fervo Energy Company. These are separate accounting measures, not conflicting results or evidence of project-level profitability. The consolidated result also reflects a ${accountingMillions(q3.incomeTaxBenefitM)} income tax benefit against a pretax loss of ${accountingMillions(q3.pretaxLossM)}.</div>
-            <p class="kt-note">Quarterly figures should not be directly compared with full-year totals. Backlog represents contracted future revenue rather than earned revenue; cash is not profit. All Q3 financial results are company-wide, unaudited reported actuals, not individual EGS project costs.</p>
-          </details>
-        </div><div class="kt-highlight-stat kt-takeaway"><strong>Investor takeaway</strong><span>Commercial operation links drilling and construction work to revenue. Long-term contracts show demand, but scaling remains capital intensive</span></div><p class="kt-source">${apa('Fervo Energy Company','2026','Form 10-Q for the quarter ended September 30, 2026',sources.fervo10q,'Part I, Item 1, statements of operations, p. F-4; Note 3, Debt, p. F-13; Item 2')} ${apa('Fervo Energy Company','2026','Fervo Energy Reports Third Quarter 2026 Results',sources.fervoQ3,'Nov. 9 Q3 results')}</p><details><summary>Sources &amp; methodology</summary><p>Cash and cash equivalents were $1.916477B before display rounding. Note 3 (p. F-13) reports debt principal of ${accountingMillions(q3.debtPrincipalM)} less ${accountingMillions(q3.unamortizedDebtIssuanceCostsM)} in unamortized debt issuance costs, resulting in total debt of ${accountingMillions(q3.debtNetOfIssuanceCostsM)} net of issuance costs, before deducting cash or the current portion. This is not conventional net debt (debt less cash). The unaudited condensed consolidated statements of operations (p. F-4) report the revenue, operating loss, pretax loss, income tax benefit, consolidated net income and income allocation for the three months ended September 30, 2026. Values reported in USD thousands are converted to USD millions where indicated; the parent-company loss is not the separate common-stockholder loss measure in Note 15. Backlog is not recognized revenue. Cash is not profit. For future updates, review the latest quarterly Form 10-Q or annual Form 10-K and preserve the reporting period and accounting captions.</p></details></div></section>
       <section id="kt-capital-needed" class="kt-section" aria-labelledby="kt-capital-needed-heading">
         <div class="kt-section-head">
-          <p class="kt-eyebrow">07 | Capital deployment outlook</p>
+          <p class="kt-eyebrow">06 | Capital deployment outlook</p>
           <h2 id="kt-capital-needed-heading">Capital Needed for EGS Deployment</h2>
           <p class="kt-copy">Illustrative gross development-capital requirements for a U.S. EGS electricity deployment pathway by 2035. Capital needed is capacity multiplied by a selected project capital-cost benchmark. It is measured in USD billions and is not a financing shortfall, a forecast of future capital raised, or capital already deployed.</p>
         </div>
@@ -726,7 +657,6 @@ FinancialSections.kpiTrends = function (el) {
             <li>Akindipe, D., &amp; Witter, E. (2025). <em>2025 Geothermal Drilling Cost Curves Update.</em> Stanford Geothermal Workshop. <a href="${sources.drillingPaper}" target="_blank" rel="noopener noreferrer">Original paper, Table 1, p. 3</a></li>
             <li>Fervo Energy Company. (2026, November 9). <em>Fervo Energy Reports Third Quarter 2026 Results.</em> <a href="${sources.fervoQ3}" target="_blank" rel="noopener noreferrer">Company earnings release</a></li>
             <li>Latimer, T. (2026, November 9). <em>Fervo Energy Q3 2026 earnings call.</em> Transcript published by The Motley Fool. <a href="${sources.fervoTranscript}" target="_blank" rel="noopener noreferrer">Earnings call transcript</a></li>
-            <li>Fervo Energy Company. (2026, May 11). <em>Amendment No. 3 to Form S-1.</em> U.S. Securities and Exchange Commission. <a href="${sources.fervoS1}" target="_blank" rel="noopener noreferrer">Audited historical financial statements</a></li>
             <li>Fervo Energy Company. (2026). <em>Form 10-Q for the quarter ended September 30, 2026.</em> U.S. Securities and Exchange Commission. <a href="${sources.fervo10q}" target="_blank" rel="noopener noreferrer">Quarterly financial statements (p. F-4), Note 3 (Debt, p. F-13) and Note 16 (Grant Income, p. F-24)</a></li>
             <li>NV Energy. (2024). <em>2024 Integrated Resource Plan, Volume 26.</em> <a href="${sources.corsacPpa}" target="_blank" rel="noopener noreferrer">Corsac 2 contract summary and $107/MWh price (REN-6-CS2(d), PDF p. 188)</a></li>
             <li>GEOPHIRES contributors. (2025). <em>500 MWe EGS case study modeled on Fervo Cape Station, Cape-4.</em> <a href="${sources.geophiresCape4}" target="_blank" rel="noopener noreferrer">Economic Results (superseded)</a>.</li>
@@ -972,7 +902,7 @@ FinancialSections.kpiTrends = function (el) {
   const merge=(a,b)=>{const out={...a};Object.keys(b).forEach(k=>{out[k]=b[k]&&typeof b[k]==='object'&&!Array.isArray(b[k])&&a[k]&&typeof a[k]==='object'?merge(a[k],b[k]):b[k]});return out};
   const plot=(id,traces,layout={})=>ChartTheme.plot(id,traces,merge(base,layout),{responsive:true});
 
-  const chartIds = ['kt-funding','kt-atb-capex','kt-drilling','kt-drilling-order','kt-lcoe','kt-geophires-lcoe','kt-fervo-capex','kt-fervo-ppa-growth','kt-capital-needed-chart'];
+  const chartIds = ['kt-funding','kt-atb-capex','kt-drilling','kt-drilling-order','kt-lcoe','kt-geophires-lcoe','kt-capital-needed-chart'];
   let renderedCompact;
   const renderCharts = () => {
   const compact = el.getBoundingClientRect().width < 720;
@@ -1015,15 +945,6 @@ FinancialSections.kpiTrends = function (el) {
     text:commercialLcoe.map(p=>commercialLcoeLabel(p)),textposition:'outside',cliponaxis:false,textfont:{size:compact?10:12},
     hovertext:commercialLcoe.map(p=>`<b>${p.date} (${p.version})</b><br>${commercialLcoeLabel(p)} as reported<br>${p.status}<br>Independent Cape Station analog; not actual cost or ATB<br>GEOPHIRES, Economic Results`),hoverinfo:'text'
   }],{margin:compact?{t:45,r:15,b:75,l:52}:{t:45,r:25,b:65,l:65},xaxis:{title:{text:'GEOPHIRES model revision',font:{size:compact?10:12}},type:'category',categoryorder:'array',categoryarray:commercialLcoe.map(p=>p.label),tickfont:{size:compact?10:12}},yaxis:{title:{text:''},range:[0,Math.ceil(Math.max(...commercialLcoe.map(p=>p.value))*1.25/20)*20],tickprefix:'$',automargin:false},showlegend:false,bargap:.36});
-  plot('kt-fervo-capex',[{type:'bar',x:['2024','2025'],y:[178.693,465.659],name:'Reported actual',marker:{color:[colors.cadet,colors.cobalt],line:{color:colors.chathams,width:1}},text:['$178.7M','$465.7M'],textposition:'outside',cliponaxis:false,hovertext:['<b>2024 annual capital expenditures</b><br>$178.693 million<br>Reported actual annual company CapEx<br>Fervo Energy Company (2026), p. F-9','<b>2025 annual capital expenditures</b><br>$465.659 million<br>Reported actual annual company CapEx<br>Fervo Energy Company (2026), p. F-9'],hoverinfo:'text'}],{margin:{t:42,r:28,b:60,l:80},xaxis:{title:{text:'Fiscal year',font:{size:compact?10:12}},type:'category'},yaxis:{title:{text:''},automargin:false,range:[0,535],tickprefix:'$',ticksuffix:'M'},legend:{orientation:'h',x:0,y:1.12}});
-  plot('kt-fervo-ppa-growth', [{
-    type:'bar', x:contracted.map(p=>p.label), y:contracted.map(p=>p.capacityMWe),
-    name:'Contracted capacity (binding PPAs)',
-    marker:{color:[colors.cadet,colors.cadet,colors.cobalt],line:{color:colors.chathams,width:1}},
-    text:contracted.map(p=>contractMW(p.capacityMWe)), textposition:'outside', cliponaxis:false,
-    hovertext:contracted.map((p,i)=>`<b>${p.date}</b><br>${contractMW(p.capacityMWe)} under PPAs<br>${i===2 ? signedGrowth(contractedGrowth)+' quarter-over-quarter; '+contractMW(contractedIncrease)+' increase<br>' : ''}Contracted capacity, not operating generation<br>Fervo Energy Company, ${p.source}`),
-    hoverinfo:'text'
-  }],{margin:compact?{t:65,r:20,b:72,l:72}:{t:65,r:28,b:70,l:82},xaxis:{title:{text:'Reporting period',font:{size:compact?10:12}},type:'category',categoryorder:'array',categoryarray:contracted.map(p=>p.label),tickfont:{size:compact?10:12}},yaxis:{title:{text:''},automargin:false,range:[0,Math.max(1250,Math.ceil(Math.max(...contracted.map(p=>p.capacityMWe))*1.15/250)*250)],ticksuffix:' MWe',tickformat:',.0f'},showlegend:false});
   const capitalLabels = ['2025 financing*','Cape Google 400 target','Cape Station Phase I expected','Project Red benchmark'];
   const capitalValues = [kpiData.funding.nextGeneration,capitalBillions(kpiData.projectCapex.google),capitalBillions(kpiData.projectCapex.cape),capitalBillions(kpiData.projectCapex.red)];
   const capitalHover = [
